@@ -1,0 +1,100 @@
+{
+  "app": {
+    "window": {
+      "minimize": "Minimieren",
+      "maximize": "Maximieren",
+      "restore": "Wiederherstellen",
+      "close": "Schließen"
+    },
+    "title": "Soplos Panel",
+    "tabs": {
+      "all": {
+        "label": "Alle",
+        "title": "Soplos-Anwendungen",
+        "description": "Alles von Soplos."
+      },
+      "system": {
+        "label": "System",
+        "title": "System",
+        "description": "Werkzeuge zum Verwalten und Pflegen des Systems."
+      },
+      "desktop": {
+        "label": "Anpassen",
+        "title": "Anpassen",
+        "description": "Das Aussehen von Desktop und Startbildschirm."
+      },
+      "boot": {
+        "label": "Start",
+        "title": "Bootloader",
+        "description": "Der Editor für Ihren Bootloader."
+      },
+      "dev": {
+        "label": "Entwicklung",
+        "title": "Für Entwickler",
+        "description": "ISO-Abbilder und Paketquellen erstellen."
+      },
+      "live": {
+        "label": "Live ISO",
+        "title": "Live ISO",
+        "description": "Was die ISO zum Ausprobieren und Installieren mitbringt."
+      }
+    }
+  },
+  "common": {
+    "apply": "Anwenden",
+    "cancel": "Abbrechen",
+    "close": "Schließen",
+    "done": "Fertig",
+    "error": "Fehler",
+    "ok": "OK",
+    "remove": "Entfernen",
+    "save": "Speichern"
+  },
+  "shell": {
+    "notes": "Hinweise"
+  },
+  "sidebar": {
+    "language": "Sprache",
+    "switchToLight": "Zum hellen Theme wechseln",
+    "switchToDark": "Zum dunklen Theme wechseln",
+    "aboutTooltip": "Über Soplos Panel"
+  },
+  "about": {
+    "version": "Version {version}",
+    "tagline": "Die Anwendungen von Soplos Linux an einem Ort.",
+    "copyright": "Copyright © 2026 Sergi Perich",
+    "license": "Lizenz GPL-3.0-or-later",
+    "website": "soplos.org"
+  },
+  "job": {
+    "runningTitle": "Software",
+    "running": "Wird ausgeführt. Schließen Sie das Programm nicht.",
+    "doneTitle": "Fertig",
+    "done": "Fertig.",
+    "failedTitle": "Etwas ist fehlgeschlagen",
+    "failed": "Das ging nicht. Das Protokoll sagt, warum.",
+    "waiting": "Warte auf die erste Ausgabe...",
+    "showLog": "Protokoll anzeigen",
+    "hideLog": "Protokoll ausblenden",
+    "close": "Schließen"
+  },
+  "panel": {
+    "search": "Suchen",
+    "refresh": "Liste aktualisieren",
+    "nothing": "Hier gibt es nichts anzuzeigen.",
+    "install": "Installieren",
+    "open": "Öffnen",
+    "update": "Aktualisieren",
+    "remove": "Deinstallieren",
+    "installed": "Installiert {version}",
+    "unavailable": "Nicht in Ihren Paketquellen",
+    "liveOnly": "Wird von der Live-ISO genutzt.",
+    "removeTitle": "{name} deinstallieren?",
+    "removeBody": "Nur diese Anwendung wird entfernt; hängt etwas davon ab, geschieht nichts.",
+    "installedShort": "Installiert",
+    "onlyFor": "Nur für {name}",
+    "previous": "Zurück",
+    "next": "Weiter",
+    "noShots": "Noch keine Bildschirmfotos."
+  }
+}

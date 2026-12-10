@@ -1,0 +1,67 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "soplos-panel",
+  "version": "3.0.0",
+  "identifier": "org.soplos.panel",
+  "build": {
+    "beforeDevCommand": "npm run dev",
+    "beforeBuildCommand": "npm run build",
+    "devUrl": "http://localhost:1429",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "windows": [
+      {
+        "title": "Soplos Panel",
+        "width": 1000,
+        "height": 712,
+        "minWidth": 860,
+        "minHeight": 572,
+        "resizable": true,
+        "decorations": false,
+        "transparent": true,
+        "dragDropEnabled": false
+      }
+    ],
+    "security": {
+      "csp": null
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": [
+      "deb"
+    ],
+    "publisher": "Sergi Perich",
+    "homepage": "https://soplos.org",
+    "copyright": "Copyright © 2026 Sergi Perich",
+    "license": "GPL-3.0-or-later",
+    "licenseFile": "../LICENSE",
+    "category": "Utility",
+    "shortDescription": "The applications of Soplos Linux in one place",
+    "longDescription": "Discover what each Soplos Linux application does and install the ones that fit your desktop and boot loader.",
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.png"
+    ],
+    "linux": {
+      "deb": {
+        "section": "admin",
+        "priority": "optional",
+        "depends": [
+          "pkexec",
+          "apt"
+        ],
+        "desktopTemplate": "resources/debian/soplos-panel.desktop.hbs",
+        "files": {
+          "/usr/share/metainfo/org.soplos.panel.metainfo.xml": "resources/appstream/org.soplos.panel.metainfo.xml",
+          "/usr/share/doc/soplos-panel/copyright": "resources/debian/copyright",
+          "/usr/share/polkit-1/actions/org.soplos.panel.policy": "resources/polkit/org.soplos.panel.policy",
+          "/usr/share/man/man1/soplos-panel.1.gz": "resources/docs/soplos-panel.1.gz"
+        }
+      }
+    }
+  }
+}

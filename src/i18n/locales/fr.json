@@ -1,0 +1,100 @@
+{
+  "app": {
+    "window": {
+      "minimize": "Réduire",
+      "maximize": "Agrandir",
+      "restore": "Restaurer",
+      "close": "Fermer"
+    },
+    "title": "Soplos Panel",
+    "tabs": {
+      "all": {
+        "label": "Toutes",
+        "title": "Applications Soplos",
+        "description": "Tout ce que propose Soplos."
+      },
+      "system": {
+        "label": "Système",
+        "title": "Système",
+        "description": "Outils pour administrer et entretenir le système."
+      },
+      "desktop": {
+        "label": "Personnaliser",
+        "title": "Personnaliser",
+        "description": "L’apparence du bureau et de l’écran de démarrage."
+      },
+      "boot": {
+        "label": "Démarrage",
+        "title": "Chargeur de démarrage",
+        "description": "L’éditeur du chargeur de démarrage que vous utilisez."
+      },
+      "dev": {
+        "label": "Développement",
+        "title": "Pour les développeurs",
+        "description": "Créez des images ISO et des dépôts."
+      },
+      "live": {
+        "label": "Live ISO",
+        "title": "Live ISO",
+        "description": "Ce que contient l’ISO pour essayer et installer Soplos."
+      }
+    }
+  },
+  "common": {
+    "apply": "Appliquer",
+    "cancel": "Annuler",
+    "close": "Fermer",
+    "done": "Terminé",
+    "error": "Erreur",
+    "ok": "OK",
+    "remove": "Supprimer",
+    "save": "Enregistrer"
+  },
+  "shell": {
+    "notes": "Annotations"
+  },
+  "sidebar": {
+    "language": "Langue",
+    "switchToLight": "Passer au thème clair",
+    "switchToDark": "Passer au thème sombre",
+    "aboutTooltip": "À propos de Soplos Panel"
+  },
+  "about": {
+    "version": "Version {version}",
+    "tagline": "Les applications de Soplos Linux au même endroit.",
+    "copyright": "Copyright © 2026 Sergi Perich",
+    "license": "Licence GPL-3.0-or-later",
+    "website": "soplos.org"
+  },
+  "job": {
+    "runningTitle": "Logiciels",
+    "running": "En cours. Ne fermez pas le programme.",
+    "doneTitle": "Terminé",
+    "done": "Terminé.",
+    "failedTitle": "Une étape a échoué",
+    "failed": "Impossible. Le journal indique pourquoi.",
+    "waiting": "En attente de la première sortie...",
+    "showLog": "Afficher le journal",
+    "hideLog": "Masquer le journal",
+    "close": "Fermer"
+  },
+  "panel": {
+    "search": "Rechercher",
+    "refresh": "Actualiser la liste",
+    "nothing": "Rien à afficher ici.",
+    "install": "Installer",
+    "open": "Ouvrir",
+    "update": "Mettre à jour",
+    "remove": "Désinstaller",
+    "installed": "Installée {version}",
+    "unavailable": "Absente de vos dépôts",
+    "liveOnly": "S’utilise depuis l’ISO live.",
+    "removeTitle": "Désinstaller {name} ?",
+    "removeBody": "Seule cette application est retirée ; si autre chose en dépend, rien n’est fait.",
+    "installedShort": "Installée",
+    "onlyFor": "Uniquement pour {name}",
+    "previous": "Précédente",
+    "next": "Suivante",
+    "noShots": "Pas encore de captures."
+  }
+}

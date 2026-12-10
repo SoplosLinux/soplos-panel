@@ -1,0 +1,3965 @@
+[
+ {
+  "id": "store",
+  "shots": [
+   {
+    "en": "Explore: a carousel of highlighted apps for each section",
+    "es": "Explorar: carrusel de aplicaciones destacadas para cada sección",
+    "de": "Entdecken: Karussell mit empfohlenen Anwendungen",
+    "fr": "Explorer : carrousel d'applications en vedette",
+    "it": "Esplora: carosello di applicazioni in evidenza",
+    "pt": "Explorar: carrossel de aplicações em destaque",
+    "ro": "Explorare: carusel cu aplicații recomandate",
+    "ru": "Обзор: карусель рекомендуемых приложений"
+   },
+   {
+    "en": "App page: screenshots, ratings, details and links",
+    "es": "Ficha de la aplicación: capturas, valoraciones, detalles y enlaces",
+    "de": "App-Seite: Bildschirmfotos, Bewertungen, Details und Links",
+    "fr": "Fiche de l'application : captures, avis, détails et liens",
+    "it": "Scheda applicazione: schermate, valutazioni, dettagli e collegamenti",
+    "pt": "Página da aplicação: capturas, classificações, detalhes e ligações",
+    "ro": "Pagina aplicației: capturi, evaluări, detalii și linkuri",
+    "ru": "Страница приложения: скриншоты, оценки, сведения и ссылки"
+   },
+   {
+    "en": "Categories: complete catalog by software category",
+    "es": "Categorías: catálogo completo por categoría de software",
+    "de": "Kategorien: vollständiger Katalog nach Softwarekategorie",
+    "fr": "Catégories : catalogue complet par catégorie de logiciels",
+    "it": "Categorie: catalogo completo per categoria software",
+    "pt": "Categorias: catálogo completo por categoria de software",
+    "ro": "Categorii: catalog complet pe categorii de software",
+    "ru": "Категории: полный каталог по категориям программ"
+   },
+   {
+    "en": "Category page: subcategories, top rated apps and filters",
+    "es": "Página de categoría: subcategorías, apps mejor valoradas y filtros",
+    "de": "Kategorieseite: Unterkategorien, bestbewertete Apps und Filter",
+    "fr": "Page de catégorie : sous-catégories, applications les mieux notées et filtres",
+    "it": "Pagina di categoria: sottocategorie, app più votate e filtri",
+    "pt": "Página de categoria: subcategorias, aplicações mais bem avaliadas e filtros",
+    "ro": "Pagina categoriei: subcategorii, aplicații de top și filtre",
+    "ru": "Страница категории: подкатегории, лучшие приложения и фильтры"
+   },
+   {
+    "en": "Installed apps: manage and search installed software across sources",
+    "es": "Aplicaciones instaladas: gestión y búsqueda de software instalado",
+    "de": "Installierte Apps: Verwaltung und Suche installierter Software",
+    "fr": "Applications installées : gestion et recherche de logiciels installés",
+    "it": "Applicazioni installate: gestione e ricerca del software installato",
+    "pt": "Aplicações instaladas: gestão e pesquisa de software instalado",
+    "ro": "Aplicații instalate: gestionarea și căutarea software-ului instalat",
+    "ru": "Установленные приложения: управление и поиск установленных программ"
+   },
+   {
+    "en": "Batch uninstall: select multiple installed apps for bulk removal",
+    "es": "Desinstalación múltiple: selección de varias aplicaciones para desinstalación por lotes",
+    "de": "Mehrfachdeinstallation: mehrere installierte Apps zur Sammelentfernung auswählen",
+    "fr": "Désinstallation groupée : sélection multiple pour suppression par lots",
+    "it": "Disinstallazione multipla: seleziona più applicazioni da rimuovere in blocco",
+    "pt": "Desinstalação múltipla: selecionar várias aplicações para remoção em lote",
+    "ro": "Dezinstalare multiplă: selectarea mai multor aplicații pentru eliminare în bloc",
+    "ru": "Массовое удаление: выбор нескольких приложений для пакетного удаления"
+   },
+   {
+    "en": "Updates: pending updates with real-time progress logging",
+    "es": "Actualizaciones: actualizaciones pendientes con registro de progreso en tiempo real",
+    "de": "Aktualisierungen: ausstehende Updates mit Echtzeit-Fortschrittsanzeige",
+    "fr": "Mises à jour : mises à jour en attente avec suivi en direct",
+    "it": "Aggiornamenti: aggiornamenti in sospeso con avanzamento in tempo reale",
+    "pt": "Atualizações: atualizações pendentes com registo de progresso em tempo real",
+    "ro": "Actualizări: actualizări în așteptare cu jurnal de progres în timp real",
+    "ru": "Обновления: ожидающие обновления с отслеживанием прогресса в реальном времени"
+   },
+   {
+    "en": "Up to date: clean unified view when all packages are up to date",
+    "es": "Todo al día: vista limpia y unificada cuando el sistema está actualizado",
+    "de": "Auf dem neuesten Stand: saubere Ansicht, wenn alles aktualisiert ist",
+    "fr": "À jour : vue unifiée lorsque tous les paquets sont à jour",
+    "it": "Aggiornato: vista unificata quando tutti i pacchetti sono aggiornati",
+    "pt": "Atualizado: vista unificada quando todos os pacotes estão atualizados",
+    "ro": "La zi: vizualizare unificată când toate pachetele sunt actualizate",
+    "ru": "Всё обновлено: единое представление, когда система обновлена"
+   },
+   {
+    "en": "Settings: manage software sources, update checks and maintenance",
+    "es": "Ajustes: gestión de orígenes de software, comprobaciones y mantenimiento",
+    "de": "Einstellungen: Softwarequellen verwalten, Update-Prüfungen und Wartung",
+    "fr": "Paramètres : gestion des sources de logiciels, vérifications et maintenance",
+    "it": "Impostazioni: gestione sorgenti software, verifiche e manutenzione",
+    "pt": "Definições: gestão de origens de software, verificações e manutenção",
+    "ro": "Setări: gestionarea surselor de software, verificări și întreținere",
+    "ru": "Настройки: управление источниками программ, проверки и обслуживание"
+   }
+  ],
+  "package": "soplos-store",
+  "name": "Store",
+  "group": "system",
+  "desktop": null,
+  "bootloader": null,
+  "text": {
+   "en": {
+    "summary": "Software store for Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "Soplos Store finds, installs, updates and removes applications from APT, Flatpak, Snap and AppImages in one place. Featured apps, popular apps and categories come from public databases (Debian AppStream, Flathub and the Snap Store), with ratings from ODRS, and an app available from several sources appears once with a choice of where to install it."
+     },
+     {
+      "item": false,
+      "text": "It also updates the firmware of the computer through fwupd, shows the drivers of your hardware, warns in the system tray when updates are available, and opens .deb, .flatpak, .flatpakref, .snap and .AppImage files."
+     }
+    ]
+   },
+   "es": {
+    "summary": "Tienda de software para Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "Soplos Store busca, instala, actualiza y desinstala aplicaciones de APT, Flatpak, Snap y AppImages en un solo lugar. Las aplicaciones destacadas, populares y las categorías provienen de bases de datos públicas (Debian AppStream, Flathub y Snap Store), con valoraciones de ODRS, y una aplicación disponible en varias fuentes aparece una sola vez, con la opción de elegir desde dónde instalarla."
+     },
+     {
+      "item": false,
+      "text": "También actualiza el firmware del ordenador con fwupd, muestra los drivers de tu hardware, avisa en la bandeja del sistema cuando hay actualizaciones y abre archivos .deb, .flatpak, .flatpakref, .snap y .AppImage."
+     }
+    ]
+   },
+   "de": {
+    "summary": "Software-Center für Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "Soplos Store findet, installiert, aktualisiert und entfernt Anwendungen aus APT, Flatpak, Snap und AppImages an einem zentralen Ort. Empfohlene, beliebte Anwendungen und Kategorien stammen aus öffentlichen Datenbanken (Debian AppStream, Flathub und Snap Store) mit Bewertungen von ODRS, und eine Anwendung aus mehreren Quellen erscheint nur einmal, mit der Wahl, woher sie installiert wird."
+     },
+     {
+      "item": false,
+      "text": "Außerdem aktualisiert es die Firmware des Computers über fwupd, zeigt die Treiber Ihrer Hardware, meldet im Systemabschnitt verfügbare Updates und öffnet .deb-, .flatpak-, .flatpakref-, .snap- und .AppImage-Dateien."
+     }
+    ]
+   },
+   "fr": {
+    "summary": "Boutique de logiciels pour Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "Soplos Store recherche, installe, met à jour et supprime des applications provenant d'APT, Flatpak, Snap et AppImage en un seul endroit. Les applications en vedette, populaires et les catégories proviennent de bases de données publiques (Debian AppStream, Flathub et le Snap Store), avec les évaluations d'ODRS, et une application disponible dans plusieurs sources n'apparaît qu'une fois, avec le choix de la source d'installation."
+     },
+     {
+      "item": false,
+      "text": "Il met aussi à jour le firmware de l'ordinateur avec fwupd, affiche les pilotes de votre matériel, prévient dans la zone de notification quand des mises à jour sont disponibles et ouvre les fichiers .deb, .flatpak, .flatpakref, .snap et .AppImage."
+     }
+    ]
+   },
+   "it": {
+    "summary": "Gestore di software per Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "Soplos Store cerca, installa, aggiorna e rimuove applicazioni da APT, Flatpak, Snap e AppImage in un unico posto. Le applicazioni in evidenza, popolari e le categorie provengono da database pubblici (Debian AppStream, Flathub e Snap Store), con le valutazioni di ODRS, e un'applicazione disponibile da più fonti compare una sola volta, con la scelta della fonte da cui installarla."
+     },
+     {
+      "item": false,
+      "text": "Aggiorna anche il firmware del computer tramite fwupd, mostra i driver del tuo hardware, avvisa nel vassoio di sistema quando ci sono aggiornamenti e apre i file .deb, .flatpak, .flatpakref, .snap e .AppImage."
+     }
+    ]
+   },
+   "pt": {
+    "summary": "Loja de aplicações para o Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "O Soplos Store pesquisa, instala, atualiza e remove aplicações do APT, Flatpak, Snap e AppImages num único local. As aplicações em destaque, populares e as categorias provêm de bases de dados públicas (Debian AppStream, Flathub e Snap Store), com classificações do ODRS, e uma aplicação disponível em várias fontes aparece uma só vez, com a escolha de onde a instalar."
+     },
+     {
+      "item": false,
+      "text": "Também atualiza o firmware do computador com o fwupd, mostra os drivers do seu hardware, avisa na área de notificação quando há atualizações e abre ficheiros .deb, .flatpak, .flatpakref, .snap e .AppImage."
+     }
+    ]
+   },
+   "ro": {
+    "summary": "Magazin de aplicații pentru Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "Soplos Store găsește, instalează, actualizează și elimină aplicații din APT, Flatpak, Snap și AppImage într-un singur loc. Aplicațiile recomandate, populare și categoriile provin din baze de date publice (Debian AppStream, Flathub și Snap Store), cu evaluări ODRS, iar o aplicație disponibilă din mai multe surse apare o singură dată, cu alegerea sursei din care se instalează."
+     },
+     {
+      "item": false,
+      "text": "De asemenea, actualizează firmware-ul computerului prin fwupd, arată driverele hardware-ului dumneavoastră, anunță în zona de notificare când există actualizări și deschide fișiere .deb, .flatpak, .flatpakref, .snap și .AppImage."
+     }
+    ]
+   },
+   "ru": {
+    "summary": "Центр приложений для Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "Soplos Store находит, устанавливает, обновляет и удаляет приложения из APT, Flatpak, Snap и AppImage в одном месте. Рекомендуемые и популярные приложения и категории берутся из публичных баз данных (Debian AppStream, Flathub и Snap Store) с оценками ODRS, а приложение из нескольких источников показывается один раз, с выбором, откуда его установить."
+     },
+     {
+      "item": false,
+      "text": "Он также обновляет прошивку компьютера через fwupd, показывает драйверы вашего оборудования, сообщает в системном лотке о доступных обновлениях и открывает файлы .deb, .flatpak, .flatpakref, .snap и .AppImage."
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "welcome",
+  "shots": [
+   {
+    "en": "Home screen with system overview and quick links",
+    "es": "Pantalla de inicio con información del sistema y accesos rápidos",
+    "de": "Startbildschirm mit Systemübersicht und Schnellzugriffen",
+    "fr": "Écran d'accueil avec vue d'ensemble du système et liens rapides",
+    "it": "Schermata iniziale con panoramica di sistema e collegamenti rapidi",
+    "pt": "Ecrã inicial com visão geral do sistema e atalhos rápidos",
+    "ro": "Ecran principal cu prezentare generală a sistemului și comenzi rapide",
+    "ru": "Главный экран с обзором системы и быстрыми ссылками"
+   },
+   {
+    "en": "Software management with package managers and repositories",
+    "es": "Gestión de software con gestores de paquetes y repositorios",
+    "de": "Softwareverwaltung mit Paketmanagern und Repositories",
+    "fr": "Gestion des logiciels avec gestionnaires de paquets et dépôts",
+    "it": "Gestione software con gestori di pacchetti e repository",
+    "pt": "Gestão de software com gestores de pacotes e repositórios",
+    "ro": "Gestionarea software-ului cu manageri de pachete și depozite",
+    "ru": "Управление программами с менеджерами пакетов и репозиториями"
+   },
+   {
+    "en": "Drivers and hardware detection",
+    "es": "Controladores y detección de hardware",
+    "de": "Treiber und Hardware-Erkennung",
+    "fr": "Pilotes et détection du matériel",
+    "it": "Driver e rilevamento hardware",
+    "pt": "Controladores e deteção de hardware",
+    "ro": "Drivere și detectare hardware",
+    "ru": "Драйверы и обнаружение оборудования"
+   },
+   {
+    "en": "Kernel management and Soplos Kernels repository",
+    "es": "Gestión de núcleos y repositorio Soplos Kernels",
+    "de": "Kernel-Verwaltung und Soplos Kernels-Repository",
+    "fr": "Gestion des noyaux et dépôt Soplos Kernels",
+    "it": "Gestione kernel e repository Soplos Kernels",
+    "pt": "Gestão de kernels e repositório Soplos Kernels",
+    "ro": "Gestionarea kernelurilor și depozitul Soplos Kernels",
+    "ru": "Управление ядрами и репозиторий Soplos Kernels"
+   },
+   {
+    "en": "Security and system protection tools",
+    "es": "Herramientas de seguridad y protección del sistema",
+    "de": "Sicherheits- und Systemschutzwerkzeuge",
+    "fr": "Outils de sécurité et de protection du système",
+    "it": "Strumenti di sicurezza e protezione del sistema",
+    "pt": "Ferramentas de segurança e proteção do sistema",
+    "ro": "Instrumente de securitate și protecție a sistemului",
+    "ru": "Инструменты безопасности и защиты системы"
+   },
+   {
+    "en": "Recommended applications by category",
+    "es": "Aplicaciones recomendadas por categoría",
+    "de": "Empfohlene Anwendungen nach Kategorie",
+    "fr": "Applications recommandées par catégorie",
+    "it": "Applicazioni consigliate per categoria",
+    "pt": "Aplicações recomendadas por categoria",
+    "ro": "Aplicații recomandate pe categorii",
+    "ru": "Рекомендуемые приложения по категориям"
+   },
+   {
+    "en": "Desktop customization tools",
+    "es": "Herramientas de personalización del escritorio",
+    "de": "Werkzeuge zur Desktop-Anpassung",
+    "fr": "Outils de personnalisation du bureau",
+    "it": "Strumenti di personalizzazione del desktop",
+    "pt": "Ferramentas de personalização do ambiente de trabalho",
+    "ro": "Instrumente de personalizare a spațiului de lucru",
+    "ru": "Инструменты настройки рабочего стола"
+   },
+   {
+    "en": "Gaming center with optimizations and launchers",
+    "es": "Centro de juegos con optimizaciones y lanzadores",
+    "de": "Gaming-Zentrum mit Optimierungen und Launchern",
+    "fr": "Centre de jeux avec optimisations et lanceurs",
+    "it": "Centro giochi con ottimizzazioni e launcher",
+    "pt": "Centro de jogos com otimizações e lançadores",
+    "ro": "Centru de jocuri cu optimizări și lansatoare",
+    "ru": "Игровой центр с оптимизациями и лаунчерами"
+   }
+  ],
+  "package": "soplos-welcome",
+  "name": "Welcome",
+  "group": "system",
+  "desktop": null,
+  "bootloader": null,
+  "text": {
+   "en": {
+    "summary": "Welcome and system setup application for Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "A welcome application for new users of Soplos Linux. Provides easy access to common system configuration and software installation tasks: driver setup, recommended applications, kernel management, security tools, customization and gaming optimizations."
+     }
+    ]
+   },
+   "es": {
+    "summary": "Aplicación de bienvenida y configuración para Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "Aplicación de bienvenida para nuevos usuarios de Soplos Linux. Proporciona acceso rápido a la configuración del sistema y tareas de instalación: instalación de controladores, aplicaciones recomendadas, gestión de kernels, herramientas de seguridad, personalización y optimizaciones para juegos."
+     }
+    ]
+   },
+   "de": {
+    "summary": "Willkommens- und Einrichtungsanwendung für Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "Willkommensanwendung für neue Benutzer von Soplos Linux. Bietet einfachen Zugriff auf gängige Systemkonfigurationen und Softwareinstallationen: Treiber, empfohlene Anwendungen, Kernelverwaltung, Sicherheitswerkzeuge, Anpassungen und Gaming-Optimierungen."
+     }
+    ]
+   },
+   "fr": {
+    "summary": "Application d'accueil et de configuration pour Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "Application d'accueil pour les nouveaux utilisateurs de Soplos Linux. Fournit un accès facile à la configuration du système et à l'installation de logiciels : pilotes, applications recommandées, gestion des noyaux, outils de sécurité, personnalisation et optimisations pour les jeux."
+     }
+    ]
+   },
+   "it": {
+    "summary": "Applicazione di benvenuto e configurazione per Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "Applicazione di benvenuto per i nuovi utenti di Soplos Linux. Offre facile accesso alla configurazione del sistema e alle attività di installazione: driver, applicazioni consigliate, gestione dei kernel, strumenti di sicurezza, personalizzazione e ottimizzazioni per i giochi."
+     }
+    ]
+   },
+   "pt": {
+    "summary": "Aplicação de boas-vindas e configuração para o Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "Aplicação de boas-vindas para novos utilizadores do Soplos Linux. Facilita o acesso à configuração do sistema e tarefas de instalação: controladores, aplicações recomendadas, gestão de kernels, ferramentas de segurança, personalização e otimizações para jogos."
+     }
+    ]
+   },
+   "ro": {
+    "summary": "Aplicație de bun venit și configurare pentru Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "Aplicație de bun venit pentru noii utilizatori de Soplos Linux. Oferă acces rapid la configurarea sistemului și instalarea software-ului: drivere, aplicații recomandate, gestionarea kernelurilor, securitate, personalizare și optimizări pentru jocuri."
+     }
+    ]
+   },
+   "ru": {
+    "summary": "Приложение приветствия и настройки для Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "Приложение приветствия для новых пользователей Soplos Linux. Обеспечивает быстрый доступ к настройке системы и установке программ: установка драйверов, рекомендуемые приложения, управление ядрами, безопасность, персонализация и оптимизация для игр."
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "kernel-installer",
+  "shots": [
+   {
+    "en": "Build assistant: choose what you will use the computer for",
+    "es": "Asistente de compilación: elige para qué usarás el equipo",
+    "de": "Kompilierassistent: Wählen Sie den Verwendungszweck des Computers",
+    "fr": "Assistant de compilation : choisissez l'usage de l'ordinateur",
+    "it": "Assistente di compilazione: scegli a cosa userai il computer",
+    "pt": "Assistente de compilação: escolha para que vai usar o computador",
+    "ro": "Asistent de compilare: alege pentru ce vei folosi calculatorul",
+    "ru": "Мастер сборки: выберите, для чего вы будете использовать компьютер"
+   },
+   {
+    "en": "Ready-made kernels of Soplos, Debian, XanMod and Liquorix",
+    "es": "Kernels ya hechos de Soplos, Debian, XanMod y Liquorix",
+    "de": "Fertige Kernel von Soplos, Debian, XanMod und Liquorix",
+    "fr": "Noyaux prêts à l'emploi de Soplos, Debian, XanMod et Liquorix",
+    "it": "Kernel già pronti di Soplos, Debian, XanMod e Liquorix",
+    "pt": "Kernels prontos de Soplos, Debian, XanMod e Liquorix",
+    "ro": "Kernele gata făcute de la Soplos, Debian, XanMod și Liquorix",
+    "ru": "Готовые ядра Soplos, Debian, XanMod и Liquorix"
+   },
+   {
+    "en": "The kernels installed on this computer",
+    "es": "Los kernels instalados en este equipo",
+    "de": "Die auf diesem Computer installierten Kernel",
+    "fr": "Les noyaux installés sur cet ordinateur",
+    "it": "I kernel installati su questo computer",
+    "pt": "Os kernels instalados neste computador",
+    "ro": "Kernelele instalate pe acest calculator",
+    "ru": "Ядра, установленные на этом компьютере"
+   },
+   {
+    "en": "Secure Boot guide, step by step",
+    "es": "Guía de Secure Boot, paso a paso",
+    "de": "Secure-Boot-Anleitung, Schritt für Schritt",
+    "fr": "Guide Secure Boot, pas à pas",
+    "it": "Guida a Secure Boot, passo dopo passo",
+    "pt": "Guia do Secure Boot, passo a passo",
+    "ro": "Ghid Secure Boot, pas cu pas",
+    "ru": "Руководство по Secure Boot, шаг за шагом"
+   }
+  ],
+  "package": "soplos-kernel-installer",
+  "name": "Kernel Installer",
+  "group": "system",
+  "desktop": null,
+  "bootloader": null,
+  "text": {
+   "en": {
+    "summary": "Build and install Linux kernels on Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "Soplos Kernel Installer builds your own Linux kernel with an assistant, installs ready-made kernels from Soplos, Debian, XanMod and Liquorix, and sets up Secure Boot step by step."
+     },
+     {
+      "item": true,
+      "text": "An assistant that asks what the computer is for and ends in a recipe you can edit before the build"
+     },
+     {
+      "item": true,
+      "text": "Release candidates available, to help Soplos find failures and make patches"
+     },
+     {
+      "item": true,
+      "text": "Ready-made kernels of Soplos, Debian, XanMod and Liquorix, with their repositories added for you"
+     },
+     {
+      "item": true,
+      "text": "Secure Boot as a guide for GRUB, systemd-boot and Limine: your own key, signed kernels and bootloaders, and a check of the whole chain"
+     },
+     {
+      "item": true,
+      "text": "NVIDIA drivers patched for the new kernel before it is installed"
+     },
+     {
+      "item": true,
+      "text": "Available in 8 languages (ES, EN, FR, PT, DE, IT, RU, RO)"
+     }
+    ]
+   },
+   "es": {
+    "summary": "Compila e instala kernels de Linux en Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "Soplos Kernel Installer compila tu propio kernel de Linux con un asistente, instala kernels ya preparados de Soplos, Debian, XanMod y Liquorix, y configura Secure Boot paso a paso."
+     },
+     {
+      "item": true,
+      "text": "Un asistente que pregunta para qué es el equipo y termina en una receta que puedes editar antes de compilar"
+     },
+     {
+      "item": true,
+      "text": "Versiones candidatas disponibles, para ayudar a Soplos a encontrar fallos y hacer parches"
+     },
+     {
+      "item": true,
+      "text": "Kernels ya preparados de Soplos, Debian, XanMod y Liquorix, con sus repositorios añadidos por ti"
+     },
+     {
+      "item": true,
+      "text": "Secure Boot como guía para GRUB, systemd-boot y Limine: tu propia clave, kernels y cargadores firmados, y una comprobación de toda la cadena"
+     },
+     {
+      "item": true,
+      "text": "Drivers de NVIDIA parcheados para el kernel nuevo antes de instalarlo"
+     },
+     {
+      "item": true,
+      "text": "Disponible en 8 idiomas (ES, EN, FR, PT, DE, IT, RU, RO)"
+     }
+    ]
+   },
+   "de": {
+    "summary": "Linux-Kernel auf Soplos Linux kompilieren und installieren",
+    "body": [
+     {
+      "item": false,
+      "text": "Soplos Kernel Installer kompiliert mit einem Assistenten deinen eigenen Linux-Kernel, installiert fertige Kernel von Soplos, Debian, XanMod und Liquorix und richtet Secure Boot Schritt für Schritt ein."
+     },
+     {
+      "item": true,
+      "text": "Ein Assistent, der fragt, wofür der Computer da ist, und in einem Rezept endet, das du vor dem Bauen ändern kannst"
+     },
+     {
+      "item": true,
+      "text": "Release-Kandidaten verfügbar, damit Soplos Fehler findet und Patches erstellt"
+     },
+     {
+      "item": true,
+      "text": "Fertige Kernel von Soplos, Debian, XanMod und Liquorix, mit ihren Repositories, die für dich hinzugefügt werden"
+     },
+     {
+      "item": true,
+      "text": "Secure Boot als Anleitung für GRUB, systemd-boot und Limine: dein eigener Schlüssel, signierte Kernel und Bootloader und eine Prüfung der ganzen Kette"
+     },
+     {
+      "item": true,
+      "text": "NVIDIA-Treiber, die vor der Installation für den neuen Kernel gepatcht werden"
+     },
+     {
+      "item": true,
+      "text": "In 8 Sprachen verfügbar (ES, EN, FR, PT, DE, IT, RU, RO)"
+     }
+    ]
+   },
+   "fr": {
+    "summary": "Compilez et installez des noyaux Linux sur Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "Soplos Kernel Installer compile votre propre noyau Linux avec un assistant, installe des noyaux prêts à l'emploi de Soplos, Debian, XanMod et Liquorix, et configure Secure Boot pas à pas."
+     },
+     {
+      "item": true,
+      "text": "Un assistant qui demande à quoi sert l'ordinateur et finit par une recette modifiable avant la compilation"
+     },
+     {
+      "item": true,
+      "text": "Versions candidates disponibles, pour aider Soplos à trouver des défauts et à faire des correctifs"
+     },
+     {
+      "item": true,
+      "text": "Noyaux prêts à l'emploi de Soplos, Debian, XanMod et Liquorix, avec leurs dépôts ajoutés pour vous"
+     },
+     {
+      "item": true,
+      "text": "Secure Boot comme guide pour GRUB, systemd-boot et Limine : votre propre clé, noyaux et chargeurs signés, et une vérification de toute la chaîne"
+     },
+     {
+      "item": true,
+      "text": "Pilotes NVIDIA corrigés pour le nouveau noyau avant son installation"
+     },
+     {
+      "item": true,
+      "text": "Disponible en 8 langues (ES, EN, FR, PT, DE, IT, RU, RO)"
+     }
+    ]
+   },
+   "it": {
+    "summary": "Compila e installa kernel Linux su Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "Soplos Kernel Installer compila il tuo kernel Linux con un assistente, installa kernel già pronti di Soplos, Debian, XanMod e Liquorix, e configura Secure Boot passo dopo passo."
+     },
+     {
+      "item": true,
+      "text": "Un assistente che chiede a cosa serve il computer e finisce in una ricetta che puoi modificare prima di compilare"
+     },
+     {
+      "item": true,
+      "text": "Release candidate disponibili, per aiutare Soplos a trovare difetti e a fare patch"
+     },
+     {
+      "item": true,
+      "text": "Kernel già pronti di Soplos, Debian, XanMod e Liquorix, con i loro repository aggiunti per te"
+     },
+     {
+      "item": true,
+      "text": "Secure Boot come guida per GRUB, systemd-boot e Limine: la tua chiave, kernel e bootloader firmati, e un controllo dell'intera catena"
+     },
+     {
+      "item": true,
+      "text": "Driver NVIDIA corretti per il nuovo kernel prima di installarlo"
+     },
+     {
+      "item": true,
+      "text": "Disponibile in 8 lingue (ES, EN, FR, PT, DE, IT, RU, RO)"
+     }
+    ]
+   },
+   "pt": {
+    "summary": "Compile e instale kernels Linux no Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "O Soplos Kernel Installer compila o seu próprio kernel Linux com um assistente, instala kernels já prontos do Soplos, Debian, XanMod e Liquorix, e configura o Secure Boot passo a passo."
+     },
+     {
+      "item": true,
+      "text": "Um assistente que pergunta para que serve o computador e termina numa receita que pode editar antes de compilar"
+     },
+     {
+      "item": true,
+      "text": "Versões candidatas disponíveis, para ajudar o Soplos a encontrar falhas e a fazer patches"
+     },
+     {
+      "item": true,
+      "text": "Kernels já prontos do Soplos, Debian, XanMod e Liquorix, com os seus repositórios adicionados por si"
+     },
+     {
+      "item": true,
+      "text": "Secure Boot como guia para GRUB, systemd-boot e Limine: a sua própria chave, kernels e carregadores assinados, e uma verificação de toda a cadeia"
+     },
+     {
+      "item": true,
+      "text": "Drivers da NVIDIA corrigidos para o kernel novo antes de o instalar"
+     },
+     {
+      "item": true,
+      "text": "Disponível em 8 idiomas (ES, EN, FR, PT, DE, IT, RU, RO)"
+     }
+    ]
+   },
+   "ro": {
+    "summary": "Compilează și instalează kernele Linux pe Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "Soplos Kernel Installer compilează propriul tău kernel Linux cu un asistent, instalează kernele gata făcute de la Soplos, Debian, XanMod și Liquorix și configurează Secure Boot pas cu pas."
+     },
+     {
+      "item": true,
+      "text": "Un asistent care întreabă pentru ce este calculatorul și se termină într-o rețetă pe care o poți edita înainte de compilare"
+     },
+     {
+      "item": true,
+      "text": "Versiuni candidate disponibile, pentru a ajuta Soplos să găsească defecte și să facă patch-uri"
+     },
+     {
+      "item": true,
+      "text": "Kernele gata făcute de la Soplos, Debian, XanMod și Liquorix, cu depozitele lor adăugate pentru tine"
+     },
+     {
+      "item": true,
+      "text": "Secure Boot ca ghid pentru GRUB, systemd-boot și Limine: propria ta cheie, kernele și încărcătoare semnate și o verificare a întregului lanț"
+     },
+     {
+      "item": true,
+      "text": "Drivere NVIDIA corectate pentru kernelul nou înainte de a-l instala"
+     },
+     {
+      "item": true,
+      "text": "Disponibil în 8 limbi (ES, EN, FR, PT, DE, IT, RU, RO)"
+     }
+    ]
+   },
+   "ru": {
+    "summary": "Сборка и установка ядер Linux в Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "Soplos Kernel Installer собирает ваше собственное ядро Linux с помощью помощника, устанавливает готовые ядра Soplos, Debian, XanMod и Liquorix и настраивает Secure Boot шаг за шагом."
+     },
+     {
+      "item": true,
+      "text": "Помощник, который спрашивает, для чего нужен компьютер, и заканчивается рецептом, который можно изменить перед сборкой"
+     },
+     {
+      "item": true,
+      "text": "Доступны кандидаты в релиз, чтобы помочь Soplos находить ошибки и делать патчи"
+     },
+     {
+      "item": true,
+      "text": "Готовые ядра Soplos, Debian, XanMod и Liquorix, репозитории которых добавляются за вас"
+     },
+     {
+      "item": true,
+      "text": "Secure Boot в виде руководства для GRUB, systemd-boot и Limine: ваш собственный ключ, подписанные ядра и загрузчики и проверка всей цепочки"
+     },
+     {
+      "item": true,
+      "text": "Драйверы NVIDIA, исправленные для нового ядра перед его установкой"
+     },
+     {
+      "item": true,
+      "text": "Доступно на 8 языках (ES, EN, FR, PT, DE, IT, RU, RO)"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "repo-selector",
+  "shots": [
+   {
+    "en": "Repositories list, with repos enabled or disabled per source",
+    "es": "Lista de repositorios con activación y desactivación por fuente",
+    "de": "Paketquellen-Liste mit Aktivierung oder Deaktivierung pro Quelle",
+    "fr": "Liste des dépôts avec activation ou désactivation par source",
+    "it": "Elenco dei repository con attivazione o disattivazione per sorgente",
+    "pt": "Lista de repositórios com ativação ou desativação por fonte",
+    "ro": "Lista depozitelor cu activare sau dezactivare per sursă",
+    "ru": "Список репозиториев с включением и отключением по источникам"
+   },
+   {
+    "en": "Sources Generator: choosing distribution, components and mirror",
+    "es": "Generador de fuentes: selección de distribución, componentes y espejo",
+    "de": "Quellengenerator: Auswahl von Distribution, Komponenten und Spiegelserver",
+    "fr": "Générateur de sources : choix de la distribution, des composants et du miroir",
+    "it": "Generatore di sorgenti: selezione di distribuzione, componenti e mirror",
+    "pt": "Gerador de fontes: escolha de distribuição, componentes e espelho",
+    "ro": "Generator de surse: alegerea distribuției, componentelor și oglinzii",
+    "ru": "Генератор источников: выбор дистрибутива, компонентов и зеркала"
+   },
+   {
+    "en": "Sources Generator: live mirror speed test",
+    "es": "Generador de fuentes: prueba de velocidad de espejos en tiempo real",
+    "de": "Quellengenerator: Live-Geschwindigkeitstest der Spiegelserver",
+    "fr": "Générateur de sources : test de vitesse des miroirs en direct",
+    "it": "Generatore di sorgenti: test di velocità dei mirror in tempo reale",
+    "pt": "Gerador de fontes: teste de velocidade de espelhos em tempo real",
+    "ro": "Generator de surse: test de viteză a oglinzilor în timp real",
+    "ru": "Генератор источников: проверка скорости зеркал в реальном времени"
+   },
+   {
+    "en": "GPG Keys: imported Debian and third-party signing keys",
+    "es": "Claves GPG: claves de firma de Debian y de terceros importadas",
+    "de": "GPG-Schlüssel: importierte Debian- und Drittanbieter-Signaturschlüssel",
+    "fr": "Clés GPG : clés de signature Debian et tierces importées",
+    "it": "Chiavi GPG: chiavi di firma Debian e di terze parti importate",
+    "pt": "Chaves GPG: chaves de assinatura do Debian e de terceiros importadas",
+    "ro": "Chei GPG: chei de semnare Debian și terțe importate",
+    "ru": "Ключи GPG: импортированные ключи подписи Debian и сторонних репозиториев"
+   }
+  ],
+  "package": "soplos-repo-selector",
+  "name": "Repo Selector",
+  "group": "system",
+  "desktop": null,
+  "bootloader": null,
+  "text": {
+   "en": {
+    "summary": "Advanced APT repository manager for Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "Soplos Repo Selector manages APT software repositories for Soplos Linux: enable or disable repositories, modernize legacy .list files to DEB822 .sources, find the fastest mirrors with a real speed test, and manage GPG signing keys."
+     }
+    ]
+   },
+   "es": {
+    "summary": "Gestor avanzado de repositorios APT para Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "El Selector de Repositorios de Soplos gestiona los repositorios de software APT para Soplos Linux: activar o desactivar repositorios, modernizar archivos .list al formato DEB822 .sources, encontrar los espejos más rápidos con test de velocidad real y gestionar claves de firma GPG."
+     }
+    ]
+   },
+   "de": {
+    "summary": "Erweiterte APT-Paketquellen-Verwaltung für Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "Die Soplos Paketquellen-Auswahl verwaltet APT-Softwarequellen für Soplos Linux: Aktivieren oder Deaktivieren von Paketquellen, Modernisieren alter .list-Dateien in das DEB822 .sources-Format, Ermitteln der schnellsten Spiegelserver und Verwalten von GPG-Signaturschlüsseln."
+     }
+    ]
+   },
+   "fr": {
+    "summary": "Gestionnaire avancé de dépôts APT pour Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "Le sélecteur de dépôts Soplos gère les dépôts logiciels APT pour Soplos Linux : activer ou désactiver des dépôts, convertir les anciens fichiers .list au format DEB822 .sources, trouver les miroirs les plus rapides et gérer les clés GPG."
+     }
+    ]
+   },
+   "it": {
+    "summary": "Gestore avanzato di repository APT per Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "Il Selettore di Repository di Soplos gestisce i repository software APT per Soplos Linux: attiva o disattiva repository, aggiorna i vecchi file .list al formato DEB822 .sources, trova i mirror più veloci e gestisce le chiavi di firma GPG."
+     }
+    ]
+   },
+   "pt": {
+    "summary": "Gestor avançado de repositórios APT para o Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "O Seletor de Repositórios do Soplos gere os repositórios de software APT para o Soplos Linux: ativar ou desativar repositórios, modernizar ficheiros .list antigos para o formato DEB822 .sources, encontrar os espelhos mais rápidos e gerir chaves GPG."
+     }
+    ]
+   },
+   "ro": {
+    "summary": "Manager avansat de depozite APT pentru Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "Selectorul de depozite Soplos gestionează depozitele de software APT pentru Soplos Linux: activați sau dezactivați depozite, modernizați fișierele .list vechi în format DEB822 .sources, găsiți cele mai rapide oglinzi și gestionați cheile GPG."
+     }
+    ]
+   },
+   "ru": {
+    "summary": "Расширенный менеджер репозиториев APT для Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "Выбор репозиториев Soplos управляет репозиториями программ APT для Soplos Linux: включение и отключение репозиториев, перевод старых файлов .list в формат DEB822 .sources, поиск быстрейших зеркал с тестом скорости и управление ключами подписи GPG."
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "system-service",
+  "shots": [
+   {
+    "en": "Overview: the state of the services at a glance",
+    "es": "Vista general: el estado de los servicios de un vistazo",
+    "de": "Übersicht: der Zustand der Dienste auf einen Blick",
+    "fr": "Vue d'ensemble : l'état des services en un coup d'œil",
+    "it": "Panoramica: lo stato dei servizi a colpo d'occhio",
+    "pt": "Visão geral: o estado dos serviços de relance",
+    "ro": "Prezentare generală: starea serviciilor dintr-o privire",
+    "ru": "Обзор: состояние служб с первого взгляда"
+   },
+   {
+    "en": "Services: control, enable and inspect each one",
+    "es": "Servicios: controlar, habilitar e inspeccionar cada uno",
+    "de": "Dienste: jeden einzelnen steuern, aktivieren und prüfen",
+    "fr": "Services : contrôler, activer et inspecter chacun",
+    "it": "Servizi: controllare, abilitare e ispezionare ognuno",
+    "pt": "Serviços: controlar, ativar e inspecionar cada um",
+    "ro": "Servicii: controlează, activează și inspectează fiecare",
+    "ru": "Службы: управление, включение и проверка каждой"
+   },
+   {
+    "en": "Timers: the scheduled tasks, when they run and how often",
+    "es": "Temporizadores: las tareas programadas, cuándo se ejecutan y con qué frecuencia",
+    "de": "Timer: die geplanten Aufgaben, wann und wie oft sie laufen",
+    "fr": "Minuteurs : les tâches planifiées, quand et à quelle fréquence",
+    "it": "Timer: le attività pianificate, quando e con quale frequenza vengono eseguite",
+    "pt": "Temporizadores: as tarefas agendadas, quando e com que frequência são executadas",
+    "ro": "Temporizatoare: sarcinile programate, când și cât de des rulează",
+    "ru": "Таймеры: запланированные задачи, когда и как часто они выполняются"
+   },
+   {
+    "en": "Logs: the journal of the whole system or of one service, with search and export",
+    "es": "Registros: el diario de todo el sistema o de un servicio, con búsqueda y exportación",
+    "de": "Protokolle: das Journal des ganzen Systems oder eines Dienstes, mit Suche und Export",
+    "fr": "Journaux : le journal de tout le système ou d'un service, avec recherche et export",
+    "it": "Registri: il journal di tutto il sistema o di un servizio, con ricerca ed esportazione",
+    "pt": "Registos: o diário de todo o sistema ou de um serviço, com pesquisa e exportação",
+    "ro": "Jurnale: jurnalul întregului sistem sau al unui serviciu, cu căutare și export",
+    "ru": "Журналы: журнал всей системы или одной службы, с поиском и экспортом"
+   },
+   {
+    "en": "Diagnosis: what is broken and what can be repaired",
+    "es": "Diagnóstico: qué está roto y qué se puede reparar",
+    "de": "Diagnose: was defekt ist und was repariert werden kann",
+    "fr": "Diagnostic : ce qui est cassé et ce qui peut être réparé",
+    "it": "Diagnosi: cosa è rotto e cosa può essere riparato",
+    "pt": "Diagnóstico: o que está avariado e o que pode ser reparado",
+    "ro": "Diagnostic: ce este defect și ce poate fi reparat",
+    "ru": "Диагностика: что сломано и что можно починить"
+   },
+   {
+    "en": "Optimization: suggestions to turn off what this computer does not need",
+    "es": "Optimización: sugerencias para desactivar lo que este equipo no necesita",
+    "de": "Optimierung: Vorschläge, was dieser Computer nicht braucht und abgeschaltet werden kann",
+    "fr": "Optimisation : suggestions pour désactiver ce dont cet ordinateur n'a pas besoin",
+    "it": "Ottimizzazione: suggerimenti per disattivare ciò che questo computer non usa",
+    "pt": "Otimização: sugestões para desativar o que este computador não precisa",
+    "ro": "Optimizare: sugestii pentru a opri ce nu îi trebuie acestui calculator",
+    "ru": "Оптимизация: предложения отключить то, что этому компьютеру не нужно"
+   },
+   {
+    "en": "Boot analysis: how long the system takes to boot and what slows it down",
+    "es": "Análisis de arranque: cuánto tarda en arrancar el sistema y qué lo retrasa",
+    "de": "Startanalyse: wie lange der Systemstart dauert und was ihn bremst",
+    "fr": "Analyse du démarrage : la durée du démarrage du système et ce qui le ralentit",
+    "it": "Analisi dell'avvio: quanto impiega il sistema ad avviarsi e cosa lo rallenta",
+    "pt": "Análise de arranque: quanto tempo o sistema demora a arrancar e o que o atrasa",
+    "ro": "Analiza pornirii: cât durează pornirea sistemului și ce o încetinește",
+    "ru": "Анализ загрузки: сколько времени грузится система и что её замедляет"
+   },
+   {
+    "en": "History of every change, with undo",
+    "es": "Historial de cada cambio, con deshacer",
+    "de": "Verlauf jeder Änderung, mit Rückgängig",
+    "fr": "Historique de chaque modification, avec annulation",
+    "it": "Cronologia di ogni modifica, con annulla",
+    "pt": "Histórico de cada alteração, com desfazer",
+    "ro": "Istoricul fiecărei modificări, cu anulare",
+    "ru": "История каждого изменения с возможностью отмены"
+   }
+  ],
+  "package": "soplos-system-service",
+  "name": "System Service",
+  "group": "system",
+  "desktop": null,
+  "bootloader": null,
+  "text": {
+   "en": {
+    "summary": "Systemd service manager for Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "Soplos System Service shows what the systemd services of the computer are doing and lets you control them: start, stop, restart, enable and disable services and timers, read the system and per-service logs, see how long the system takes to boot and what slows it down, and get suggestions about what this computer does not need. Every change is recorded in a history and can be undone. A diagnosis page tells what is broken, based on what systemd and the package system report, and repairs it with apt, dpkg or systemctl after showing what will change."
+     }
+    ]
+   },
+   "es": {
+    "summary": "Gestor de servicios systemd para Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "Soplos System Service muestra el estado de los servicios systemd del equipo y permite controlarlos: iniciar, detener, reiniciar, habilitar y deshabilitar servicios y temporizadores, leer el registro del sistema y de cada servicio, ver cuánto tarda el arranque y qué lo ralentiza, y obtener sugerencias sobre lo que este equipo no necesita. Cada cambio queda registrado en el historial y puede deshacerse. Una página de diagnóstico indica qué está roto, basándose en lo que informan systemd y el sistema de paquetes, y lo repara con apt, dpkg o systemctl mostrando primero qué cambiará."
+     }
+    ]
+   },
+   "de": {
+    "summary": "Systemd-Dienstverwaltung für Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "Soplos System Service zeigt den Zustand der systemd-Dienste des Computers und erlaubt deren Steuerung: Starten, Stoppen, Neustarten, Aktivieren und Deaktivieren von Diensten und Timern, Lesen der System- und Dienstprotokolle, Anzeigen der Bootdauer und was sie verlangsamt, sowie Vorschläge, was dieser Computer nicht benötigt. Jede Änderung wird im Verlauf gespeichert und kann rückgängig gemacht werden. Eine Diagnoseseite zeigt, was defekt ist, und repariert es mit apt, dpkg oder systemctl."
+     }
+    ]
+   },
+   "fr": {
+    "summary": "Gestionnaire de services systemd pour Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "Soplos System Service affiche l'état des services systemd de l'ordinateur et permet de les contrôler : démarrer, arrêter, redémarrer, activer et désactiver les services et minuteries, lire les journaux du système et par service, voir la durée du démarrage et ce qui le ralentit, et obtenir des suggestions sur ce dont cet ordinateur n'a pas besoin. Chaque modification est enregistrée dans un historique et peut être annulée. Une page de diagnostic indique ce qui est cassé et le répare avec apt, dpkg ou systemctl après avoir montré ce qui changera."
+     }
+    ]
+   },
+   "it": {
+    "summary": "Gestore dei servizi systemd per Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "Soplos System Service mostra lo stato dei servizi systemd del computer e consente di controllarli: avviare, fermare, riavviare, abilitare e disabilitare servizi e timer, leggere i log di sistema e per servizio, vedere quanto impiega l'avvio e cosa lo rallenta, e ottenere suggerimenti su ciò di cui questo computer non ha bisogno. Ogni modifica viene registrata nella cronologia e può essere annullata. Una pagina di diagnosi indica cosa è rotto e lo ripara con apt, dpkg o systemctl mostrando prima cosa cambierà."
+     }
+    ]
+   },
+   "pt": {
+    "summary": "Gestor de serviços systemd para Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "Soplos System Service mostra o estado dos serviços systemd do computador e permite controlá-los: iniciar, parar, reiniciar, ativar e desativar serviços e temporizadores, ler os registos do sistema e por serviço, ver quanto tempo demora o arranque e o que o atrasa, e obter sugestões sobre o que este computador não precisa. Cada alteração fica registada no histórico e pode ser desfeita. Uma página de diagnóstico indica o que está avariado e repara-o com apt, dpkg ou systemctl mostrando primeiro o que vai mudar."
+     }
+    ]
+   },
+   "ro": {
+    "summary": "Manager de servicii systemd pentru Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "Soplos System Service arată starea serviciilor systemd ale computerului și permite controlul lor: pornire, oprire, repornire, activare și dezactivare a serviciilor și timerelor, citirea jurnalelor de sistem și per serviciu, vizualizarea duratei de pornire și a cauzelor întârzierii, și sugestii despre ce nu are nevoie acest computer. Fiecare modificare este înregistrată în istoric și poate fi anulată. O pagină de diagnostic arată ce este defect și îl repară cu apt, dpkg sau systemctl după ce arată ce se va schimba."
+     }
+    ]
+   },
+   "ru": {
+    "summary": "Менеджер служб systemd для Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "Soplos System Service показывает состояние служб systemd компьютера и позволяет управлять ими: запускать, останавливать, перезапускать, включать и отключать службы и таймеры, читать системные журналы и журналы отдельных служб, видеть время загрузки и что её замедляет, а также получать рекомендации о том, что этому компьютеру не нужно. Каждое изменение записывается в историю и может быть отменено. Страница диагностики показывает, что сломано, и исправляет это с помощью apt, dpkg или systemctl, предварительно показывая, что изменится."
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "sys-cleaner",
+  "shots": [
+   {
+    "en": "Basic program: health ring and one standard cleanup",
+    "es": "Programa básico: anillo de salud y limpieza estándar en un clic",
+    "de": "Basisprogramm: Systemzustandsring und Standardbereinigung",
+    "fr": "Programme de base : jauge de santé et nettoyage standard",
+    "it": "Programma base: anello di stato e pulizia standard",
+    "pt": "Programa básico: indicador de saúde e limpeza padrão",
+    "ro": "Program de bază: inel de stare și o curățare standard",
+    "ru": "Базовая программа: кольцо состояния и стандартная очистка"
+   },
+   {
+    "en": "Advanced program: Overview with space by category, storage and system card",
+    "es": "Programa avanzado: visión general con espacio por categoría y tarjeta del sistema",
+    "de": "Erweitertes Programm: Übersicht mit Speicher nach Kategorie und Systemkarte",
+    "fr": "Programme avancé : vue d'ensemble avec espace par catégorie et carte système",
+    "it": "Programma avanzato: panoramica con spazio per categoria e scheda di sistema",
+    "pt": "Programa avançado: visão geral com espaço por categoria e estado do sistema",
+    "ro": "Program avansat: prezentare generală cu spațiu pe categorii și card de sistem",
+    "ru": "Расширенная программа: обзор с местом по категориям и карточка системы"
+   },
+   {
+    "en": "Languages: one row per language, with its regional variants grouped and risk labels",
+    "es": "Idiomas: una fila por idioma con variantes regionales agrupadas y etiquetas de riesgo",
+    "de": "Sprachen: eine Zeile pro Sprache mit Varianten und Risikokennzeichnung",
+    "fr": "Langues : une ligne par langue avec variantes régionales et étiquettes de risque",
+    "it": "Lingue: una riga per lingua con varianti raggruppate ed etichette di rischio",
+    "pt": "Idiomas: uma linha por idioma com variantes agrupadas e etiquetas de risco",
+    "ro": "Limbi: un rând pe limbă cu variante regionale grupate și etichete de risc",
+    "ru": "Языки: одна строка на язык с группировкой региональных вариантов и метками риска"
+   },
+   {
+    "en": "History with a receipt for every cleanup",
+    "es": "Historial con informe detallado de cada limpieza realizada",
+    "de": "Verlauf mit detailliertem Protokoll für jede Bereinigung",
+    "fr": "Historique avec reçu détaillé pour chaque nettoyage",
+    "it": "Cronologia con ricevuta dettagliata per ogni pulizia",
+    "pt": "Histórico com relatório detalhado de cada limpeza realizada",
+    "ro": "Istoric cu raport detaliat pentru fiecare curățare",
+    "ru": "История с подробным отчётом по каждой очистке"
+   }
+  ],
+  "package": "soplos-sys-cleaner",
+  "name": "Sys Cleaner",
+  "group": "system",
+  "desktop": null,
+  "bootloader": null,
+  "text": {
+   "en": {
+    "summary": "System cleaner and maintenance tool for Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "Soplos Sys Cleaner scans the system for reclaimable disk space — APT cache, old kernels, unused drivers and firmware, unused languages and documentation, orphaned packages, system logs, temporary files, and Flatpak/Snap leftovers — and shows a clear preview of everything it found before removing anything. A basic program offers one standard cleanup, and an advanced one gives access to every page."
+     }
+    ]
+   },
+   "es": {
+    "summary": "Herramienta de limpieza y mantenimiento del sistema para Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "El Limpiador del Sistema de Soplos analiza el sistema en busca de espacio recuperable: caché de APT, núcleos antiguos, controladores y firmware sin usar, idiomas y manuales no utilizados, paquetes huérfanos, registros del sistema, archivos temporales y restos de Flatpak/Snap, mostrando una vista previa detallada antes de borrar nada. Incluye un modo básico con limpieza estándar en un clic y un modo avanzado con control total."
+     }
+    ]
+   },
+   "de": {
+    "summary": "Systembereinigungs- und Wartungswerkzeug für Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "Die Soplos Systembereinigung analysiert das System auf freigebbaren Speicherplatz: APT-Cache, alte Kernel, ungenutzte Treiber und Firmware, nicht benötigte Sprachen, verwaiste Pakete, Protokolle, temporäre Dateien und Flatpak/Snap-Reste mit einer präzisen Vorschau vor jeder Bereinigung. Beinhaltet ein Standard-Programm sowie einen erweiterten Modus mit allen Detailseiten."
+     }
+    ]
+   },
+   "fr": {
+    "summary": "Outil de nettoyage et de maintenance du système pour Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "Le nettoyeur du système de Soplos recherche l'espace disque récupérable : cache APT, anciens noyaux, pilotes et microprogrammes inutilisés, langues et documentations inutilisées, paquets orphelins, journaux, fichiers temporaires et résidus Flatpak/Snap. Un programme simple propose un nettoyage standard et un mode avancé offre un contrôle total."
+     }
+    ]
+   },
+   "it": {
+    "summary": "Strumento di pulizia e manutenzione del sistema per Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "Il Pulitore di Sistema di Soplos esamina il sistema per liberare spazio su disco: cache APT, vecchi kernel, driver e firmware inutilizzati, lingue non utilizzate, pacchetti orfani, log, file temporanei e residui Flatpak/Snap. Include un programma base per una pulizia rapida e uno avanzato per un controllo totale."
+     }
+    ]
+   },
+   "pt": {
+    "summary": "Ferramenta de limpeza e manutenção do sistema para o Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "O utilitário de Limpeza do Sistema do Soplos analisa o sistema em busca de espaço recuperável: cache APT, kernels antigos, controladores e firmware não utilizados, idiomas e manuais secundários, pacotes órfãos, registos do sistema, ficheiros temporários e resíduos de Flatpak/Snap. Disponibiliza um modo básico com limpeza padrão e um modo avançado para cada secção."
+     }
+    ]
+   },
+   "ro": {
+    "summary": "Instrument de curățare și întreținere a sistemului pentru Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "Curățare Sistem Soplos scanează sistemul pentru recuperarea spațiului pe disc: cache APT, kerneluri vechi, drivere și firmware nefolosite, pachete orfane, jurnale, fișiere temporare și reziduuri Flatpak/Snap. Include un mod de bază cu o curățare standard și un mod avansat complet."
+     }
+    ]
+   },
+   "ru": {
+    "summary": "Инструмент очистки и обслуживания системы для Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "Очистка системы Soplos сканирует систему для освобождения места на диске: кэш APT, старые ядра, неиспользуемые драйверы и прошивки, неиспользуемые языки, потерянные пакеты, журналы, временные файлы и остатки Flatpak/Snap с предварительным просмотром. Включает базовый режим для очистки в один клик и расширенный режим."
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "appimage-manager",
+  "shots": [
+   {
+    "en": "Main window with the hero banner and an integrated AppImage",
+    "es": "Ventana principal con el panel superior y una AppImage integrada",
+    "de": "Hauptfenster mit Hero-Banner und einer integrierten AppImage",
+    "fr": "Fenêtre principale avec la bannière et une AppImage intégrée",
+    "it": "Finestra principale con banner superiore e un'AppImage integrata",
+    "pt": "Janela principal com o painel superior e uma AppImage integrada",
+    "ro": "Fereastra principală cu panoul superior și o AppImage integrată",
+    "ru": "Главное окно с верхним баннером и интегрированным AppImage"
+   },
+   {
+    "en": "Editing an AppImage's name, version, description and categories",
+    "es": "Edición del nombre, versión, descripción y categorías de una AppImage",
+    "de": "Bearbeiten von Name, Version, Beschreibung und Kategorien",
+    "fr": "Édition du nom, de la version, de la description et des catégories",
+    "it": "Modifica di nome, versione, descrizione e categorie di un'AppImage",
+    "pt": "Edição de nome, versão, descrição e categorias de uma AppImage",
+    "ro": "Editarea numelui, versiunii, descrierii și categoriilor unei AppImage",
+    "ru": "Редактирование названия, версии, описания и категорий AppImage"
+   },
+   {
+    "en": "Choosing whether to move the original file or keep a copy when adding",
+    "es": "Elección entre mover el archivo original o conservar una copia al añadir",
+    "de": "Auswahl zwischen Verschieben der Originaldatei oder Behalten einer Kopie",
+    "fr": "Choix entre déplacer le fichier original ou conserver une copie",
+    "it": "Scelta tra spostare il file originale o mantenerne una copia",
+    "pt": "Escolha entre mover o ficheiro original ou manter uma cópia ao adicionar",
+    "ro": "Alegerea între mutarea fișierului original sau păstrarea unei copii",
+    "ru": "Выбор между перемещением исходного файла или сохранением копии"
+   },
+   {
+    "en": "Several AppImages integrated, each with its own icon, size and version",
+    "es": "Varias AppImages integradas con icono, tamaño y versión individuales",
+    "de": "Mehrere integrierte AppImages mit jeweils eigenem Icon, Größe und Version",
+    "fr": "Plusieurs AppImages intégrées avec icône, taille et version",
+    "it": "Diverse AppImage integrate ciascuna con icona, dimensione e versione",
+    "pt": "Várias AppImages integradas com ícone, tamanho e versão individuais",
+    "ro": "Mai multe AppImage integrate cu pictogramă, dimensiune și versiune",
+    "ru": "Несколько интегрированных AppImage со значком, размером и версией"
+   },
+   {
+    "en": "Trying to add an AppImage that's already installed",
+    "es": "Aviso al intentar añadir una AppImage que ya se encuentra instalada",
+    "de": "Warnung beim Versuch, ein bereits installiertes AppImage hinzuzufügen",
+    "fr": "Avertissement lors de l'ajout d'une AppImage déjà installée",
+    "it": "Avviso quando si tenta di aggiungere un'AppImage già installata",
+    "pt": "Aviso ao tentar adicionar uma AppImage que já está instalada",
+    "ro": "Avertisment la încercarea de a adăuga o AppImage deja instalată",
+    "ru": "Предупреждение при попытке добавить уже установленный AppImage"
+   }
+  ],
+  "package": "soplos-appimage-manager",
+  "name": "AppImage Manager",
+  "group": "system",
+  "desktop": null,
+  "bootloader": null,
+  "text": {
+   "en": {
+    "summary": "Manage and integrate AppImage applications",
+    "body": [
+     {
+      "item": false,
+      "text": "Soplos AppImage Manager integrates AppImage applications into the Soplos Linux desktop. It moves AppImages to ~/AppImages/, extracts their icon and metadata, creates menu entries for them, and checks GitHub, GitLab and Codeberg for updates."
+     }
+    ]
+   },
+   "es": {
+    "summary": "Gestionar e integrar aplicaciones AppImage en el escritorio",
+    "body": [
+     {
+      "item": false,
+      "text": "El Gestor de AppImage de Soplos integra aplicaciones AppImage en el escritorio de Soplos Linux. Mueve los paquetes a ~/AppImages/, extrae sus iconos y metadatos, crea accesos en el menú de aplicaciones y comprueba actualizaciones en GitHub, GitLab y Codeberg."
+     }
+    ]
+   },
+   "de": {
+    "summary": "AppImage-Anwendungen auf dem Desktop verwalten und integrieren",
+    "body": [
+     {
+      "item": false,
+      "text": "Die Soplos AppImage-Verwaltung integriert AppImage-Anwendungen in den Soplos Linux Desktop. Sie verschiebt Dateien nach ~/AppImages/, extrahiert Icons und Metadaten, erstellt Menüeinträge und prüft GitHub, GitLab und Codeberg auf Aktualisierungen."
+     }
+    ]
+   },
+   "fr": {
+    "summary": "Gérer et intégrer les applications AppImage sur le bureau",
+    "body": [
+     {
+      "item": false,
+      "text": "Le gestionnaire d'AppImage de Soplos intègre les applications AppImage sur le bureau Soplos Linux. Il déplace les fichiers vers ~/AppImages/, extrait leurs icônes et métadonnées, crée des entrées de menu et vérifie les mises à jour sur GitHub, GitLab et Codeberg."
+     }
+    ]
+   },
+   "it": {
+    "summary": "Gestisci e integra le applicazioni AppImage nel desktop",
+    "body": [
+     {
+      "item": false,
+      "text": "Il Gestore AppImage di Soplos integra le applicazioni AppImage nel desktop di Soplos Linux. Sposta i file in ~/AppImages/, estrae icone e metadati, crea voci di menu e controlla gli aggiornamenti su GitHub, GitLab e Codeberg."
+     }
+    ]
+   },
+   "pt": {
+    "summary": "Gerir e integrar aplicações AppImage no ambiente de trabalho",
+    "body": [
+     {
+      "item": false,
+      "text": "O Gestor de AppImage do Soplos integra aplicações AppImage no ambiente de trabalho do Soplos Linux. Move os ficheiros para ~/AppImages/, extrai ícones e metadados, cria entradas de menu e verifica atualizações no GitHub, GitLab e Codeberg."
+     }
+    ]
+   },
+   "ro": {
+    "summary": "Gestionați și integrați aplicațiile AppImage pe desktop",
+    "body": [
+     {
+      "item": false,
+      "text": "Managerul AppImage Soplos integrează aplicațiile AppImage pe desktopul Soplos Linux. Mută fișierele în ~/AppImages/, extrage pictogramele și metadatele, creează intrări în meniu și verifică actualizările pe GitHub, GitLab și Codeberg."
+     }
+    ]
+   },
+   "ru": {
+    "summary": "Управление и интеграция приложений AppImage на рабочий стол",
+    "body": [
+     {
+      "item": false,
+      "text": "Менеджер AppImage Soplos интегрирует приложения AppImage в рабочий стол Soplos Linux. Перемещает файлы в ~/AppImages/, извлекает значки и метаданные, создаёт пункты меню и проверяет обновления на GitHub, GitLab и Codeberg."
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "webapp-manager",
+  "shots": [
+   {
+    "en": "Main window with the hero banner and the list of WebApps",
+    "es": "Ventana principal con el banner y la lista de aplicaciones web",
+    "de": "Hauptfenster mit dem Banner und der Liste der Web-Apps",
+    "fr": "Fenêtre principale avec la bannière et la liste des applications web",
+    "it": "Finestra principale con il banner e l'elenco delle applicazioni web",
+    "pt": "Janela principal com o banner e a lista de aplicações web",
+    "ro": "Fereastra principală cu bannerul și lista aplicațiilor web",
+    "ru": "Главное окно с баннером и списком веб-приложений"
+   },
+   {
+    "en": "Editing a WebApp's name, address, icon and browser",
+    "es": "Editando el nombre, dirección, icono y navegador de una aplicación web",
+    "de": "Name, Adresse, Symbol und Browser einer Web-App bearbeiten",
+    "fr": "Modification du nom, de l'adresse, de l'icône et du navigateur d'une application web",
+    "it": "Modifica del nome, indirizzo, icona e browser di una web app",
+    "pt": "Editando o nome, endereço, ícone e navegador de uma aplicação web",
+    "ro": "Editarea numelui, adresei, pictogramei și browserului unei aplicații web",
+    "ru": "Редактирование имени, адреса, значка и браузера веб-приложения"
+   },
+   {
+    "en": "Help for the extra browser launch parameters",
+    "es": "Ayuda para los parámetros de lanzamiento del navegador",
+    "de": "Hilfe zu den zusätzlichen Browser-Startparametern",
+    "fr": "Aide pour les paramètres de lancement supplémentaires du navigateur",
+    "it": "Guida ai parametri di avvio extra del browser",
+    "pt": "Ajuda para os parâmetros de lançamento extra do navegador",
+    "ro": "Ajutor pentru parametrii suplimentari de lansare a browserului",
+    "ru": "Справка по дополнительным параметрам запуска браузера"
+   },
+   {
+    "en": "Adding a new WebApp with automatic favicon lookup",
+    "es": "Añadiendo una nueva aplicación web con búsqueda automática de favicon",
+    "de": "Neue Web-App hinzufügen mit automatischer Favicon-Suche",
+    "fr": "Ajout d'une nouvelle application web avec recherche automatique de favicon",
+    "it": "Aggiunta di una nuova web app con ricerca automatica del favicon",
+    "pt": "Adicionando uma nova aplicação web com pesquisa automática de favicon",
+    "ro": "Adăugarea unei noi aplicații web cu căutare automată a favicon-ului",
+    "ru": "Добавление нового веб-приложения с автоматическим поиском favicon"
+   }
+  ],
+  "package": "soplos-webapp-manager",
+  "name": "WebApp Manager",
+  "group": "system",
+  "desktop": null,
+  "bootloader": null,
+  "text": {
+   "en": {
+    "summary": "Create and manage isolated Web Applications",
+    "body": [
+     {
+      "item": false,
+      "text": "Soplos WebApp Manager lets you run websites as native desktop applications. It creates isolated browsing profiles (Site Specific Browsers) so a webapp never shares cookies or open tabs with your main browsing session, using whichever browser you already have installed."
+     }
+    ]
+   },
+   "es": {
+    "summary": "Crea y gestiona aplicaciones web aisladas",
+    "body": [
+     {
+      "item": false,
+      "text": "Soplos WebApp Manager permite ejecutar sitios web como aplicaciones de escritorio nativas. Crea perfiles de navegación aislados (navegadores específicos del sitio) para que una aplicación web nunca comparta cookies ni pestañas abiertas con tu sesión de navegación principal, usando el navegador que ya tengas instalado."
+     }
+    ]
+   },
+   "de": {
+    "summary": "Isolierte Web-Applikationen erstellen und verwalten",
+    "body": [
+     {
+      "item": false,
+      "text": "Soplos WebApp Manager ermöglicht es, Websites als native Desktop-Anwendungen auszuführen. Es erstellt isolierte Browser-Profile (Site Specific Browsers), sodass eine Web-App niemals Cookies oder offene Tabs mit der Hauptbrowser-Sitzung teilt, und verwendet dafür den bereits installierten Browser."
+     }
+    ]
+   },
+   "fr": {
+    "summary": "Créez et gérez des applications web isolées",
+    "body": [
+     {
+      "item": false,
+      "text": "Soplos WebApp Manager vous permet d'exécuter des sites web comme des applications de bureau natives. Il crée des profils de navigation isolés (navigateurs spécifiques au site) afin qu'une application web ne partage jamais les cookies ni les onglets ouverts avec votre session de navigation principale, en utilisant le navigateur déjà installé."
+     }
+    ]
+   },
+   "it": {
+    "summary": "Crea e gestisci applicazioni web isolate",
+    "body": [
+     {
+      "item": false,
+      "text": "Soplos WebApp Manager consente di eseguire siti web come applicazioni desktop native. Crea profili di navigazione isolati (browser specifici del sito) in modo che una web app non condivida mai cookie o schede aperte con la sessione di navigazione principale, utilizzando il browser già installato."
+     }
+    ]
+   },
+   "pt": {
+    "summary": "Crie e gira aplicações web isoladas",
+    "body": [
+     {
+      "item": false,
+      "text": "O Soplos WebApp Manager permite executar sites como aplicações de desktop nativas. Cria perfis de navegação isolados (navegadores específicos do site) para que uma aplicação web nunca partilhe cookies nem separadores abertos com a sessão de navegação principal, usando o navegador que já tem instalado."
+     }
+    ]
+   },
+   "ro": {
+    "summary": "Creați și gestionați aplicații web izolate",
+    "body": [
+     {
+      "item": false,
+      "text": "Soplos WebApp Manager vă permite să rulați site-uri web ca aplicații desktop native. Creează profiluri de navigare izolate (browsere specifice site-ului) astfel încât o aplicație web să nu partajeze niciodată cookie-uri sau file deschise cu sesiunea principală de navigare, folosind browserul deja instalat."
+     }
+    ]
+   },
+   "ru": {
+    "summary": "Создание и управление изолированными веб-приложениями",
+    "body": [
+     {
+      "item": false,
+      "text": "Soplos WebApp Manager позволяет запускать веб-сайты как нативные настольные приложения. Он создаёт изолированные профили браузера (браузеры для конкретного сайта), чтобы веб-приложение никогда не делило куки или открытые вкладки с основной сессией браузера, используя любой уже установленный браузер."
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "gaming-panel",
+  "shots": [
+   {
+    "en": "Monitor with the use of the processor, the graphics card and the memory",
+    "es": "Monitor con el uso del procesador, de la tarjeta gráfica y de la memoria",
+    "de": "Monitor mit der Auslastung von Prozessor, Grafikkarte und Arbeitsspeicher",
+    "fr": "Moniteur avec l'utilisation du processeur, de la carte graphique et de la mémoire",
+    "it": "Monitor con l'uso del processore, della scheda grafica e della memoria",
+    "pt": "Monitor com o uso do processador, da placa gráfica e da memória",
+    "ro": "Monitor cu utilizarea procesorului, a plăcii grafice și a memoriei",
+    "ru": "Монитор с загрузкой процессора, видеокарты и памяти"
+   },
+   {
+    "en": "GameMode with the state of the mode, the profile and the optimizations of the system",
+    "es": "GameMode con el estado del modo, el perfil y las optimizaciones del sistema",
+    "de": "GameMode mit Zustand des Modus, Profil und Systemoptimierungen",
+    "fr": "GameMode avec l'état du mode, le profil et les optimisations du système",
+    "it": "GameMode con lo stato della modalità, il profilo e le ottimizzazioni di sistema",
+    "pt": "GameMode com o estado do modo, o perfil e as otimizações do sistema",
+    "ro": "GameMode cu starea modului, profilul și optimizările sistemului",
+    "ru": "GameMode с состоянием режима, профилем и оптимизациями системы"
+   },
+   {
+    "en": "The keys of the MangoHud file as boxes, grouped in sections",
+    "es": "Las claves del archivo de MangoHud como casillas, agrupadas en secciones",
+    "de": "Die Schlüssel der MangoHud-Datei als Kästchen, in Abschnitten gruppiert",
+    "fr": "Les clés du fichier de MangoHud sous forme de cases, groupées en sections",
+    "it": "Le chiavi del file di MangoHud come caselle, raggruppate in sezioni",
+    "pt": "As chaves do ficheiro do MangoHud como caixas, agrupadas em secções",
+    "ro": "Cheile fișierului MangoHud ca bifă, grupate în secțiuni",
+    "ru": "Ключи файла MangoHud в виде флажков, сгруппированные по разделам"
+   },
+   {
+    "en": "The library, with the games of the desktop menu and of Steam",
+    "es": "La biblioteca, con los juegos del menú del escritorio y de Steam",
+    "de": "Die Bibliothek mit den Spielen aus dem Desktop-Menü und aus Steam",
+    "fr": "La bibliothèque, avec les jeux du menu du bureau et de Steam",
+    "it": "La libreria, con i giochi del menu del desktop e di Steam",
+    "pt": "A biblioteca, com os jogos do menu do ambiente de trabalho e do Steam",
+    "ro": "Biblioteca, cu jocurile din meniul desktopului și din Steam",
+    "ru": "Библиотека с играми из меню рабочего стола и Steam"
+   },
+   {
+    "en": "Settings with the shortcuts, the overlay and the start with the session",
+    "es": "Ajustes con los atajos, la superposición y el inicio con la sesión",
+    "de": "Einstellungen mit Tastenkürzeln, Overlay und Start mit der Sitzung",
+    "fr": "Réglages avec les raccourcis, la superposition et le démarrage avec la session",
+    "it": "Impostazioni con le scorciatoie, la sovrapposizione e l'avvio con la sessione",
+    "pt": "Definições com os atalhos, a sobreposição e o arranque com a sessão",
+    "ro": "Setări cu scurtăturile, suprapunerea și pornirea cu sesiunea",
+    "ru": "Настройки с сочетаниями клавиш, оверлеем и запуском с сеансом"
+   }
+  ],
+  "package": "soplos-gaming-panel",
+  "name": "Gaming Panel",
+  "group": "system",
+  "desktop": null,
+  "bootloader": null,
+  "text": {
+   "en": {
+    "summary": "Live gaming companion for Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "Soplos Gaming Panel is the visual surface of the machine while a game runs: it controls GameMode, reads and writes the configuration of MangoHud, watches the use of the processor, the graphics card, the memory, the temperatures, the fans and the voltages, and opens the games that are already installed, both from the menu of the desktop and from Steam."
+     },
+     {
+      "item": false,
+      "text": "A small overlay can be drawn over the game, with the cells the player ticks: frames per second, frametime, use and temperature of the processor and the graphics card, watts, clocks, VRAM, memory and network."
+     },
+     {
+      "item": false,
+      "text": "The tools it controls are the ones that Soplos Welcome installs in its Gaming Center. The panel does not install them again: it offers the same installation as a fallback when they are missing."
+     }
+    ]
+   },
+   "es": {
+    "summary": "Panel de juego en vivo para Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "Controla GameMode en directo desde un panel superpuesto (Ctrl+Shift+G)."
+     }
+    ]
+   },
+   "de": {
+    "summary": "Live-Begleiter zum Spielen für Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "Steuert GameMode direkt aus einem Overlay (Strg+Umschalt+G)."
+     }
+    ]
+   },
+   "fr": {
+    "summary": "Compagnon de jeu en direct pour Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "Contrôle GameMode en direct depuis un panneau superposé (Ctrl+Maj+G)."
+     }
+    ]
+   },
+   "it": {
+    "summary": "Pannello di gioco in tempo reale per Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "Controlla GameMode al volo da un pannello in sovrimpressione (Ctrl+Maiusc+G)."
+     }
+    ]
+   },
+   "pt": {
+    "summary": "Painel de jogo em direto para o Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "Controla o GameMode em direto a partir de um painel sobreposto (Ctrl+Shift+G)."
+     }
+    ]
+   },
+   "ro": {
+    "summary": "Panou de joc în timp real pentru Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "Controlează GameMode în direct dintr-un panou suprapus (Ctrl+Shift+G)."
+     }
+    ]
+   },
+   "ru": {
+    "summary": "Игровая панель реального времени для Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "Управляет GameMode на лету из наложенной панели (Ctrl+Shift+G)."
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "plymouth-manager",
+  "shots": [
+   {
+    "en": "The gallery of boot screen themes, with the one in use marked",
+    "es": "La galería de temas de arranque, con el tema en uso marcado",
+    "de": "Die Galerie der Startbildschirm-Themes, das verwendete Theme ist markiert",
+    "fr": "La galerie des thèmes de démarrage, avec le thème utilisé marqué",
+    "it": "La galleria dei temi di avvio, con il tema in uso evidenziato",
+    "pt": "A galeria de temas de arranque, com o tema em uso marcado",
+    "ro": "Galeria temelor de pornire, cu tema în uz marcată",
+    "ru": "Галерея тем загрузочного экрана с отмеченной используемой темой"
+   },
+   {
+    "en": "Removing several selected themes at once",
+    "es": "Quitar varios temas seleccionados a la vez",
+    "de": "Mehrere ausgewählte Themes gleichzeitig entfernen",
+    "fr": "Suppression de plusieurs thèmes sélectionnés en une fois",
+    "it": "Rimozione di più temi selezionati in una volta",
+    "pt": "Remover vários temas selecionados de uma só vez",
+    "ro": "Eliminarea mai multor teme selectate deodată",
+    "ru": "Удаление нескольких выбранных тем одновременно"
+   },
+   {
+    "en": "A theme shown by the preview before applying it",
+    "es": "Un tema mostrado por la previsualización antes de aplicarlo",
+    "de": "Ein Theme in der Vorschau, bevor es angewendet wird",
+    "fr": "Un thème affiché par la prévisualisation avant de l'appliquer",
+    "it": "Un tema mostrato dall'anteprima prima di applicarlo",
+    "pt": "Um tema mostrado pela pré-visualização antes de o aplicar",
+    "ro": "O temă afișată de previzualizare înainte de a fi aplicată",
+    "ru": "Тема в предпросмотре перед применением"
+   }
+  ],
+  "package": "soplos-plymouth-manager",
+  "name": "Plymouth Manager",
+  "group": "desktop",
+  "desktop": null,
+  "bootloader": null,
+  "text": {
+   "en": {
+    "summary": "Plymouth boot splash theme manager for Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "Soplos Plymouth Manager chooses, previews, installs and removes the Plymouth boot splash themes of Soplos Linux. It works on Xfce, Plasma and GNOME, with X11 or Wayland, and rebuilds the initramfs with dracut or with initramfs-tools, whichever the system uses. Every change to the system goes through a Polkit-authenticated helper and the window never runs as root."
+     }
+    ]
+   },
+   "es": {
+    "summary": "Gestor de temas de arranque Plymouth para Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "El Gestor Plymouth Soplos elige, previsualiza, instala y quita los temas de arranque Plymouth de Soplos Linux. Funciona en Xfce, Plasma y GNOME, con X11 o Wayland, y reconstruye el initramfs con dracut o con initramfs-tools, el que use el sistema. Cada cambio en el sistema pasa por un ayudante autenticado con Polkit y la ventana nunca se ejecuta como root."
+     }
+    ]
+   },
+   "de": {
+    "summary": "Plymouth-Manager für die Startbildschirm-Themes von Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "Der Soplos Plymouth-Manager wählt die Plymouth-Themes des Startbildschirms von Soplos Linux aus, zeigt sie in der Vorschau, installiert und entfernt sie. Er läuft unter Xfce, Plasma und GNOME, mit X11 oder Wayland, und erzeugt das Initramfs mit dracut oder initramfs-tools neu, je nachdem, was das System verwendet. Jede Änderung am System läuft über einen per Polkit authentifizierten Helfer, und das Fenster läuft nie als root."
+     }
+    ]
+   },
+   "fr": {
+    "summary": "Gestionnaire de thèmes de démarrage Plymouth pour Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "Le Gestionnaire Plymouth Soplos choisit, prévisualise, installe et supprime les thèmes de démarrage Plymouth de Soplos Linux. Il fonctionne sur Xfce, Plasma et GNOME, avec X11 ou Wayland, et reconstruit l'initramfs avec dracut ou initramfs-tools, selon le système. Chaque modification du système passe par un assistant authentifié par Polkit et la fenêtre ne s'exécute jamais en root."
+     }
+    ]
+   },
+   "it": {
+    "summary": "Gestore dei temi di avvio Plymouth per Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "Il Gestore Plymouth Soplos sceglie, visualizza in anteprima, installa e rimuove i temi di avvio Plymouth di Soplos Linux. Funziona su Xfce, Plasma e GNOME, con X11 o Wayland, e ricostruisce l'initramfs con dracut o con initramfs-tools, a seconda di ciò che usa il sistema. Ogni modifica al sistema passa da un helper autenticato con Polkit e la finestra non gira mai come root."
+     }
+    ]
+   },
+   "pt": {
+    "summary": "Gestor de temas de arranque Plymouth para o Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "O Gestor Plymouth Soplos escolhe, pré-visualiza, instala e remove os temas de arranque Plymouth do Soplos Linux. Funciona no Xfce, Plasma e GNOME, com X11 ou Wayland, e reconstrói o initramfs com o dracut ou com o initramfs-tools, consoante o que o sistema usa. Cada alteração ao sistema passa por um auxiliar autenticado com o Polkit e a janela nunca corre como root."
+     }
+    ]
+   },
+   "ro": {
+    "summary": "Manager de teme de pornire Plymouth pentru Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "Managerul Plymouth Soplos alege, previzualizează, instalează și elimină temele de pornire Plymouth ale Soplos Linux. Funcționează pe Xfce, Plasma și GNOME, cu X11 sau Wayland, și reconstruiește initramfs cu dracut sau cu initramfs-tools, după cum folosește sistemul. Fiecare modificare a sistemului trece printr-un ajutor autentificat cu Polkit, iar fereastra nu rulează niciodată ca root."
+     }
+    ]
+   },
+   "ru": {
+    "summary": "Менеджер тем загрузочного экрана Plymouth для Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "Менеджер Plymouth Soplos выбирает, показывает в предпросмотре, устанавливает и удаляет темы загрузочного экрана Plymouth в Soplos Linux. Он работает в Xfce, Plasma и GNOME с X11 или Wayland и пересобирает initramfs с помощью dracut или initramfs-tools, в зависимости от системы. Каждое изменение системы проходит через помощник с аутентификацией Polkit, а окно никогда не работает от root."
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "theme-manager",
+  "shots": [
+   {
+    "en": "Themes: the complete desktop themes you have saved",
+    "es": "Temas: los temas de escritorio completos que has guardado",
+    "de": "Themes: die vollständigen Desktop-Themes, die du gespeichert hast",
+    "fr": "Thèmes : les thèmes de bureau complets que vous avez enregistrés",
+    "it": "Temi: i temi del desktop completi che hai salvato",
+    "pt": "Temas: os temas de área de trabalho completos que você guardou",
+    "ro": "Teme: temele desktop complete pe care le-ați salvat",
+    "ru": "Темы: полные темы рабочего стола, которые вы сохранили"
+   },
+   {
+    "en": "Wallpapers: the wallpapers of a folder, set as the wallpaper of every screen",
+    "es": "Fondos: los fondos de una carpeta, aplicados como fondo en todas las pantallas",
+    "de": "Hintergrundbilder: die Bilder eines Ordners, als Hintergrund auf jedem Bildschirm gesetzt",
+    "fr": "Fonds d'écran : les images d'un dossier, définies comme fond d'écran sur chaque écran",
+    "it": "Sfondi: le immagini di una cartella, impostate come sfondo su ogni schermo",
+    "pt": "Papéis de parede: as imagens de uma pasta, definidas como fundo em todos os ecrãs",
+    "ro": "Fundaluri: imaginile dintr-un dosar, setate ca fundal pe fiecare ecran",
+    "ru": "Обои: изображения из папки, устанавливаемые фоном на все экраны"
+   },
+   {
+    "en": "GTK Themes: the installed themes drawn with their colors, applied with a click",
+    "es": "Temas GTK: los temas instalados dibujados con sus colores, aplicados con un clic",
+    "de": "GTK-Themes: die installierten Themes mit ihren Farben dargestellt, per Klick angewendet",
+    "fr": "Thèmes GTK : les thèmes installés dessinés avec leurs couleurs, appliqués d'un clic",
+    "it": "Temi GTK: i temi installati disegnati con i loro colori, applicati con un clic",
+    "pt": "Temas GTK: os temas instalados desenhados com as suas cores, aplicados com um clique",
+    "ro": "Teme GTK: temele instalate desenate cu culorile lor, aplicate cu un clic",
+    "ru": "Темы GTK: установленные темы, показанные с их цветами, применяются в один клик"
+   },
+   {
+    "en": "Icons: the installed icon themes, each with six of its icons",
+    "es": "Iconos: los temas de iconos instalados, cada uno con seis de sus iconos",
+    "de": "Symbole: die installierten Symbol-Themes, jeweils mit sechs ihrer Symbole",
+    "fr": "Icônes : les thèmes d'icônes installés, chacun avec six de ses icônes",
+    "it": "Icone: i temi di icone installati, ciascuno con sei delle sue icone",
+    "pt": "Ícones: os temas de ícones instalados, cada um com seis dos seus ícones",
+    "ro": "Pictograme: temele de pictograme instalate, fiecare cu șase dintre pictogramele sale",
+    "ru": "Значки: установленные темы значков, каждая с шестью своими значками"
+   },
+   {
+    "en": "Cursors: the installed cursor themes, each with four of its cursors",
+    "es": "Cursores: los temas de cursores instalados, cada uno con cuatro de sus cursores",
+    "de": "Cursor: die installierten Cursor-Themes, jeweils mit vier ihrer Cursor",
+    "fr": "Curseurs : les thèmes de curseurs installés, chacun avec quatre de ses curseurs",
+    "it": "Cursori: i temi di cursori installati, ciascuno con quattro dei suoi cursori",
+    "pt": "Cursores: os temas de cursores instalados, cada um com quatro dos seus cursores",
+    "ro": "Cursoare: temele de cursoare instalate, fiecare cu patru dintre cursoarele sale",
+    "ru": "Курсоры: установленные темы курсоров, каждая с четырьмя своими курсорами"
+   },
+   {
+    "en": "Panel: the position, appearance and behavior of the Xfce panels",
+    "es": "Panel: la posición, apariencia y comportamiento de los paneles de Xfce",
+    "de": "Panel: Position, Erscheinungsbild und Verhalten der Xfce-Panels",
+    "fr": "Panneau : la position, l'apparence et le comportement des panneaux Xfce",
+    "it": "Pannello: la posizione, l'aspetto e il comportamento dei pannelli di Xfce",
+    "pt": "Painel: a posição, aparência e comportamento dos painéis do Xfce",
+    "ro": "Panou: poziția, aspectul și comportamentul panourilor Xfce",
+    "ru": "Панель: расположение, внешний вид и поведение панелей Xfce"
+   },
+   {
+    "en": "Panel Plugins: the active and available plugins of each Xfce panel",
+    "es": "Complementos del panel: los complementos activos y disponibles de cada panel de Xfce",
+    "de": "Panel-Plugins: die aktiven und verfügbaren Plugins jedes Xfce-Panels",
+    "fr": "Greffons du panneau : les greffons actifs et disponibles de chaque panneau Xfce",
+    "it": "Plugin del pannello: i plugin attivi e disponibili di ciascun pannello di Xfce",
+    "pt": "Plugins do painel: os plugins ativos e disponíveis de cada painel do Xfce",
+    "ro": "Pluginuri de panou: pluginurile active și disponibile ale fiecărui panou Xfce",
+    "ru": "Модули панели: активные и доступные модули каждой панели Xfce"
+   },
+   {
+    "en": "Dock: the applications are dragged into the strip of the dock",
+    "es": "Dock: las aplicaciones se arrastran a la barra del dock",
+    "de": "Dock: die Anwendungen werden in die Leiste des Docks gezogen",
+    "fr": "Dock : les applications sont glissées dans la barre du dock",
+    "it": "Dock: le applicazioni vengono trascinate nella barra del dock",
+    "pt": "Dock: as aplicações são arrastadas para a barra do dock",
+    "ro": "Dock: aplicațiile sunt trase în bara dock-ului",
+    "ru": "Док: приложения перетаскиваются в полосу дока"
+   },
+   {
+    "en": "Login Screen: the background, themes, font and where the login box goes",
+    "es": "Pantalla de inicio de sesión: el fondo, los temas, la fuente y la posición del cuadro de acceso",
+    "de": "Anmeldebildschirm: Hintergrund, Themes, Schriftart und Position des Anmeldefelds",
+    "fr": "Écran de connexion : l'arrière-plan, les thèmes, la police et la position de la boîte de connexion",
+    "it": "Schermata di accesso: lo sfondo, i temi, il carattere e la posizione del riquadro di accesso",
+    "pt": "Ecrã de início de sessão: o fundo, os temas, o tipo de letra e a posição da caixa de início de sessão",
+    "ro": "Ecran de autentificare: fundalul, temele, fontul și poziția casetei de autentificare",
+    "ru": "Экран входа: фон, темы, шрифт и расположение окна входа"
+   }
+  ],
+  "package": "soplos-theme-manager",
+  "name": "Theme Manager",
+  "group": "desktop",
+  "desktop": "xfce",
+  "bootloader": null,
+  "text": {
+   "en": {
+    "summary": "Desktop theme manager for Soplos Linux Tyron (Xfce)",
+    "body": [
+     {
+      "item": false,
+      "text": "Soplos Theme Manager manages the look of Soplos Linux Tyron (Xfce): complete desktop themes with their GTK theme, icons, cursor, fonts, window borders, wallpaper and panel, which can be saved, applied, exported and imported as .sth files. It also has a wallpaper browser, cards for the installed GTK themes, icon themes and cursor themes that apply with a click, an editor for the Xfce panels and for the dock, and the settings of the login screen."
+     }
+    ]
+   },
+   "es": {
+    "summary": "Gestor de temas de escritorio para Soplos Linux Tyron (Xfce)",
+    "body": [
+     {
+      "item": false,
+      "text": "El Gestor de Temas Soplos gestiona el aspecto de Soplos Linux Tyron (Xfce): temas de escritorio completos con su tema GTK, iconos, cursor, fuentes, bordes de ventana, fondo de pantalla y panel, que se pueden guardar, aplicar, exportar e importar como archivos .sth. También tiene un explorador de fondos, tarjetas para los temas GTK, de iconos y de cursores instalados que se aplican con un clic, un editor de los paneles de Xfce y del dock, y los ajustes de la pantalla de inicio de sesión."
+     }
+    ]
+   },
+   "de": {
+    "summary": "Desktop-Theme-Manager für Soplos Linux Tyron (Xfce)",
+    "body": [
+     {
+      "item": false,
+      "text": "Der Soplos Theme-Manager verwaltet das Erscheinungsbild von Soplos Linux Tyron (Xfce): vollständige Desktop-Themes mit GTK-Theme, Symbolen, Cursor, Schriften, Fensterrändern, Hintergrundbild und Panel, die als .sth-Dateien gespeichert, angewendet, exportiert und importiert werden können. Außerdem gibt es einen Hintergrundbild-Browser, Karten für die installierten GTK-, Symbol- und Cursor-Themes, die per Klick angewendet werden, einen Editor für die Xfce-Panels und das Dock sowie die Einstellungen des Anmeldebildschirms."
+     }
+    ]
+   },
+   "fr": {
+    "summary": "Gestionnaire de thèmes de bureau pour Soplos Linux Tyron (Xfce)",
+    "body": [
+     {
+      "item": false,
+      "text": "Le Gestionnaire de Thèmes Soplos gère l'apparence de Soplos Linux Tyron (Xfce) : des thèmes de bureau complets avec leur thème GTK, leurs icônes, leur curseur, leurs polices, les bordures de fenêtre, le fond d'écran et le panneau, qui peuvent être enregistrés, appliqués, exportés et importés sous forme de fichiers .sth. Il comprend aussi un navigateur de fonds d'écran, des cartes pour les thèmes GTK, d'icônes et de curseurs installés qui s'appliquent d'un clic, un éditeur des panneaux Xfce et du dock, et les réglages de l'écran de connexion."
+     }
+    ]
+   },
+   "it": {
+    "summary": "Gestore dei temi del desktop per Soplos Linux Tyron (Xfce)",
+    "body": [
+     {
+      "item": false,
+      "text": "Il Gestore Temi Soplos gestisce l'aspetto di Soplos Linux Tyron (Xfce): temi del desktop completi con il loro tema GTK, icone, cursore, font, bordi delle finestre, sfondo e pannello, che si possono salvare, applicare, esportare e importare come file .sth. Ha anche un browser di sfondi, schede per i temi GTK, di icone e di cursori installati che si applicano con un clic, un editor dei pannelli di Xfce e del dock, e le impostazioni della schermata di accesso."
+     }
+    ]
+   },
+   "pt": {
+    "summary": "Gerenciador de temas de área de trabalho para Soplos Linux Tyron (Xfce)",
+    "body": [
+     {
+      "item": false,
+      "text": "O Gerenciador de Temas Soplos gerencia a aparência do Soplos Linux Tyron (Xfce): temas de área de trabalho completos com o seu tema GTK, ícones, cursor, fontes, bordas de janela, papel de parede e painel, que podem ser guardados, aplicados, exportados e importados como ficheiros .sth. Também tem um navegador de papéis de parede, cartões para os temas GTK, de ícones e de cursores instalados que se aplicam com um clique, um editor dos painéis do Xfce e do dock, e as definições do ecrã de início de sessão."
+     }
+    ]
+   },
+   "ro": {
+    "summary": "Manager de teme desktop pentru Soplos Linux Tyron (Xfce)",
+    "body": [
+     {
+      "item": false,
+      "text": "Managerul de Teme Soplos gestionează aspectul Soplos Linux Tyron (Xfce): teme desktop complete cu tema GTK, pictogramele, cursorul, fonturile, marginile ferestrelor, fundalul și panoul, care se pot salva, aplica, exporta și importa ca fișiere .sth. Are și un browser de fundaluri, carduri pentru temele GTK, de pictograme și de cursor instalate, care se aplică cu un clic, un editor pentru panourile Xfce și pentru dock, și setările ecranului de autentificare."
+     }
+    ]
+   },
+   "ru": {
+    "summary": "Менеджер тем рабочего стола для Soplos Linux Tyron (Xfce)",
+    "body": [
+     {
+      "item": false,
+      "text": "Менеджер тем Soplos управляет внешним видом Soplos Linux Tyron (Xfce): полные темы рабочего стола с темой GTK, значками, курсором, шрифтами, рамками окон, обоями и панелью, которые можно сохранять, применять, экспортировать и импортировать в виде файлов .sth. Также есть обозреватель обоев, карточки установленных тем GTK, значков и курсоров, которые применяются щелчком, редактор панелей Xfce и дока, а также настройки экрана входа."
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "look-manager",
+  "shots": [
+   {
+    "en": "The global themes of Plasma, applied with the choice of what to apply",
+    "es": "Los temas globales de Plasma, aplicados eligiendo qué aplicar",
+    "de": "Die globalen Designs von Plasma, angewendet mit der Wahl, was angewendet wird",
+    "fr": "Les thèmes globaux de Plasma, appliqués en choisissant ce qu'il faut appliquer",
+    "it": "I temi globali di Plasma, applicati scegliendo cosa applicare",
+    "pt": "Os temas globais do Plasma, aplicados escolhendo o que aplicar",
+    "ro": "Temele globale ale Plasma, aplicate alegând ce se aplică",
+    "ru": "Глобальные темы Plasma с выбором того, что применять"
+   },
+   {
+    "en": "Color schemes, drawn with their colors",
+    "es": "Esquemas de color, dibujados con sus colores",
+    "de": "Farbschemata, mit ihren Farben gezeichnet",
+    "fr": "Les jeux de couleurs, dessinés avec leurs couleurs",
+    "it": "Schemi di colore, disegnati con i loro colori",
+    "pt": "Esquemas de cores, desenhados com as suas cores",
+    "ro": "Scheme de culori, desenate cu culorile lor",
+    "ru": "Цветовые схемы, нарисованные своими цветами"
+   },
+   {
+    "en": "The style of the controls of the applications",
+    "es": "El estilo de los controles de las aplicaciones",
+    "de": "Der Stil der Bedienelemente der Anwendungen",
+    "fr": "Le style des contrôles des applications",
+    "it": "Lo stile dei controlli delle applicazioni",
+    "pt": "O estilo dos controlos das aplicações",
+    "ro": "Stilul controalelor aplicațiilor",
+    "ru": "Стиль элементов управления приложений"
+   },
+   {
+    "en": "Plasma style: the themes of the panel and the widgets",
+    "es": "Estilo de Plasma: los temas del panel y de los elementos gráficos",
+    "de": "Plasma-Stil: die Designs der Leiste und der Widgets",
+    "fr": "Style de Plasma : les thèmes du panneau et des composants graphiques",
+    "it": "Stile di Plasma: i temi del pannello e dei widget",
+    "pt": "Estilo do Plasma: os temas do painel e dos elementos gráficos",
+    "ro": "Stilul Plasma: temele panoului și ale widgeturilor",
+    "ru": "Стиль Plasma: темы панели и виджетов"
+   },
+   {
+    "en": "Window decorations",
+    "es": "Decoraciones de las ventanas",
+    "de": "Fensterdekorationen",
+    "fr": "Décorations des fenêtres",
+    "it": "Decorazioni delle finestre",
+    "pt": "Decorações das janelas",
+    "ro": "Decorațiunile ferestrelor",
+    "ru": "Оформление окон"
+   },
+   {
+    "en": "Icon themes, each with some of its icons",
+    "es": "Temas de iconos, cada uno con algunos de sus iconos",
+    "de": "Symboldesigns, jedes mit einigen seiner Symbole",
+    "fr": "Thèmes d'icônes, chacun avec quelques-unes de ses icônes",
+    "it": "Temi di icone, ognuno con alcune delle sue icone",
+    "pt": "Temas de ícones, cada um com alguns dos seus ícones",
+    "ro": "Teme de pictograme, fiecare cu câteva dintre pictogramele sale",
+    "ru": "Темы значков, каждая с несколькими своими значками"
+   },
+   {
+    "en": "Cursor themes, each with some of its cursors",
+    "es": "Temas de cursores, cada uno con algunos de sus cursores",
+    "de": "Zeigerdesigns, jedes mit einigen seiner Zeiger",
+    "fr": "Thèmes de curseurs, chacun avec quelques-uns de ses curseurs",
+    "it": "Temi di cursori, ognuno con alcuni dei suoi cursori",
+    "pt": "Temas de cursores, cada um com alguns dos seus cursores",
+    "ro": "Teme de cursoare, fiecare cu câteva dintre cursoarele sale",
+    "ru": "Темы курсоров, каждая с несколькими своими курсорами"
+   },
+   {
+    "en": "GTK themes, for GTK 3, GTK 4 and libadwaita",
+    "es": "Temas GTK, para GTK 3, GTK 4 y libadwaita",
+    "de": "GTK-Designs für GTK 3, GTK 4 und libadwaita",
+    "fr": "Thèmes GTK, pour GTK 3, GTK 4 et libadwaita",
+    "it": "Temi GTK, per GTK 3, GTK 4 e libadwaita",
+    "pt": "Temas GTK, para GTK 3, GTK 4 e libadwaita",
+    "ro": "Teme GTK, pentru GTK 3, GTK 4 și libadwaita",
+    "ru": "Темы GTK для GTK 3, GTK 4 и libadwaita"
+   },
+   {
+    "en": "System sounds",
+    "es": "Sonidos del sistema",
+    "de": "Systemklänge",
+    "fr": "Sons du système",
+    "it": "Suoni di sistema",
+    "pt": "Sons do sistema",
+    "ro": "Sunetele sistemului",
+    "ru": "Системные звуки"
+   },
+   {
+    "en": "The wallpapers of the system and of the user",
+    "es": "Los fondos de pantalla del sistema y del usuario",
+    "de": "Die Hintergrundbilder des Systems und des Benutzers",
+    "fr": "Les fonds d'écran du système et de l'utilisateur",
+    "it": "Gli sfondi del sistema e dell'utente",
+    "pt": "Os fundos de ecrã do sistema e do utilizador",
+    "ro": "Fundalurile sistemului și ale utilizatorului",
+    "ru": "Обои системы и пользователя"
+   },
+   {
+    "en": "Panel layout: the elements of the panel, its position and its size",
+    "es": "Disposición del panel: los elementos del panel, su posición y su tamaño",
+    "de": "Leistenanordnung: die Elemente der Leiste, ihre Position und ihre Größe",
+    "fr": "Disposition du panneau : ses éléments, sa position et sa taille",
+    "it": "Disposizione del pannello: i suoi elementi, la posizione e la dimensione",
+    "pt": "Disposição do painel: os seus elementos, a posição e o tamanho",
+    "ro": "Aranjarea panoului: elementele lui, poziția și dimensiunea",
+    "ru": "Компоновка панели: её элементы, положение и размер"
+   },
+   {
+    "en": "Panel layout: length, alignment, look and behavior",
+    "es": "Disposición del panel: longitud, alineación, aspecto y comportamiento",
+    "de": "Leistenanordnung: Länge, Ausrichtung, Aussehen und Verhalten",
+    "fr": "Disposition du panneau : longueur, alignement, apparence et comportement",
+    "it": "Disposizione del pannello: lunghezza, allineamento, aspetto e comportamento",
+    "pt": "Disposição do painel: comprimento, alinhamento, aspeto e comportamento",
+    "ro": "Aranjarea panoului: lungime, aliniere, aspect și comportament",
+    "ru": "Компоновка панели: длина, выравнивание, вид и поведение"
+   },
+   {
+    "en": "Window behavior: focus, placement and snapping",
+    "es": "Comportamiento de las ventanas: foco, colocación y ajuste",
+    "de": "Fensterverhalten: Fokus, Platzierung und Einrasten",
+    "fr": "Comportement des fenêtres : focus, placement et magnétisme",
+    "it": "Comportamento delle finestre: focus, posizionamento e aggancio",
+    "pt": "Comportamento das janelas: foco, posicionamento e encaixe",
+    "ro": "Comportamentul ferestrelor: focalizare, plasare și aliniere",
+    "ru": "Поведение окон: фокус, размещение и привязка"
+   }
+  ],
+  "package": "soplos-look-manager",
+  "name": "Look Manager",
+  "group": "desktop",
+  "desktop": "kde",
+  "bootloader": null,
+  "text": {
+   "en": {
+    "summary": "Themes, wallpapers, icons, panels and login screen of Plasma",
+    "body": [
+     {
+      "item": false,
+      "text": "Soplos Look Manager changes how Soplos Linux Tyson looks, from one window: the global theme, the wallpaper, the icons, the cursors, the GTK theme, the panels, the start-up screen and the login screen."
+     },
+     {
+      "item": true,
+      "text": "Chooses what is already installed, with a preview, and applies it with the tools of Plasma"
+     },
+     {
+      "item": true,
+      "text": "Adds, changes and removes panels"
+     },
+     {
+      "item": true,
+      "text": "Changes the picture of the login screen of Plasma Login Manager"
+     },
+     {
+      "item": true,
+      "text": "Manages virtual desktops, window behavior and rules, desktop effects, KWin scripts and the task switcher"
+     },
+     {
+      "item": true,
+      "text": "Installs from the store of KDE or from a file, and removes what is installed"
+     }
+    ]
+   },
+   "es": {
+    "summary": "Temas, fondos, iconos, paneles y pantalla de inicio de sesión de Plasma",
+    "body": [
+     {
+      "item": false,
+      "text": "Soplos Look Manager cambia el aspecto de Soplos Linux Tyson desde una sola ventana: el tema global, el fondo, los iconos, los cursores, el tema GTK, los paneles, la pantalla de arranque y la de inicio de sesión."
+     },
+     {
+      "item": true,
+      "text": "Elige entre lo que ya está instalado, con vista previa, y lo aplica con las herramientas de Plasma"
+     },
+     {
+      "item": true,
+      "text": "Añade, cambia y elimina paneles"
+     },
+     {
+      "item": true,
+      "text": "Cambia la imagen de la pantalla de inicio de sesión de Plasma Login Manager"
+     },
+     {
+      "item": true,
+      "text": "Gestiona escritorios virtuales, comportamiento y reglas de las ventanas, efectos del escritorio, guiones de KWin y el selector de tareas"
+     },
+     {
+      "item": true,
+      "text": "Instala desde la tienda de KDE o desde un archivo, y elimina lo instalado"
+     }
+    ]
+   },
+   "de": {
+    "summary": "Themen, Hintergründe, Symbole, Leisten und Anmeldebildschirm von Plasma",
+    "body": [
+     {
+      "item": false,
+      "text": "Soplos Look Manager ändert das Aussehen von Soplos Linux Tyson in einem einzigen Fenster: das globale Thema, den Hintergrund, die Symbole, die Zeiger, das GTK-Thema, die Leisten, den Startbildschirm und den Anmeldebildschirm."
+     },
+     {
+      "item": true,
+      "text": "Wählt unter dem bereits Installierten aus, mit Vorschau, und wendet es mit den Werkzeugen von Plasma an"
+     },
+     {
+      "item": true,
+      "text": "Fügt Leisten hinzu, ändert und entfernt sie"
+     },
+     {
+      "item": true,
+      "text": "Ändert das Bild des Anmeldebildschirms von Plasma Login Manager"
+     },
+     {
+      "item": true,
+      "text": "Verwaltet virtuelle Arbeitsflächen, Fensterverhalten und Fensterregeln, Desktop-Effekte, KWin-Skripte und den Aufgabenumschalter"
+     },
+     {
+      "item": true,
+      "text": "Installiert aus dem KDE-Store oder aus einer Datei und entfernt Installiertes"
+     }
+    ]
+   },
+   "fr": {
+    "summary": "Thèmes, fonds d'écran, icônes, panneaux et écran de connexion de Plasma",
+    "body": [
+     {
+      "item": false,
+      "text": "Soplos Look Manager change l'apparence de Soplos Linux Tyson depuis une seule fenêtre : le thème global, le fond d'écran, les icônes, les curseurs, le thème GTK, les panneaux, l'écran de démarrage et l'écran de connexion."
+     },
+     {
+      "item": true,
+      "text": "Choisit parmi ce qui est déjà installé, avec un aperçu, et l'applique avec les outils de Plasma"
+     },
+     {
+      "item": true,
+      "text": "Ajoute, modifie et supprime des panneaux"
+     },
+     {
+      "item": true,
+      "text": "Change l'image de l'écran de connexion de Plasma Login Manager"
+     },
+     {
+      "item": true,
+      "text": "Gère les bureaux virtuels, le comportement et les règles des fenêtres, les effets de bureau, les scripts KWin et le sélecteur de tâches"
+     },
+     {
+      "item": true,
+      "text": "Installe depuis la boutique de KDE ou depuis un fichier, et supprime ce qui est installé"
+     }
+    ]
+   },
+   "it": {
+    "summary": "Temi, sfondi, icone, pannelli e schermata di accesso di Plasma",
+    "body": [
+     {
+      "item": false,
+      "text": "Soplos Look Manager cambia l'aspetto di Soplos Linux Tyson da un'unica finestra: il tema globale, lo sfondo, le icone, i cursori, il tema GTK, i pannelli, la schermata di avvio e quella di accesso."
+     },
+     {
+      "item": true,
+      "text": "Sceglie tra ciò che è già installato, con anteprima, e lo applica con gli strumenti di Plasma"
+     },
+     {
+      "item": true,
+      "text": "Aggiunge, modifica e rimuove pannelli"
+     },
+     {
+      "item": true,
+      "text": "Cambia l'immagine della schermata di accesso di Plasma Login Manager"
+     },
+     {
+      "item": true,
+      "text": "Gestisce desktop virtuali, comportamento e regole delle finestre, effetti del desktop, script di KWin e il selettore delle attività"
+     },
+     {
+      "item": true,
+      "text": "Installa dallo store di KDE o da un file, e rimuove ciò che è installato"
+     }
+    ]
+   },
+   "pt": {
+    "summary": "Temas, fundos, ícones, painéis e ecrã de início de sessão do Plasma",
+    "body": [
+     {
+      "item": false,
+      "text": "O Soplos Look Manager altera o aspeto do Soplos Linux Tyson numa só janela: o tema global, o fundo, os ícones, os cursores, o tema GTK, os painéis, o ecrã de arranque e o de início de sessão."
+     },
+     {
+      "item": true,
+      "text": "Escolhe entre o que já está instalado, com pré-visualização, e aplica-o com as ferramentas do Plasma"
+     },
+     {
+      "item": true,
+      "text": "Adiciona, altera e remove painéis"
+     },
+     {
+      "item": true,
+      "text": "Altera a imagem do ecrã de início de sessão do Plasma Login Manager"
+     },
+     {
+      "item": true,
+      "text": "Gere áreas de trabalho virtuais, comportamento e regras das janelas, efeitos do ambiente de trabalho, scripts do KWin e o seletor de tarefas"
+     },
+     {
+      "item": true,
+      "text": "Instala a partir da loja do KDE ou de um ficheiro, e remove o que está instalado"
+     }
+    ]
+   },
+   "ro": {
+    "summary": "Teme, fundaluri, pictograme, panouri și ecranul de autentificare ale Plasma",
+    "body": [
+     {
+      "item": false,
+      "text": "Soplos Look Manager schimbă aspectul Soplos Linux Tyson dintr-o singură fereastră: tema globală, fundalul, pictogramele, cursoarele, tema GTK, panourile, ecranul de pornire și cel de autentificare."
+     },
+     {
+      "item": true,
+      "text": "Alege dintre ce este deja instalat, cu previzualizare, și aplică cu uneltele Plasma"
+     },
+     {
+      "item": true,
+      "text": "Adaugă, modifică și elimină panouri"
+     },
+     {
+      "item": true,
+      "text": "Schimbă imaginea ecranului de autentificare Plasma Login Manager"
+     },
+     {
+      "item": true,
+      "text": "Gestionează desktopuri virtuale, comportamentul și regulile ferestrelor, efecte de desktop, scripturi KWin și selectorul de activități"
+     },
+     {
+      "item": true,
+      "text": "Instalează din magazinul KDE sau dintr-un fișier și elimină ce este instalat"
+     }
+    ]
+   },
+   "ru": {
+    "summary": "Темы, обои, значки, панели и экран входа Plasma",
+    "body": [
+     {
+      "item": false,
+      "text": "Soplos Look Manager меняет внешний вид Soplos Linux Tyson из одного окна: глобальную тему, обои, значки, курсоры, тему GTK, панели, экран запуска и экран входа."
+     },
+     {
+      "item": true,
+      "text": "Выбирает из уже установленного, с предпросмотром, и применяет средствами Plasma"
+     },
+     {
+      "item": true,
+      "text": "Добавляет, изменяет и удаляет панели"
+     },
+     {
+      "item": true,
+      "text": "Меняет изображение экрана входа Plasma Login Manager"
+     },
+     {
+      "item": true,
+      "text": "Управляет виртуальными рабочими столами, поведением и правилами окон, эффектами, скриптами KWin и переключателем задач"
+     },
+     {
+      "item": true,
+      "text": "Устанавливает из магазина KDE или из файла и удаляет установленное"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "layout-switcher",
+  "shots": [
+   {
+    "en": "The four layouts, one chosen, with Apply and Reload Desktop",
+    "es": "Los cuatro diseños, uno elegido, con Aplicar y Recargar escritorio",
+    "de": "Die vier Layouts, eines ausgewählt, mit Anwenden und Desktop neu laden",
+    "fr": "Les quatre dispositions, une choisie, avec Appliquer et Recharger le bureau",
+    "it": "I quattro layout, uno scelto, con Applica e Ricarica desktop",
+    "pt": "Os quatro desenhos, um escolhido, com Aplicar e Recarregar ambiente de trabalho",
+    "ro": "Cele patru aspecte, unul ales, cu Aplică și Reîncarcă desktopul",
+    "ru": "Четыре раскладки, одна выбрана, с кнопками Применить и Перезагрузить рабочий стол"
+   },
+   {
+    "en": "Settings: the switches and the tools of the desktop",
+    "es": "Ajustes: los interruptores y las herramientas del escritorio",
+    "de": "Einstellungen: die Schalter und die Werkzeuge des Desktops",
+    "fr": "Paramètres : les interrupteurs et les outils du bureau",
+    "it": "Impostazioni: gli interruttori e gli strumenti del desktop",
+    "pt": "Definições: os interruptores e as ferramentas do ambiente de trabalho",
+    "ro": "Setări: comutatoarele și instrumentele desktopului",
+    "ru": "Настройки: переключатели и инструменты рабочего стола"
+   },
+   {
+    "en": "Saving the desktop as it is now as a layout of your own",
+    "es": "Guardar el escritorio tal como está ahora como un diseño propio",
+    "de": "Den Desktop, wie er jetzt ist, als eigenes Layout speichern",
+    "fr": "Enregistrer le bureau tel qu'il est maintenant comme disposition personnelle",
+    "it": "Salvare il desktop com'è ora come layout personale",
+    "pt": "Guardar o ambiente de trabalho como está agora como um desenho próprio",
+    "ro": "Salvarea desktopului așa cum este acum ca aspect propriu",
+    "ru": "Сохранение рабочего стола в его текущем виде как собственной раскладки"
+   }
+  ],
+  "package": "soplos-layout-switcher",
+  "name": "Layout Switcher",
+  "group": "desktop",
+  "desktop": "gnome",
+  "bootloader": null,
+  "text": {
+   "en": {
+    "summary": "Switch between predefined GNOME Shell layouts on Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "Soplos Layout Switcher lets you switch the GNOME Shell desktop between predefined layouts (Soplos, Dock, Tiling, GNOME) by enabling and disabling the required shell extensions and applying the matching settings."
+     },
+     {
+      "item": true,
+      "text": "Four layout presets: Soplos, Dock, Tiling and GNOME"
+     },
+     {
+      "item": true,
+      "text": "Quick access to GNOME Tweaks, GNOME Extensions, GDM Settings and Firefox theming"
+     },
+     {
+      "item": true,
+      "text": "Multi-language support (ES, EN, FR, PT, DE, IT, RU, RO)"
+     }
+    ]
+   },
+   "es": {
+    "summary": "Cambia entre diseños predefinidos de GNOME Shell en Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "Soplos Layout Switcher permite cambiar el escritorio de GNOME Shell entre diseños predefinidos (Soplos, Dock, Mosaico, GNOME), activando y desactivando las extensiones necesarias y aplicando los ajustes correspondientes."
+     },
+     {
+      "item": true,
+      "text": "Cuatro diseños predefinidos: Soplos, Dock, Mosaico y GNOME"
+     },
+     {
+      "item": true,
+      "text": "Acceso rápido a GNOME Tweaks, GNOME Extensions, ajustes de GDM y tema de Firefox"
+     },
+     {
+      "item": true,
+      "text": "Soporte multiidioma (ES, EN, FR, PT, DE, IT, RU, RO)"
+     }
+    ]
+   },
+   "de": {
+    "summary": "Wechseln Sie zwischen vordefinierten GNOME-Shell-Layouts auf Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "Mit Soplos Layout Switcher können Sie den GNOME-Shell-Desktop zwischen vordefinierten Layouts (Soplos, Dock, Kachelung, GNOME) wechseln, indem die erforderlichen Shell-Erweiterungen aktiviert/deaktiviert und die passenden Einstellungen angewendet werden."
+     },
+     {
+      "item": true,
+      "text": "Vier vordefinierte Layouts: Soplos, Dock, Kachelung und GNOME"
+     },
+     {
+      "item": true,
+      "text": "Schnellzugriff auf GNOME Tweaks, GNOME-Erweiterungen, GDM-Einstellungen und Firefox-Thema"
+     },
+     {
+      "item": true,
+      "text": "Mehrsprachige Unterstützung (ES, EN, FR, PT, DE, IT, RU, RO)"
+     }
+    ]
+   },
+   "fr": {
+    "summary": "Basculez entre des dispositions GNOME Shell prédéfinies sur Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "Soplos Layout Switcher permet de basculer le bureau GNOME Shell entre des dispositions prédéfinies (Soplos, Dock, Mosaïque, GNOME), en activant et désactivant les extensions nécessaires et en appliquant les paramètres correspondants."
+     },
+     {
+      "item": true,
+      "text": "Quatre dispositions prédéfinies : Soplos, Dock, Mosaïque et GNOME"
+     },
+     {
+      "item": true,
+      "text": "Accès rapide à GNOME Tweaks, GNOME Extensions, paramètres GDM et thème Firefox"
+     },
+     {
+      "item": true,
+      "text": "Support multilingue (ES, EN, FR, PT, DE, IT, RU, RO)"
+     }
+    ]
+   },
+   "it": {
+    "summary": "Passa tra layout predefiniti di GNOME Shell su Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "Soplos Layout Switcher consente di cambiare il desktop di GNOME Shell tra layout predefiniti (Soplos, Dock, Mosaico, GNOME), abilitando e disabilitando le estensioni necessarie e applicando le impostazioni corrispondenti."
+     },
+     {
+      "item": true,
+      "text": "Quattro layout predefiniti: Soplos, Dock, Mosaico e GNOME"
+     },
+     {
+      "item": true,
+      "text": "Accesso rapido a GNOME Tweaks, GNOME Extensions, impostazioni GDM e tema di Firefox"
+     },
+     {
+      "item": true,
+      "text": "Supporto multilingue (ES, EN, FR, PT, DE, IT, RU, RO)"
+     }
+    ]
+   },
+   "pt": {
+    "summary": "Alterne entre layouts predefinidos do GNOME Shell no Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "O Soplos Layout Switcher permite alternar a área de trabalho do GNOME Shell entre layouts predefinidos (Soplos, Dock, Mosaico, GNOME), ativando e desativando as extensões necessárias e aplicando as configurações correspondentes."
+     },
+     {
+      "item": true,
+      "text": "Quatro layouts predefinidos: Soplos, Dock, Mosaico e GNOME"
+     },
+     {
+      "item": true,
+      "text": "Acesso rápido ao GNOME Tweaks, GNOME Extensions, configurações do GDM e tema do Firefox"
+     },
+     {
+      "item": true,
+      "text": "Suporte multilíngue (ES, EN, FR, PT, DE, IT, RU, RO)"
+     }
+    ]
+   },
+   "ro": {
+    "summary": "Comută între aspecte predefinite ale GNOME Shell pe Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "Soplos Layout Switcher vă permite să comutați desktopul GNOME Shell între aspecte predefinite (Soplos, Dock, Mozaic, GNOME), activând și dezactivând extensiile necesare și aplicând setările corespunzătoare."
+     },
+     {
+      "item": true,
+      "text": "Patru aspecte predefinite: Soplos, Dock, Mozaic și GNOME"
+     },
+     {
+      "item": true,
+      "text": "Acces rapid la GNOME Tweaks, GNOME Extensions, setări GDM și temă Firefox"
+     },
+     {
+      "item": true,
+      "text": "Suport multilingv (ES, EN, FR, PT, DE, IT, RU, RO)"
+     }
+    ]
+   },
+   "ru": {
+    "summary": "Переключение между предустановленными макетами GNOME Shell в Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "Soplos Layout Switcher позволяет переключать рабочий стол GNOME Shell между предустановленными макетами (Soplos, Dock, Плитка, GNOME), включая и отключая необходимые расширения оболочки и применяя соответствующие настройки."
+     },
+     {
+      "item": true,
+      "text": "Четыре предустановленных макета: Soplos, Dock, Плитка и GNOME"
+     },
+     {
+      "item": true,
+      "text": "Быстрый доступ к GNOME Tweaks, GNOME Extensions, настройкам GDM и теме Firefox"
+     },
+     {
+      "item": true,
+      "text": "Многоязычная поддержка (ES, EN, FR, PT, DE, IT, RU, RO)"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "grub-editor",
+  "shots": [
+   {
+    "en": "General settings: boot mode, timeout, resolution and kernel video mode",
+    "es": "Ajustes generales: modo de arranque por defecto, tiempo de espera, resolución de pantalla y modo de vídeo del kernel",
+    "de": "Allgemeine Einstellungen: Standard-Startmodus, Wartezeit, Bildschirmauflösung und Videomodus des Kernels",
+    "fr": "Réglages généraux : mode de démarrage par défaut, délai, résolution de l'écran et mode vidéo du noyau",
+    "it": "Impostazioni generali: modalità di avvio predefinita, timeout, risoluzione dello schermo e modalità video del kernel",
+    "pt": "Definições gerais: modo de arranque por defeito, tempo de espera, resolução do ecrã e modo de vídeo do kernel",
+    "ro": "Setări generale: modul implicit de pornire, timpul de așteptare, rezoluția ecranului și modul video al kernelului",
+    "ru": "Общие настройки: режим загрузки по умолчанию, время ожидания, разрешение экрана и видеорежим ядра"
+   },
+   {
+    "en": "General settings: menu options and kernel parameters",
+    "es": "Ajustes generales: opciones del menú y parámetros del kernel",
+    "de": "Allgemeine Einstellungen: Menüoptionen und Kernel-Parameter",
+    "fr": "Réglages généraux : options du menu et paramètres du noyau",
+    "it": "Impostazioni generali: opzioni del menu e parametri del kernel",
+    "pt": "Definições gerais: opções do menu e parâmetros do kernel",
+    "ro": "Setări generale: opțiunile meniului și parametrii kernelului",
+    "ru": "Общие настройки: параметры меню и параметры ядра"
+   },
+   {
+    "en": "Boot entries: kernels, memtest and firmware, with a switch for each one that can be changed",
+    "es": "Entradas de arranque: kernels, memtest y firmware, con un interruptor en cada una que se puede cambiar",
+    "de": "Booteinträge: Kernel, Memtest und Firmware, mit einem Schalter für jeden änderbaren Eintrag",
+    "fr": "Entrées de démarrage : noyaux, memtest et micrologiciel, avec un interrupteur pour chacune de celles qui sont modifiables",
+    "it": "Voci di avvio: kernel, memtest e firmware, con un interruttore per ognuna di quelle modificabili",
+    "pt": "Entradas de arranque: kernels, memtest e firmware, com um interruptor em cada uma que pode ser alterada",
+    "ro": "Intrări de boot: kerneluri, memtest și firmware, cu un comutator la fiecare care poate fi modificată",
+    "ru": "Пункты загрузки: ядра, memtest и прошивка, с переключателем у каждого изменяемого пункта"
+   },
+   {
+    "en": "Appearance: the installed themes, with the one in use marked",
+    "es": "Apariencia: los temas instalados, con el que está en uso marcado",
+    "de": "Erscheinungsbild: die installierten Themen, das verwendete ist markiert",
+    "fr": "Apparence : les thèmes installés, avec celui utilisé mis en évidence",
+    "it": "Aspetto: i temi installati, con quello in uso evidenziato",
+    "pt": "Aparência: os temas instalados, com o que está em uso assinalado",
+    "ro": "Aspect: temele instalate, cu cea folosită marcată",
+    "ru": "Внешний вид: установленные темы с отметкой используемой"
+   },
+   {
+    "en": "Appearance: how the menu will look with the chosen background and colors",
+    "es": "Apariencia: cómo quedará el menú con el fondo y los colores elegidos",
+    "de": "Erscheinungsbild: so sieht das Menü mit dem gewählten Hintergrund und den Farben aus",
+    "fr": "Apparence : aperçu du menu avec le fond et les couleurs choisis",
+    "it": "Aspetto: come apparirà il menu con lo sfondo e i colori scelti",
+    "pt": "Aparência: como ficará o menu com o fundo e as cores escolhidos",
+    "ro": "Aspect: cum va arăta meniul cu fundalul și culorile alese",
+    "ru": "Внешний вид: как будет выглядеть меню с выбранными фоном и цветами"
+   },
+   {
+    "en": "Appearance: the background image and the colors of the menu",
+    "es": "Apariencia: la imagen de fondo y los colores del menú",
+    "de": "Erscheinungsbild: Hintergrundbild und Farben des Menüs",
+    "fr": "Apparence : l'image de fond et les couleurs du menu",
+    "it": "Aspetto: l'immagine di sfondo e i colori del menu",
+    "pt": "Aparência: a imagem de fundo e as cores do menu",
+    "ro": "Aspect: imaginea de fundal și culorile meniului",
+    "ru": "Внешний вид: фоновое изображение и цвета меню"
+   },
+   {
+    "en": "Appearance: converting a font to GRUB's format and choosing the installed ones",
+    "es": "Apariencia: convertir una fuente al formato de GRUB y elegir entre las instaladas",
+    "de": "Erscheinungsbild: eine Schrift in das GRUB-Format umwandeln und installierte Schriften auswählen",
+    "fr": "Apparence : convertir une police au format de GRUB et choisir parmi celles installées",
+    "it": "Aspetto: convertire un font nel formato di GRUB e scegliere tra quelli installati",
+    "pt": "Aparência: converter um tipo de letra para o formato do GRUB e escolher entre os instalados",
+    "ro": "Aspect: convertirea unui font în formatul GRUB și alegerea celor instalate",
+    "ru": "Внешний вид: преобразование шрифта в формат GRUB и выбор установленных"
+   }
+  ],
+  "package": "soplos-grub-editor",
+  "name": "GRUB Editor",
+  "group": "boot",
+  "desktop": null,
+  "bootloader": "grub",
+  "text": {
+   "en": {
+    "summary": "Graphical editor for the GRUB boot loader of Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "Soplos GRUB Editor configures the GRUB2 boot loader of Soplos Linux: the default entry and the timeout, the kernel parameters, custom boot entries, themes, backgrounds, colors and fonts. Every change goes through a Polkit-authenticated helper, the window never runs as root, and a copy of the settings can be saved before the first change."
+     }
+    ]
+   },
+   "es": {
+    "summary": "Editor gráfico del gestor de arranque GRUB de Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "El Editor GRUB de Soplos configura el gestor de arranque GRUB2 de Soplos Linux: la entrada por defecto y el tiempo de espera, los parámetros del kernel, entradas de arranque propias, temas, fondos, colores y fuentes. Cada cambio pasa por un ayudante autenticado con Polkit, la ventana nunca se ejecuta como root y se puede guardar una copia de la configuración antes del primer cambio."
+     }
+    ]
+   },
+   "de": {
+    "summary": "Grafischer Editor für den GRUB-Bootloader von Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "Der Soplos GRUB Editor konfiguriert den GRUB2-Bootloader von Soplos Linux: den Standardeintrag und die Wartezeit, die Kernel-Parameter, eigene Booteinträge, Themes, Hintergründe, Farben und Schriften. Jede Änderung läuft über einen per Polkit authentifizierten Helfer, das Fenster läuft nie als root, und vor der ersten Änderung kann eine Kopie der Einstellungen gespeichert werden."
+     }
+    ]
+   },
+   "fr": {
+    "summary": "Éditeur graphique du chargeur de démarrage GRUB de Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "L'éditeur GRUB Soplos configure le chargeur de démarrage GRUB2 de Soplos Linux : l'entrée par défaut et le délai, les paramètres du noyau, les entrées de démarrage personnalisées, les thèmes, les fonds, les couleurs et les polices. Chaque modification passe par un assistant authentifié par Polkit, la fenêtre ne s'exécute jamais en root et une copie des réglages peut être enregistrée avant la première modification."
+     }
+    ]
+   },
+   "it": {
+    "summary": "Editor grafico del bootloader GRUB di Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "L'Editor GRUB di Soplos configura il bootloader GRUB2 di Soplos Linux: la voce predefinita e il timeout, i parametri del kernel, voci di avvio personalizzate, temi, sfondi, colori e font. Ogni modifica passa da un helper autenticato con Polkit, la finestra non gira mai come root e prima della prima modifica si può salvare una copia delle impostazioni."
+     }
+    ]
+   },
+   "pt": {
+    "summary": "Editor gráfico do gestor de arranque GRUB do Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "O Editor GRUB Soplos configura o gestor de arranque GRUB2 do Soplos Linux: a entrada por defeito e o tempo de espera, os parâmetros do kernel, entradas de arranque próprias, temas, fundos, cores e tipos de letra. Cada alteração passa por um auxiliar autenticado com o Polkit, a janela nunca corre como root e pode guardar-se uma cópia das definições antes da primeira alteração."
+     }
+    ]
+   },
+   "ro": {
+    "summary": "Editor grafic pentru încărcătorul de boot GRUB al Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "Editorul GRUB Soplos configurează încărcătorul de boot GRUB2 al Soplos Linux: intrarea implicită și timpul de așteptare, parametrii kernelului, intrări de boot proprii, teme, fundaluri, culori și fonturi. Fiecare modificare trece printr-un ajutor autentificat cu Polkit, fereastra nu rulează niciodată ca root și se poate salva o copie a setărilor înainte de prima modificare."
+     }
+    ]
+   },
+   "ru": {
+    "summary": "Графический редактор загрузчика GRUB для Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "Редактор GRUB Soplos настраивает загрузчик GRUB2 в Soplos Linux: запись по умолчанию и время ожидания, параметры ядра, собственные пункты загрузки, темы, фоны, цвета и шрифты. Каждое изменение проходит через помощник с аутентификацией Polkit, окно никогда не работает от root, а копию настроек можно сохранить перед первым изменением."
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "limine-editor",
+  "shots": [
+   {
+    "en": "General settings: default entry, timeout and menu contents",
+    "es": "Ajustes generales: entrada por defecto, tiempo de espera y contenido del menú",
+    "de": "Allgemeine Einstellungen: Standardeintrag, Wartezeit und Menüinhalt",
+    "fr": "Réglages généraux : entrée par défaut, délai et contenu du menu",
+    "it": "Impostazioni generali: voce predefinita, timeout e contenuto del menu",
+    "pt": "Definições gerais: entrada por defeito, tempo de espera e conteúdo do menu",
+    "ro": "Setări generale: intrarea implicită, timpul de așteptare și conținutul meniului",
+    "ru": "Общие настройки: запись по умолчанию, время ожидания и содержимое меню"
+   },
+   {
+    "en": "General settings: the kernel parameters",
+    "es": "Ajustes generales: los parámetros del kernel",
+    "de": "Allgemeine Einstellungen: die Kernel-Parameter",
+    "fr": "Réglages généraux : les paramètres du noyau",
+    "it": "Impostazioni generali: i parametri del kernel",
+    "pt": "Definições gerais: os parâmetros do kernel",
+    "ro": "Setări generale: parametrii kernelului",
+    "ru": "Общие настройки: параметры ядра"
+   },
+   {
+    "en": "Boot entries: the menu with its submenu, and entries of your own",
+    "es": "Entradas de arranque: el menú con su submenú y entradas propias",
+    "de": "Booteinträge: das Menü mit Untermenü und eigene Einträge",
+    "fr": "Entrées de démarrage : le menu, son sous-menu et vos entrées",
+    "it": "Voci di avvio: il menu con il sottomenu e le voci personali",
+    "pt": "Entradas de arranque: o menu com o submenu e entradas próprias",
+    "ro": "Intrări de boot: meniul cu submeniul și intrări proprii",
+    "ru": "Пункты загрузки: меню с подменю и собственные записи"
+   },
+   {
+    "en": "Appearance: how the menu will look",
+    "es": "Apariencia: cómo quedará el menú",
+    "de": "Erscheinungsbild: so sieht das Menü aus",
+    "fr": "Apparence : aperçu du menu",
+    "it": "Aspetto: come apparirà il menu",
+    "pt": "Aparência: como ficará o menu",
+    "ro": "Aspect: cum va arăta meniul",
+    "ru": "Внешний вид: как будет выглядеть меню"
+   },
+   {
+    "en": "Appearance: background image, resolution and colors",
+    "es": "Apariencia: imagen de fondo, resolución y colores",
+    "de": "Erscheinungsbild: Hintergrundbild, Auflösung und Farben",
+    "fr": "Apparence : image de fond, résolution et couleurs",
+    "it": "Aspetto: immagine di sfondo, risoluzione e colori",
+    "pt": "Aparência: imagem de fundo, resolução e cores",
+    "ro": "Aspect: imaginea de fundal, rezoluția și culorile",
+    "ru": "Внешний вид: фоновое изображение, разрешение и цвета"
+   }
+  ],
+  "package": "soplos-limine-editor",
+  "name": "Limine Editor",
+  "group": "boot",
+  "desktop": null,
+  "bootloader": "limine",
+  "text": {
+   "en": {
+    "summary": "Graphical editor for the Limine boot loader of Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "Soplos Limine Editor configures the Limine boot menu of Soplos Linux: the timeout and the default entry, the kernel parameters, your own entries, and the background and colors of the menu. Every change goes through a Polkit-authenticated helper and the window never runs as root."
+     }
+    ]
+   },
+   "es": {
+    "summary": "Editor gráfico del gestor de arranque Limine de Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "El Editor Limine de Soplos configura el menú de arranque Limine de Soplos Linux: el tiempo de espera y la entrada por defecto, los parámetros del kernel, tus propias entradas y el fondo y los colores del menú. Cada cambio pasa por un ayudante autenticado con Polkit y la ventana nunca se ejecuta como root."
+     }
+    ]
+   },
+   "de": {
+    "summary": "Grafischer Editor für den Limine-Bootloader von Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "Der Soplos Limine Editor konfiguriert das Limine-Bootmenü von Soplos Linux: Wartezeit und Standardeintrag, Kernel-Parameter, eigene Einträge sowie Hintergrund und Farben des Menüs. Jede Änderung läuft über einen per Polkit authentifizierten Helfer, und das Fenster läuft nie als root."
+     }
+    ]
+   },
+   "fr": {
+    "summary": "Éditeur graphique du chargeur de démarrage Limine de Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "L’éditeur Limine Soplos configure le menu de démarrage Limine de Soplos Linux : le délai et l’entrée par défaut, les paramètres du noyau, vos propres entrées, ainsi que le fond et les couleurs du menu. Chaque modification passe par un assistant authentifié par Polkit et la fenêtre ne s’exécute jamais en root."
+     }
+    ]
+   },
+   "it": {
+    "summary": "Editor grafico del bootloader Limine di Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "L’Editor Limine di Soplos configura il menu di avvio Limine di Soplos Linux: il timeout e la voce predefinita, i parametri del kernel, le voci personali e lo sfondo e i colori del menu. Ogni modifica passa da un helper autenticato con Polkit e la finestra non gira mai come root."
+     }
+    ]
+   },
+   "pt": {
+    "summary": "Editor gráfico do gestor de arranque Limine do Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "O Editor Limine Soplos configura o menu de arranque Limine do Soplos Linux: o tempo de espera e a entrada por defeito, os parâmetros do kernel, as tuas próprias entradas e o fundo e as cores do menu. Cada alteração passa por um auxiliar autenticado com o Polkit e a janela nunca corre como root."
+     }
+    ]
+   },
+   "ro": {
+    "summary": "Editor grafic pentru încărcătorul de boot Limine al Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "Editorul Limine Soplos configurează meniul de pornire Limine al Soplos Linux: timpul de așteptare și intrarea implicită, parametrii kernelului, intrările proprii, fundalul și culorile meniului. Fiecare modificare trece printr-un ajutor autentificat cu Polkit, iar fereastra nu rulează niciodată ca root."
+     }
+    ]
+   },
+   "ru": {
+    "summary": "Графический редактор загрузчика Limine для Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "Редактор Limine Soplos настраивает меню загрузки Limine в Soplos Linux: время ожидания и запись по умолчанию, параметры ядра, собственные записи, а также фон и цвета меню. Каждое изменение проходит через помощник с аутентификацией Polkit, окно никогда не работает от root."
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "systemd-boot-editor",
+  "shots": [
+   {
+    "en": "General settings: default entry, timeout, text size and menu",
+    "es": "Ajustes generales: entrada por defecto, espera, tamaño del texto y menú",
+    "de": "Allgemeine Einstellungen: Standardeintrag, Wartezeit, Textgröße und Menü",
+    "fr": "Réglages généraux : entrée par défaut, délai, taille du texte et menu",
+    "it": "Impostazioni generali: voce predefinita, timeout, testo e menu",
+    "pt": "Definições gerais: entrada por defeito, espera, tamanho do texto e menu",
+    "ro": "Setări generale: intrarea implicită, așteptarea, textul și meniul",
+    "ru": "Общие настройки: запись по умолчанию, ожидание, размер текста и меню"
+   },
+   {
+    "en": "General settings: the kernel parameters",
+    "es": "Ajustes generales: los parámetros del kernel",
+    "de": "Allgemeine Einstellungen: die Kernel-Parameter",
+    "fr": "Réglages généraux : les paramètres du noyau",
+    "it": "Impostazioni generali: i parametri del kernel",
+    "pt": "Definições gerais: os parâmetros do kernel",
+    "ro": "Setări generale: parametrii kernelului",
+    "ru": "Общие настройки: параметры ядра"
+   },
+   {
+    "en": "Boot entries: the installed kernels and your own entries",
+    "es": "Entradas de arranque: los kernels instalados y tus propias entradas",
+    "de": "Booteinträge: die installierten Kernel und eigene Einträge",
+    "fr": "Entrées de démarrage : les noyaux installés et vos entrées",
+    "it": "Voci di avvio: i kernel installati e le voci personali",
+    "pt": "Entradas de arranque: os kernels instalados e as tuas entradas",
+    "ro": "Intrări de boot: kernelurile instalate și intrările proprii",
+    "ru": "Пункты загрузки: установленные ядра и собственные записи"
+   }
+  ],
+  "package": "soplos-systemd-boot-editor",
+  "name": "systemd-boot Editor",
+  "group": "boot",
+  "desktop": null,
+  "bootloader": "systemd-boot",
+  "text": {
+   "en": {
+    "summary": "Graphical editor for systemd-boot on Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "Soplos systemd-boot Editor configures systemd-boot on Soplos Linux: the timeout and the default entry, the size of the menu text, the kernel parameters and your own boot entries. Only text files are changed, so signed kernels stay as they are, and the window never runs as root."
+     }
+    ]
+   },
+   "es": {
+    "summary": "Editor gráfico de systemd-boot para Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "El Editor systemd-boot de Soplos configura systemd-boot en Soplos Linux: el tiempo de espera y la entrada por defecto, el tamaño del texto del menú, los parámetros del kernel y tus propias entradas de arranque. Solo cambia archivos de texto, así que los kernels firmados quedan como están, y la ventana nunca se ejecuta como root."
+     }
+    ]
+   },
+   "de": {
+    "summary": "Grafischer Editor für systemd-boot unter Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "Der Soplos systemd-boot Editor konfiguriert systemd-boot unter Soplos Linux: Wartezeit und Standardeintrag, Textgröße des Menüs, Kernel-Parameter und eigene Booteinträge. Es werden nur Textdateien geändert, signierte Kernel bleiben also unverändert, und das Fenster läuft nie als root."
+     }
+    ]
+   },
+   "fr": {
+    "summary": "Éditeur graphique de systemd-boot pour Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "L’éditeur systemd-boot Soplos configure systemd-boot sous Soplos Linux : le délai et l’entrée par défaut, la taille du texte du menu, les paramètres du noyau et vos propres entrées de démarrage. Seuls des fichiers texte sont modifiés, les noyaux signés restent donc intacts, et la fenêtre ne s’exécute jamais en root."
+     }
+    ]
+   },
+   "it": {
+    "summary": "Editor grafico di systemd-boot per Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "L’Editor systemd-boot di Soplos configura systemd-boot su Soplos Linux: il timeout e la voce predefinita, la dimensione del testo del menu, i parametri del kernel e le voci di avvio personali. Modifica solo file di testo, quindi i kernel firmati restano invariati, e la finestra non gira mai come root."
+     }
+    ]
+   },
+   "pt": {
+    "summary": "Editor gráfico do systemd-boot para Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "O Editor systemd-boot Soplos configura o systemd-boot no Soplos Linux: o tempo de espera e a entrada por defeito, o tamanho do texto do menu, os parâmetros do kernel e as tuas próprias entradas de arranque. Só altera ficheiros de texto, pelo que os kernels assinados ficam como estão, e a janela nunca corre como root."
+     }
+    ]
+   },
+   "ro": {
+    "summary": "Editor grafic pentru systemd-boot în Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "Editorul systemd-boot Soplos configurează systemd-boot în Soplos Linux: timpul de așteptare și intrarea implicită, dimensiunea textului meniului, parametrii kernelului și intrările de pornire proprii. Se modifică doar fișiere text, deci kernelurile semnate rămân așa cum sunt, iar fereastra nu rulează niciodată ca root."
+     }
+    ]
+   },
+   "ru": {
+    "summary": "Графический редактор systemd-boot для Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "Редактор systemd-boot Soplos настраивает systemd-boot в Soplos Linux: время ожидания и запись по умолчанию, размер текста меню, параметры ядра и собственные записи загрузки. Меняются только текстовые файлы, поэтому подписанные ядра остаются как есть, а окно никогда не работает от root."
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "iso-builder",
+  "shots": [],
+  "package": "soplos-iso-builder",
+  "name": "ISO Builder",
+  "group": "dev",
+  "desktop": null,
+  "bootloader": null,
+  "text": {
+   "en": {
+    "summary": "ISO creator for Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "A powerful and easy-to-use graphical tool for creating customized Soplos Linux ISOs."
+     }
+    ]
+   },
+   "es": {
+    "summary": "Creador de ISO para Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "Una herramienta gráfica potente y fácil de usar para crear ISOs personalizadas de Soplos Linux."
+     }
+    ]
+   },
+   "de": {
+    "summary": "ISO-Ersteller für Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "Ein leistungsfähiges und benutzerfreundliches grafisches Tool zum Erstellen angepasster Soplos Linux ISOs."
+     }
+    ]
+   },
+   "fr": {
+    "summary": "Créateur d'ISO pour Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "Un outil graphique puissant et facile à utiliser pour créer des ISO personnalisées de Soplos Linux."
+     }
+    ]
+   },
+   "it": {
+    "summary": "Creatore di ISO per Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "Uno strumento grafico potente e facile da usare per creare ISO personalizzate di Soplos Linux."
+     }
+    ]
+   },
+   "pt": {
+    "summary": "Criador de ISO para Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "Uma ferramenta gráfica poderosa e fácil de usar para criar ISOs personalizadas do Soplos Linux."
+     }
+    ]
+   },
+   "ro": {
+    "summary": "Creator de ISO pentru Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "Un instrument grafic puternic și ușor de utilizat pentru crearea de ISO-uri personalizate Soplos Linux."
+     }
+    ]
+   },
+   "ru": {
+    "summary": "Создатель ISO для Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "Мощный и простой в использовании графический инструмент для создания настраиваемых ISO Soplos Linux."
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "repo-manager",
+  "shots": [
+   {
+    "en": "The repositories, each with its signing key, its packages and where it is published",
+    "es": "Los repositorios, cada uno con su clave de firma, sus paquetes y dónde se publica",
+    "de": "Die Paketquellen, jede mit ihrem Signierschlüssel, ihren Paketen und ihrem Veröffentlichungsort",
+    "fr": "Les dépôts, chacun avec sa clé de signature, ses paquets et l’endroit où il est publié",
+    "it": "I repository, ognuno con la sua chiave di firma, i suoi pacchetti e dove è pubblicato",
+    "pt": "Os repositórios, cada um com a sua chave de assinatura, os seus pacotes e onde é publicado",
+    "ro": "Depozitele, fiecare cu cheia de semnare, pachetele și locul unde este publicat",
+    "ru": "Репозитории, каждый со своим ключом подписи, пакетами и местом публикации"
+   },
+   {
+    "en": "The packages of a repository",
+    "es": "Los paquetes de un repositorio",
+    "de": "Die Pakete einer Paketquelle",
+    "fr": "Les paquets d’un dépôt",
+    "it": "I pacchetti di un repository",
+    "pt": "Os pacotes de um repositório",
+    "ro": "Pachetele unui depozit",
+    "ru": "Пакеты репозитория"
+   },
+   {
+    "en": "The review before adding: what is new and what is already there",
+    "es": "La revisión antes de añadir: lo nuevo y lo que ya estaba",
+    "de": "Die Prüfung vor dem Hinzufügen: was neu ist und was schon da ist",
+    "fr": "La révision avant l’ajout : ce qui est nouveau et ce qui existe déjà",
+    "it": "La revisione prima di aggiungere: cosa è nuovo e cosa c’è già",
+    "pt": "A revisão antes de adicionar: o que é novo e o que já existe",
+    "ro": "Examinarea înainte de adăugare: ce este nou și ce există deja",
+    "ru": "Проверка перед добавлением: что новое и что уже есть"
+   },
+   {
+    "en": "Building a package from a program, with its desktop integration",
+    "es": "Crear un paquete a partir de un programa, con su integración en el escritorio",
+    "de": "Ein Paket aus einem Programm erstellen, mit Desktop-Integration",
+    "fr": "Créer un paquet à partir d’un programme, avec son intégration au bureau",
+    "it": "Creare un pacchetto da un programma, con l’integrazione nel desktop",
+    "pt": "Criar um pacote a partir de um programa, com a integração no ambiente de trabalho",
+    "ro": "Crearea unui pachet dintr-un program, cu integrarea în desktop",
+    "ru": "Создание пакета из программы с интеграцией в рабочий стол"
+   },
+   {
+    "en": "Checking packages before they are published",
+    "es": "Comprobar paquetes antes de publicarlos",
+    "de": "Pakete vor der Veröffentlichung prüfen",
+    "fr": "Vérifier des paquets avant de les publier",
+    "it": "Verificare i pacchetti prima di pubblicarli",
+    "pt": "Verificar pacotes antes de os publicar",
+    "ro": "Verificarea pachetelor înainte de publicare",
+    "ru": "Проверка пакетов перед публикацией"
+   },
+   {
+    "en": "The proposals the team sends, to accept or reject",
+    "es": "Las propuestas que envía el equipo, para aceptarlas o rechazarlas",
+    "de": "Die Vorschläge des Teams, zum Annehmen oder Ablehnen",
+    "fr": "Les propositions envoyées par l’équipe, à accepter ou à refuser",
+    "it": "Le proposte inviate dal team, da accettare o rifiutare",
+    "pt": "As propostas enviadas pela equipa, para aceitar ou rejeitar",
+    "ro": "Propunerile trimise de echipă, de acceptat sau de respins",
+    "ru": "Предложения команды, которые можно принять или отклонить"
+   },
+   {
+    "en": "Sending packages to a repository for review",
+    "es": "Enviar paquetes a un repositorio para su revisión",
+    "de": "Pakete zur Prüfung an eine Paketquelle senden",
+    "fr": "Envoyer des paquets à un dépôt pour révision",
+    "it": "Inviare pacchetti a un repository per la revisione",
+    "pt": "Enviar pacotes para um repositório para revisão",
+    "ro": "Trimiterea pachetelor spre examinare într-un depozit",
+    "ru": "Отправка пакетов в репозиторий на проверку"
+   },
+   {
+    "en": "The destinations proposals are sent to",
+    "es": "Los destinos a los que se envían las propuestas",
+    "de": "Die Ziele, an die Vorschläge gesendet werden",
+    "fr": "Les destinations auxquelles les propositions sont envoyées",
+    "it": "Le destinazioni a cui si inviano le proposte",
+    "pt": "Os destinos para onde as propostas são enviadas",
+    "ro": "Destinațiile la care sunt trimise propunerile",
+    "ru": "Цели, куда отправляются предложения"
+   },
+   {
+    "en": "The GitHub accounts used to send proposals and to publish",
+    "es": "Las cuentas de GitHub con las que se envían propuestas y se publica",
+    "de": "Die GitHub-Konten, mit denen Vorschläge gesendet und Pakete veröffentlicht werden",
+    "fr": "Les comptes GitHub avec lesquels on envoie des propositions et on publie",
+    "it": "Gli account GitHub con cui si inviano proposte e si pubblica",
+    "pt": "As contas do GitHub com que se enviam propostas e se publica",
+    "ro": "Conturile GitHub cu care se trimit propuneri și se publică",
+    "ru": "Учётные записи GitHub, с которыми отправляются предложения и ведётся публикация"
+   },
+   {
+    "en": "The GPG keys that sign the repositories",
+    "es": "Las claves GPG que firman los repositorios",
+    "de": "Die GPG-Schlüssel, die die Paketquellen signieren",
+    "fr": "Les clés GPG qui signent les dépôts",
+    "it": "Le chiavi GPG che firmano i repository",
+    "pt": "As chaves GPG que assinam os repositórios",
+    "ro": "Cheile GPG care semnează depozitele",
+    "ru": "Ключи GPG, которыми подписаны репозитории"
+   },
+   {
+    "en": "Emptying a repository, or resetting its history",
+    "es": "Vaciar un repositorio o reiniciar su historial",
+    "de": "Eine Paketquelle leeren oder ihren Verlauf zurücksetzen",
+    "fr": "Vider un dépôt ou réinitialiser son historique",
+    "it": "Svuotare un repository o azzerarne la cronologia",
+    "pt": "Esvaziar um repositório ou reiniciar o seu histórico",
+    "ro": "Golirea unui depozit sau resetarea istoricului său",
+    "ru": "Очистка репозитория или сброс его истории"
+   }
+  ],
+  "package": "soplos-repo-manager",
+  "name": "Repo Manager",
+  "group": "dev",
+  "desktop": null,
+  "bootloader": null,
+  "text": {
+   "en": {
+    "summary": "Build, check and publish APT repositories",
+    "body": [
+     {
+      "item": false,
+      "text": "Soplos Repo Manager keeps APT repositories, signed with GPG and published on GitHub: it builds Debian packages, checks them before they are published, adds them to one repository or to several at once, and makes the data software centers read. A team can send packages for review, and the administrator of the repository accepts or rejects them."
+     },
+     {
+      "item": true,
+      "text": "Adds whole folders of packages, gone through with every folder inside, to several repositories at once"
+     },
+     {
+      "item": true,
+      "text": "Makes the AppStream data of the repository from the packages themselves, so the program shows in software centers"
+     },
+     {
+      "item": true,
+      "text": "Builds packages from a program, with its menu entry, its icon and its metainfo, and checks any package before it is published"
+     },
+     {
+      "item": true,
+      "text": "Keeps the GPG keys that sign the repositories, and the GitHub tokens only in the keyring of the system"
+     }
+    ]
+   },
+   "es": {
+    "summary": "Crea, comprueba y publica repositorios APT",
+    "body": [
+     {
+      "item": false,
+      "text": "Soplos Repo Manager mantiene repositorios APT firmados con GPG y publicados en GitHub: crea paquetes Debian, los comprueba antes de publicarlos, los añade a uno o a varios repositorios a la vez y genera los datos que leen las tiendas de software. Un equipo puede enviar paquetes a revisión, y el responsable del repositorio los acepta o los rechaza."
+     },
+     {
+      "item": true,
+      "text": "Añade carpetas enteras de paquetes, recorridas con todas sus subcarpetas, a varios repositorios a la vez"
+     },
+     {
+      "item": true,
+      "text": "Genera los datos AppStream del repositorio a partir de los propios paquetes, para que los programas salgan en las tiendas"
+     },
+     {
+      "item": true,
+      "text": "Crea paquetes a partir de un programa, con su entrada de menú, su icono y su metainfo, y comprueba cualquier paquete antes de publicarlo"
+     },
+     {
+      "item": true,
+      "text": "Gestiona las claves GPG que firman los repositorios, y guarda los tokens de GitHub solo en el llavero del sistema"
+     }
+    ]
+   },
+   "de": {
+    "summary": "APT-Paketquellen erstellen, prüfen und veröffentlichen",
+    "body": [
+     {
+      "item": false,
+      "text": "Soplos Repo Manager pflegt APT-Paketquellen, mit GPG signiert und auf GitHub veröffentlicht: Es erstellt Debian-Pakete, prüft sie vor der Veröffentlichung, fügt sie einer oder mehreren Paketquellen gleichzeitig hinzu und erzeugt die Daten, die Softwarecenter lesen. Ein Team kann Pakete zur Prüfung senden, und der Verantwortliche der Paketquelle nimmt sie an oder lehnt sie ab."
+     },
+     {
+      "item": true,
+      "text": "Fügt ganze Paketordner samt Unterordnern mehreren Paketquellen gleichzeitig hinzu"
+     },
+     {
+      "item": true,
+      "text": "Erzeugt die AppStream-Daten der Paketquelle aus den Paketen selbst, damit die Programme in Softwarecentern erscheinen"
+     },
+     {
+      "item": true,
+      "text": "Erstellt Pakete aus einem Programm, mit Menüeintrag, Symbol und Metainfo, und prüft jedes Paket vor der Veröffentlichung"
+     },
+     {
+      "item": true,
+      "text": "Verwaltet die GPG-Schlüssel, die die Paketquellen signieren, und bewahrt GitHub-Token nur im Schlüsselbund des Systems auf"
+     }
+    ]
+   },
+   "fr": {
+    "summary": "Créer, vérifier et publier des dépôts APT",
+    "body": [
+     {
+      "item": false,
+      "text": "Soplos Repo Manager entretient des dépôts APT signés avec GPG et publiés sur GitHub : il crée des paquets Debian, les vérifie avant de les publier, les ajoute à un ou plusieurs dépôts à la fois et produit les données que lisent les logithèques. Une équipe peut envoyer des paquets pour révision, et le responsable du dépôt les accepte ou les refuse."
+     },
+     {
+      "item": true,
+      "text": "Ajoute des dossiers entiers de paquets, parcourus avec tous leurs sous-dossiers, à plusieurs dépôts à la fois"
+     },
+     {
+      "item": true,
+      "text": "Produit les données AppStream du dépôt à partir des paquets eux-mêmes, pour que les programmes apparaissent dans les logithèques"
+     },
+     {
+      "item": true,
+      "text": "Crée des paquets à partir d’un programme, avec son entrée de menu, son icône et ses métadonnées, et vérifie tout paquet avant de le publier"
+     },
+     {
+      "item": true,
+      "text": "Gère les clés GPG qui signent les dépôts, et garde les jetons GitHub uniquement dans le trousseau du système"
+     }
+    ]
+   },
+   "it": {
+    "summary": "Crea, verifica e pubblica repository APT",
+    "body": [
+     {
+      "item": false,
+      "text": "Soplos Repo Manager gestisce repository APT firmati con GPG e pubblicati su GitHub: crea pacchetti Debian, li verifica prima di pubblicarli, li aggiunge a uno o a più repository insieme e genera i dati che leggono i software center. Un team può inviare pacchetti in revisione, e il responsabile del repository li accetta o li rifiuta."
+     },
+     {
+      "item": true,
+      "text": "Aggiunge intere cartelle di pacchetti, con tutte le sottocartelle, a più repository insieme"
+     },
+     {
+      "item": true,
+      "text": "Genera i dati AppStream del repository dai pacchetti stessi, perché i programmi compaiano nei software center"
+     },
+     {
+      "item": true,
+      "text": "Crea pacchetti da un programma, con voce di menu, icona e metainfo, e verifica qualsiasi pacchetto prima di pubblicarlo"
+     },
+     {
+      "item": true,
+      "text": "Gestisce le chiavi GPG che firmano i repository, e conserva i token GitHub solo nel portachiavi del sistema"
+     }
+    ]
+   },
+   "pt": {
+    "summary": "Criar, verificar e publicar repositórios APT",
+    "body": [
+     {
+      "item": false,
+      "text": "O Soplos Repo Manager mantém repositórios APT assinados com GPG e publicados no GitHub: cria pacotes Debian, verifica-os antes de os publicar, adiciona-os a um ou a vários repositórios de uma vez e gera os dados que as lojas de software leem. Uma equipa pode enviar pacotes para revisão, e o responsável do repositório aceita-os ou rejeita-os."
+     },
+     {
+      "item": true,
+      "text": "Adiciona pastas inteiras de pacotes, percorridas com todas as subpastas, a vários repositórios de uma vez"
+     },
+     {
+      "item": true,
+      "text": "Gera os dados AppStream do repositório a partir dos próprios pacotes, para os programas aparecerem nas lojas de software"
+     },
+     {
+      "item": true,
+      "text": "Cria pacotes a partir de um programa, com a sua entrada de menu, o seu ícone e a sua metainfo, e verifica qualquer pacote antes de o publicar"
+     },
+     {
+      "item": true,
+      "text": "Gere as chaves GPG que assinam os repositórios, e guarda os tokens do GitHub apenas no porta-chaves do sistema"
+     }
+    ]
+   },
+   "ro": {
+    "summary": "Creează, verifică și publică depozite APT",
+    "body": [
+     {
+      "item": false,
+      "text": "Soplos Repo Manager întreține depozite APT semnate cu GPG și publicate pe GitHub: creează pachete Debian, le verifică înainte de publicare, le adaugă în unul sau mai multe depozite deodată și generează datele citite de centrele de software. O echipă poate trimite pachete spre examinare, iar responsabilul depozitului le acceptă sau le respinge."
+     },
+     {
+      "item": true,
+      "text": "Adaugă dosare întregi de pachete, cu toate subdosarele, în mai multe depozite deodată"
+     },
+     {
+      "item": true,
+      "text": "Generează datele AppStream ale depozitului din pachetele înseși, ca programele să apară în centrele de software"
+     },
+     {
+      "item": true,
+      "text": "Creează pachete dintr-un program, cu intrarea de meniu, pictograma și metainfo, și verifică orice pachet înainte de publicare"
+     },
+     {
+      "item": true,
+      "text": "Gestionează cheile GPG care semnează depozitele și păstrează tokenurile GitHub doar în portcheiul sistemului"
+     }
+    ]
+   },
+   "ru": {
+    "summary": "Создание, проверка и публикация репозиториев APT",
+    "body": [
+     {
+      "item": false,
+      "text": "Soplos Repo Manager ведёт репозитории APT, подписанные GPG и опубликованные на GitHub: создаёт пакеты Debian, проверяет их перед публикацией, добавляет в один или сразу в несколько репозиториев и формирует данные, которые читают центры приложений. Команда может отправлять пакеты на проверку, а ответственный за репозиторий принимает или отклоняет их."
+     },
+     {
+      "item": true,
+      "text": "Добавляет целые папки пакетов со всеми вложенными папками сразу в несколько репозиториев"
+     },
+     {
+      "item": true,
+      "text": "Формирует данные AppStream репозитория из самих пакетов, чтобы программы появлялись в центрах приложений"
+     },
+     {
+      "item": true,
+      "text": "Создаёт пакеты из программы с пунктом меню, значком и metainfo и проверяет любой пакет перед публикацией"
+     },
+     {
+      "item": true,
+      "text": "Управляет ключами GPG, которыми подписаны репозитории, и хранит токены GitHub только в связке ключей системы"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "linux-installer",
+  "shots": [
+   {
+    "en": "Welcome: the language of the installer and the requirements of the edition",
+    "es": "Bienvenida: el idioma del instalador y los requisitos de la edición",
+    "de": "Willkommen: die Sprache des Installationsprogramms und die Anforderungen der Edition",
+    "fr": "Bienvenue : la langue de l'installateur et les prérequis de l'édition",
+    "it": "Benvenuto: la lingua del programma di installazione e i requisiti dell'edizione",
+    "pt": "Boas-vindas: o idioma do instalador e os requisitos da edição",
+    "ro": "Bun venit: limba programului de instalare și cerințele ediției",
+    "ru": "Приветствие: язык установщика и требования выпуска"
+   },
+   {
+    "en": "Location: the map, the language, the formats and the keyboard",
+    "es": "Ubicación: el mapa, el idioma, los formatos y el teclado",
+    "de": "Ort: die Karte, die Sprache, die Formate und die Tastatur",
+    "fr": "Emplacement : la carte, la langue, les formats et le clavier",
+    "it": "Posizione: la mappa, la lingua, i formati e la tastiera",
+    "pt": "Localização: o mapa, o idioma, os formatos e o teclado",
+    "ro": "Locație: harta, limba, formatele și tastatura",
+    "ru": "Местоположение: карта, язык, форматы и клавиатура"
+   },
+   {
+    "en": "Boot loader: GRUB, systemd-boot or Limine",
+    "es": "Cargador de arranque: GRUB, systemd-boot o Limine",
+    "de": "Bootloader: GRUB, systemd-boot oder Limine",
+    "fr": "Chargeur d'amorçage : GRUB, systemd-boot ou Limine",
+    "it": "Caricatore di avvio: GRUB, systemd-boot o Limine",
+    "pt": "Carregador de arranque: GRUB, systemd-boot ou Limine",
+    "ro": "Bootloader: GRUB, systemd-boot sau Limine",
+    "ru": "Загрузчик: GRUB, systemd-boot или Limine"
+   },
+   {
+    "en": "Kernel: the kind of installation and the Soplos kernel for the processor",
+    "es": "Kernel: el tipo de instalación y el kernel Soplos para el procesador",
+    "de": "Kernel: die Art der Installation und der Soplos-Kernel für den Prozessor",
+    "fr": "Noyau : le type d'installation et le noyau Soplos pour le processeur",
+    "it": "Kernel: il tipo di installazione e il kernel Soplos per il processore",
+    "pt": "Kernel: o tipo de instalação e o kernel Soplos para o processador",
+    "ro": "Kernel: tipul de instalare și kernelul Soplos pentru procesor",
+    "ru": "Ядро: тип установки и ядро Soplos для процессора"
+   },
+   {
+    "en": "Disk: the disk as it will be, before anything is touched",
+    "es": "Disco: el disco tal como quedará, antes de tocar nada",
+    "de": "Datenträger: der Datenträger, wie er sein wird, bevor etwas angefasst wird",
+    "fr": "Disque : le disque tel qu'il sera, avant de toucher à quoi que ce soit",
+    "it": "Disco: il disco come sarà, prima di toccare qualsiasi cosa",
+    "pt": "Disco: o disco tal como ficará, antes de tocar em nada",
+    "ro": "Disc: discul așa cum va fi, înainte de a atinge ceva",
+    "ru": "Диск: диск таким, каким он будет, прежде чем что-то трогать"
+   },
+   {
+    "en": "User: the account, the computer name and the passwords",
+    "es": "Usuario: la cuenta, el nombre del equipo y las contraseñas",
+    "de": "Benutzer: das Konto, der Computername und die Passwörter",
+    "fr": "Utilisateur : le compte, le nom de l'ordinateur et les mots de passe",
+    "it": "Utente: l'account, il nome del computer e le password",
+    "pt": "Utilizador: a conta, o nome do computador e as palavras-passe",
+    "ro": "Utilizator: contul, numele calculatorului și parolele",
+    "ru": "Пользователь: учётная запись, имя компьютера и пароли"
+   },
+   {
+    "en": "Summary: everything chosen, and what will be done to the disk",
+    "es": "Resumen: todo lo elegido y lo que se hará con el disco",
+    "de": "Zusammenfassung: alles Gewählte und was mit dem Datenträger geschieht",
+    "fr": "Résumé : tout ce qui a été choisi et ce qui sera fait du disque",
+    "it": "Riepilogo: tutto ciò che è stato scelto e cosa sarà fatto al disco",
+    "pt": "Resumo: tudo o que foi escolhido e o que será feito no disco",
+    "ro": "Rezumat: tot ce s-a ales și ce se va face cu discul",
+    "ru": "Сводка: всё выбранное и что будет сделано с диском"
+   },
+   {
+    "en": "Installation: the presentation of the three editions",
+    "es": "Instalación: la presentación de las tres ediciones",
+    "de": "Installation: die Vorstellung der drei Editionen",
+    "fr": "Installation : la présentation des trois éditions",
+    "it": "Installazione: la presentazione delle tre edizioni",
+    "pt": "Instalação: a apresentação das três edições",
+    "ro": "Instalare: prezentarea celor trei ediții",
+    "ru": "Установка: представление трёх выпусков"
+   },
+   {
+    "en": "Finished: install done, and the computer can restart",
+    "es": "Terminado: instalación hecha, y el equipo puede reiniciar",
+    "de": "Fertig: Installation abgeschlossen, und der Rechner kann neu starten",
+    "fr": "Terminé : installation terminée, et l'ordinateur peut redémarrer",
+    "it": "Finito: installazione fatta, e il computer può riavviarsi",
+    "pt": "Concluído: instalação feita, e o computador pode reiniciar",
+    "ro": "Terminat: instalarea e gata, iar calculatorul poate reporni",
+    "ru": "Готово: установка завершена, компьютер может перезагрузиться"
+   }
+  ],
+  "package": "soplos-linux-installer",
+  "name": "Linux Installer",
+  "group": "live",
+  "desktop": null,
+  "bootloader": null,
+  "text": {
+   "en": {
+    "summary": "Installer of Soplos Linux for Tyron, Tyson and Boro",
+    "body": [
+     {
+      "item": false,
+      "text": "Soplos Linux Installer installs Tyron (Xfce), Tyson (Plasma) and Boro (GNOME) from the live session. It replaces Calamares and can be used with the keyboard only."
+     },
+     {
+      "item": false,
+      "text": "It chooses the boot loader, the kind of installation and the kernel for the processor, prepares the disk before touching it and shows a summary of everything that will be done."
+     },
+     {
+      "item": true,
+      "text": "Boot loader of your choice: GRUB, systemd-boot or Limine on UEFI; GRUB or Limine on BIOS"
+     },
+     {
+      "item": true,
+      "text": "Minimal, standard or complete installation, with the Soplos kernel for the processor: stock, BORE + NTsync, Zen, RT or X3D, latest or LTS"
+     },
+     {
+      "item": true,
+      "text": "Erase the disk, install alongside another system or partition by hand: btrfs with the @ and @home subvolumes, ext4, xfs, F2FS or JFS, optional encryption and swap"
+     },
+     {
+      "item": true,
+      "text": "Partitions of data kept as they are, with exFAT, NTFS or FAT32, mounted with nofail"
+     },
+     {
+      "item": true,
+      "text": "The drivers of the hardware are detected and installed during the installation"
+     },
+     {
+      "item": true,
+      "text": "A presentation of Soplos Linux while the system is installed"
+     },
+     {
+      "item": true,
+      "text": "Usable with the keyboard only: Alt + the underlined letter, Alt+Left and Alt+Right, Alt+1 to Alt+7"
+     },
+     {
+      "item": true,
+      "text": "Available in 8 languages (ES, EN, FR, PT, DE, IT, RO, RU)"
+     }
+    ]
+   },
+   "es": {
+    "summary": "Instalador de Soplos Linux para Tyron, Tyson y Boro",
+    "body": [
+     {
+      "item": false,
+      "text": "El Instalador de Soplos Linux instala Tyron (Xfce), Tyson (Plasma) y Boro (GNOME) desde la sesión Live. Sustituye a Calamares y se puede usar solo con el teclado."
+     },
+     {
+      "item": false,
+      "text": "Elige el cargador de arranque, el tipo de instalación y el kernel para el procesador, prepara el disco antes de tocarlo y muestra un resumen de todo lo que hará."
+     },
+     {
+      "item": true,
+      "text": "Cargador de arranque a elegir: GRUB, systemd-boot o Limine en UEFI; GRUB o Limine en BIOS"
+     },
+     {
+      "item": true,
+      "text": "Instalación mínima, estándar o completa, con el kernel Soplos para el procesador: stock, BORE + NTsync, Zen, RT o X3D, última versión o LTS"
+     },
+     {
+      "item": true,
+      "text": "Borrar el disco, instalar junto a otro sistema o particionar a mano: btrfs con los subvolúmenes @ y @home, ext4, xfs, F2FS o JFS, cifrado y swap opcionales"
+     },
+     {
+      "item": true,
+      "text": "Particiones de datos que se conservan tal cual, con exFAT, NTFS o FAT32, montadas con nofail"
+     },
+     {
+      "item": true,
+      "text": "Los controladores del hardware se detectan y se instalan durante la instalación"
+     },
+     {
+      "item": true,
+      "text": "Una presentación de Soplos Linux mientras se instala el sistema"
+     },
+     {
+      "item": true,
+      "text": "Se puede usar solo con el teclado: Alt + la letra subrayada, Alt+Izquierda y Alt+Derecha, Alt+1 a Alt+7"
+     },
+     {
+      "item": true,
+      "text": "Disponible en 8 idiomas (ES, EN, FR, PT, DE, IT, RO, RU)"
+     }
+    ]
+   },
+   "de": {
+    "summary": "Installationsprogramm von Soplos Linux für Tyron, Tyson und Boro",
+    "body": [
+     {
+      "item": false,
+      "text": "Das Soplos Linux Installationsprogramm installiert Tyron (Xfce), Tyson (Plasma) und Boro (GNOME) aus der Live-Sitzung. Es ersetzt Calamares und lässt sich nur mit der Tastatur bedienen."
+     },
+     {
+      "item": false,
+      "text": "Es wählt den Bootloader, die Art der Installation und den Kernel für den Prozessor, bereitet den Datenträger vor, bevor er angefasst wird, und zeigt eine Zusammenfassung von allem, was geschehen wird."
+     },
+     {
+      "item": true,
+      "text": "Bootloader nach Wahl: GRUB, systemd-boot oder Limine auf UEFI; GRUB oder Limine auf BIOS"
+     },
+     {
+      "item": true,
+      "text": "Minimale, Standard- oder vollständige Installation, mit dem Soplos-Kernel für den Prozessor: stock, BORE + NTsync, Zen, RT oder X3D, neueste Version oder LTS"
+     },
+     {
+      "item": true,
+      "text": "Datenträger löschen, neben einem anderen System installieren oder von Hand partitionieren: btrfs mit den Subvolumes @ und @home, ext4, xfs, F2FS oder JFS, optionale Verschlüsselung und Swap"
+     },
+     {
+      "item": true,
+      "text": "Datenpartitionen bleiben, wie sie sind, mit exFAT, NTFS oder FAT32, eingebunden mit nofail"
+     },
+     {
+      "item": true,
+      "text": "Die Treiber der Hardware werden erkannt und während der Installation eingerichtet"
+     },
+     {
+      "item": true,
+      "text": "Eine Vorstellung von Soplos Linux, während das System installiert wird"
+     },
+     {
+      "item": true,
+      "text": "Nur mit der Tastatur bedienbar: Alt + der unterstrichene Buchstabe, Alt+Links und Alt+Rechts, Alt+1 bis Alt+7"
+     },
+     {
+      "item": true,
+      "text": "In 8 Sprachen verfügbar (ES, EN, FR, PT, DE, IT, RO, RU)"
+     }
+    ]
+   },
+   "fr": {
+    "summary": "Installateur de Soplos Linux pour Tyron, Tyson et Boro",
+    "body": [
+     {
+      "item": false,
+      "text": "L'installateur de Soplos Linux installe Tyron (Xfce), Tyson (Plasma) et Boro (GNOME) depuis la session live. Il remplace Calamares et peut s'utiliser uniquement au clavier."
+     },
+     {
+      "item": false,
+      "text": "Il choisit le chargeur d'amorçage, le type d'installation et le noyau pour le processeur, prépare le disque avant d'y toucher et affiche un résumé de tout ce qui sera fait."
+     },
+     {
+      "item": true,
+      "text": "Chargeur d'amorçage au choix : GRUB, systemd-boot ou Limine en UEFI ; GRUB ou Limine en BIOS"
+     },
+     {
+      "item": true,
+      "text": "Installation minimale, standard ou complète, avec le noyau Soplos pour le processeur : stock, BORE + NTsync, Zen, RT ou X3D, dernière version ou LTS"
+     },
+     {
+      "item": true,
+      "text": "Effacer le disque, installer à côté d'un autre système ou partitionner à la main : btrfs avec les sous-volumes @ et @home, ext4, xfs, F2FS ou JFS, chiffrement et swap en option"
+     },
+     {
+      "item": true,
+      "text": "Des partitions de données conservées telles quelles, avec exFAT, NTFS ou FAT32, montées avec nofail"
+     },
+     {
+      "item": true,
+      "text": "Les pilotes du matériel sont détectés et installés pendant l'installation"
+     },
+     {
+      "item": true,
+      "text": "Une présentation de Soplos Linux pendant l'installation du système"
+     },
+     {
+      "item": true,
+      "text": "Utilisable uniquement au clavier : Alt + la lettre soulignée, Alt+Gauche et Alt+Droite, Alt+1 à Alt+7"
+     },
+     {
+      "item": true,
+      "text": "Disponible en 8 langues (ES, EN, FR, PT, DE, IT, RO, RU)"
+     }
+    ]
+   },
+   "it": {
+    "summary": "Programma di installazione di Soplos Linux per Tyron, Tyson e Boro",
+    "body": [
+     {
+      "item": false,
+      "text": "Il programma di installazione di Soplos Linux installa Tyron (Xfce), Tyson (Plasma) e Boro (GNOME) dalla sessione live. Sostituisce Calamares e si può usare solo con la tastiera."
+     },
+     {
+      "item": false,
+      "text": "Sceglie il caricatore di avvio, il tipo di installazione e il kernel per il processore, prepara il disco prima di toccarlo e mostra un riepilogo di tutto ciò che verrà fatto."
+     },
+     {
+      "item": true,
+      "text": "Caricatore di avvio a scelta: GRUB, systemd-boot o Limine su UEFI; GRUB o Limine su BIOS"
+     },
+     {
+      "item": true,
+      "text": "Installazione minima, standard o completa, con il kernel Soplos per il processore: stock, BORE + NTsync, Zen, RT o X3D, ultima versione o LTS"
+     },
+     {
+      "item": true,
+      "text": "Cancellare il disco, installare accanto a un altro sistema o partizionare a mano: btrfs con i sottovolumi @ e @home, ext4, xfs, F2FS o JFS, cifratura e swap opzionali"
+     },
+     {
+      "item": true,
+      "text": "Partizioni di dati mantenute così come sono, con exFAT, NTFS o FAT32, montate con nofail"
+     },
+     {
+      "item": true,
+      "text": "I driver dell'hardware vengono rilevati e installati durante l'installazione"
+     },
+     {
+      "item": true,
+      "text": "Una presentazione di Soplos Linux mentre il sistema viene installato"
+     },
+     {
+      "item": true,
+      "text": "Si può usare solo con la tastiera: Alt + la lettera sottolineata, Alt+Sinistra e Alt+Destra, Alt+1 fino a Alt+7"
+     },
+     {
+      "item": true,
+      "text": "Disponibile in 8 lingue (ES, EN, FR, PT, DE, IT, RO, RU)"
+     }
+    ]
+   },
+   "pt": {
+    "summary": "Instalador do Soplos Linux para Tyron, Tyson e Boro",
+    "body": [
+     {
+      "item": false,
+      "text": "O Instalador do Soplos Linux instala o Tyron (Xfce), o Tyson (Plasma) e o Boro (GNOME) a partir da sessão live. Substitui o Calamares e pode ser usado apenas com o teclado."
+     },
+     {
+      "item": false,
+      "text": "Escolhe o carregador de arranque, o tipo de instalação e o kernel para o processador, prepara o disco antes de lhe tocar e mostra um resumo de tudo o que vai ser feito."
+     },
+     {
+      "item": true,
+      "text": "Carregador de arranque à escolha: GRUB, systemd-boot ou Limine em UEFI; GRUB ou Limine em BIOS"
+     },
+     {
+      "item": true,
+      "text": "Instalação mínima, padrão ou completa, com o kernel Soplos para o processador: stock, BORE + NTsync, Zen, RT ou X3D, mais recente ou LTS"
+     },
+     {
+      "item": true,
+      "text": "Apagar o disco, instalar ao lado de outro sistema ou particionar à mão: btrfs com os subvolumes @ e @home, ext4, xfs, F2FS ou JFS, encriptação e swap opcionais"
+     },
+     {
+      "item": true,
+      "text": "Partições de dados mantidas como estão, com exFAT, NTFS ou FAT32, montadas com nofail"
+     },
+     {
+      "item": true,
+      "text": "Os controladores do hardware são detetados e instalados durante a instalação"
+     },
+     {
+      "item": true,
+      "text": "Uma apresentação do Soplos Linux enquanto o sistema é instalado"
+     },
+     {
+      "item": true,
+      "text": "Pode ser usado apenas com o teclado: Alt + a letra sublinhada, Alt+Esquerda e Alt+Direita, Alt+1 a Alt+7"
+     },
+     {
+      "item": true,
+      "text": "Disponível em 8 idiomas (ES, EN, FR, PT, DE, IT, RO, RU)"
+     }
+    ]
+   },
+   "ro": {
+    "summary": "Programul de instalare Soplos Linux pentru Tyron, Tyson și Boro",
+    "body": [
+     {
+      "item": false,
+      "text": "Programul de instalare Soplos Linux instalează Tyron (Xfce), Tyson (Plasma) și Boro (GNOME) din sesiunea live. Înlocuiește Calamares și poate fi folosit doar cu tastatura."
+     },
+     {
+      "item": false,
+      "text": "Alege bootloaderul, tipul de instalare și kernelul pentru procesor, pregătește discul înainte de a-l atinge și arată un rezumat al tot ce se va face."
+     },
+     {
+      "item": true,
+      "text": "Bootloader la alegere: GRUB, systemd-boot sau Limine pe UEFI; GRUB sau Limine pe BIOS"
+     },
+     {
+      "item": true,
+      "text": "Instalare minimă, standard sau completă, cu kernelul Soplos pentru procesor: stock, BORE + NTsync, Zen, RT sau X3D, cea mai recentă sau LTS"
+     },
+     {
+      "item": true,
+      "text": "Șterge discul, instalează lângă alt sistem sau partiționează manual: btrfs cu subvolumele @ și @home, ext4, xfs, F2FS sau JFS, criptare și swap opționale"
+     },
+     {
+      "item": true,
+      "text": "Partiții de date păstrate așa cum sunt, cu exFAT, NTFS sau FAT32, montate cu nofail"
+     },
+     {
+      "item": true,
+      "text": "Driverele hardware sunt detectate și instalate în timpul instalării"
+     },
+     {
+      "item": true,
+      "text": "O prezentare a Soplos Linux în timp ce sistemul este instalat"
+     },
+     {
+      "item": true,
+      "text": "Poate fi folosit doar cu tastatura: Alt + litera subliniată, Alt+Stânga și Alt+Dreapta, Alt+1 până la Alt+7"
+     },
+     {
+      "item": true,
+      "text": "Disponibil în 8 limbi (ES, EN, FR, PT, DE, IT, RO, RU)"
+     }
+    ]
+   },
+   "ru": {
+    "summary": "Установщик Soplos Linux для Tyron, Tyson и Boro",
+    "body": [
+     {
+      "item": false,
+      "text": "Установщик Soplos Linux ставит Tyron (Xfce), Tyson (Plasma) и Boro (GNOME) из live-сессии. Он заменяет Calamares и работает только с клавиатуры."
+     },
+     {
+      "item": false,
+      "text": "Он выбирает загрузчик, тип установки и ядро для процессора, готовит диск, прежде чем что-то тронуть, и показывает сводку всего, что будет сделано."
+     },
+     {
+      "item": true,
+      "text": "Загрузчик на выбор: GRUB, systemd-boot или Limine на UEFI; GRUB или Limine на BIOS"
+     },
+     {
+      "item": true,
+      "text": "Минимальная, стандартная или полная установка, с ядром Soplos для процессора: stock, BORE + NTsync, Zen, RT или X3D, последняя версия или LTS"
+     },
+     {
+      "item": true,
+      "text": "Стереть диск, установить рядом с другой системой или разметить вручную: btrfs с подтомами @ и @home, ext4, xfs, F2FS или JFS, необязательные шифрование и swap"
+     },
+     {
+      "item": true,
+      "text": "Разделы данных сохраняются как есть, с exFAT, NTFS или FAT32, монтируются с nofail"
+     },
+     {
+      "item": true,
+      "text": "Драйверы оборудования определяются и устанавливаются во время установки"
+     },
+     {
+      "item": true,
+      "text": "Показывается презентация Soplos Linux, пока идёт установка"
+     },
+     {
+      "item": true,
+      "text": "Управление только с клавиатуры: Alt + подчёркнутая буква, Alt+Влево и Alt+Вправо, Alt+1 до Alt+7"
+     },
+     {
+      "item": true,
+      "text": "Доступно на 8 языках (ES, EN, FR, PT, DE, IT, RO, RU)"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "welcome-live",
+  "shots": [
+   {
+    "en": "Home: the edition, the hardware and the three things you can do",
+    "es": "Inicio: la edición, el hardware y las tres cosas que puedes hacer",
+    "de": "Start: die Edition, die Hardware und die drei Dinge, die du tun kannst",
+    "fr": "Accueil : l'édition, le matériel et les trois choses que vous pouvez faire",
+    "it": "Home: l'edizione, l'hardware e le tre cose che puoi fare",
+    "pt": "Início: a edição, o hardware e as três coisas que pode fazer",
+    "ro": "Acasă: ediția, hardware-ul și cele trei lucruri pe care le poți face",
+    "ru": "Главная: выпуск, оборудование и три действия на выбор"
+   },
+   {
+    "en": "Language and keyboard: the language, the region and the layout of the session",
+    "es": "Idioma y teclado: el idioma, la región y la distribución de la sesión",
+    "de": "Sprache und Tastatur: die Sprache, die Region und das Layout der Sitzung",
+    "fr": "Langue et clavier : la langue, la région et la disposition de la session",
+    "it": "Lingua e tastiera: la lingua, la regione e la disposizione della sessione",
+    "pt": "Idioma e teclado: o idioma, a região e a disposição da sessão",
+    "ro": "Limbă și tastatură: limba, regiunea și aranjarea sesiunii",
+    "ru": "Язык и клавиатура: язык, регион и раскладка сессии"
+   },
+   {
+    "en": "Install: what to check before starting the installer",
+    "es": "Instalar: qué comprobar antes de iniciar el instalador",
+    "de": "Installieren: was vor dem Start des Installationsprogramms zu prüfen ist",
+    "fr": "Installer : ce qu'il faut vérifier avant de lancer l'installateur",
+    "it": "Installa: cosa controllare prima di avviare il programma di installazione",
+    "pt": "Instalar: o que verificar antes de iniciar o instalador",
+    "ro": "Instalare: ce să verifici înainte de a porni programul de instalare",
+    "ru": "Установка: что проверить перед запуском установщика"
+   },
+   {
+    "en": "Rescue: say what happened, in plain words",
+    "es": "Rescate: di qué ha pasado, con palabras normales",
+    "de": "Rettung: sag, was passiert ist, in einfachen Worten",
+    "fr": "Secours : dites ce qui s'est passé, avec des mots simples",
+    "it": "Ripristino: di' cosa è successo, con parole semplici",
+    "pt": "Resgate: diga o que aconteceu, em palavras simples",
+    "ro": "Salvare: spune ce s-a întâmplat, în cuvinte simple",
+    "ru": "Восстановление: опишите, что случилось, простыми словами"
+   },
+   {
+    "en": "Rescue: the installed system found by itself",
+    "es": "Rescate: el sistema instalado encontrado por sí solo",
+    "de": "Rettung: das installierte System selbst gefunden",
+    "fr": "Secours : le système installé trouvé tout seul",
+    "it": "Ripristino: il sistema installato trovato da solo",
+    "pt": "Resgate: o sistema instalado encontrado sozinho",
+    "ro": "Salvare: sistemul instalat găsit singur",
+    "ru": "Восстановление: установленная система найдена сама"
+   },
+   {
+    "en": "Rescue: the repair, step by step",
+    "es": "Rescate: la reparación, paso a paso",
+    "de": "Rettung: die Reparatur, Schritt für Schritt",
+    "fr": "Secours : la réparation, étape par étape",
+    "it": "Ripristino: la riparazione, passo dopo passo",
+    "pt": "Resgate: a reparação, passo a passo",
+    "ro": "Salvare: repararea, pas cu pas",
+    "ru": "Восстановление: починка шаг за шагом"
+   },
+   {
+    "en": "Rescue: done, and the computer can start again",
+    "es": "Rescate: listo, y el equipo puede arrancar de nuevo",
+    "de": "Rettung: fertig, und der Rechner kann wieder starten",
+    "fr": "Secours : terminé, et l'ordinateur peut redémarrer",
+    "it": "Ripristino: fatto, e il computer può riavviarsi",
+    "pt": "Resgate: concluído, e o computador pode arrancar de novo",
+    "ro": "Salvare: gata, iar calculatorul poate porni din nou",
+    "ru": "Восстановление: готово, компьютер снова загрузится"
+   },
+   {
+    "en": "Tools: GParted, the hardware, the screen resolution and NumLock",
+    "es": "Herramientas: GParted, el hardware, la resolución de pantalla y NumLock",
+    "de": "Werkzeuge: GParted, die Hardware, die Bildschirmauflösung und NumLock",
+    "fr": "Outils : GParted, le matériel, la résolution de l'écran et NumLock",
+    "it": "Strumenti: GParted, l'hardware, la risoluzione dello schermo e NumLock",
+    "pt": "Ferramentas: GParted, o hardware, a resolução do ecrã e NumLock",
+    "ro": "Instrumente: GParted, hardware-ul, rezoluția ecranului și NumLock",
+    "ru": "Инструменты: GParted, оборудование, разрешение экрана и NumLock"
+   }
+  ],
+  "package": "soplos-welcome-live",
+  "name": "Welcome Live",
+  "group": "live",
+  "desktop": null,
+  "bootloader": null,
+  "text": {
+   "en": {
+    "summary": "Welcome screen of the Soplos Linux live session",
+    "body": [
+     {
+      "item": false,
+      "text": "Soplos Welcome Live is the first thing you see in the Soplos Linux live session. Install Soplos, repair a system you already have without knowing any command, partition disks and change the language and keyboard of the session."
+     },
+     {
+      "item": true,
+      "text": "Works on Xfce (Tyron), Plasma (Tyson) and GNOME (Boro), on X11 and Wayland"
+     },
+     {
+      "item": true,
+      "text": "Simple rescue: the computer does not start, a forgotten password, a failed update"
+     },
+     {
+      "item": true,
+      "text": "Finds the installed systems by itself, including BTRFS subvolumes"
+     },
+     {
+      "item": true,
+      "text": "Language and keyboard change with automatic migration of the user folders"
+     },
+     {
+      "item": true,
+      "text": "Available in 8 languages (ES, EN, FR, PT, DE, IT, RU, RO)"
+     }
+    ]
+   },
+   "es": {
+    "summary": "Pantalla de bienvenida de la sesión live de Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "Soplos Welcome Live es lo primero que ves en la sesión live de Soplos Linux. Instala Soplos, repara un sistema que ya tengas sin saber ningún comando, particiona discos y cambia el idioma y el teclado de la sesión."
+     },
+     {
+      "item": true,
+      "text": "Funciona en Xfce (Tyron), Plasma (Tyson) y GNOME (Boro), con X11 y Wayland"
+     },
+     {
+      "item": true,
+      "text": "Rescate sencillo: el equipo no arranca, una contraseña olvidada, una actualización fallida"
+     },
+     {
+      "item": true,
+      "text": "Encuentra solo los sistemas instalados, incluidos los subvolúmenes BTRFS"
+     },
+     {
+      "item": true,
+      "text": "Cambio de idioma y teclado con migración automática de las carpetas del usuario"
+     },
+     {
+      "item": true,
+      "text": "Disponible en 8 idiomas (ES, EN, FR, PT, DE, IT, RU, RO)"
+     }
+    ]
+   },
+   "de": {
+    "summary": "Willkommensbildschirm der Soplos-Linux-Live-Sitzung",
+    "body": [
+     {
+      "item": false,
+      "text": "Soplos Welcome Live ist das Erste, was du in der Live-Sitzung von Soplos Linux siehst. Installiere Soplos, repariere ein vorhandenes System ohne einen einzigen Befehl zu kennen, partitioniere Festplatten und ändere Sprache und Tastatur der Sitzung."
+     },
+     {
+      "item": true,
+      "text": "Läuft unter Xfce (Tyron), Plasma (Tyson) und GNOME (Boro), mit X11 und Wayland"
+     },
+     {
+      "item": true,
+      "text": "Einfache Rettung: der Computer startet nicht, ein vergessenes Passwort, ein fehlgeschlagenes Update"
+     },
+     {
+      "item": true,
+      "text": "Findet installierte Systeme selbst, einschließlich BTRFS-Subvolumes"
+     },
+     {
+      "item": true,
+      "text": "Wechsel von Sprache und Tastatur mit automatischer Migration der Benutzerordner"
+     },
+     {
+      "item": true,
+      "text": "In 8 Sprachen verfügbar (ES, EN, FR, PT, DE, IT, RU, RO)"
+     }
+    ]
+   },
+   "fr": {
+    "summary": "Écran de bienvenue de la session live de Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "Soplos Welcome Live est la première chose que vous voyez dans la session live de Soplos Linux. Installez Soplos, réparez un système que vous avez déjà sans connaître aucune commande, partitionnez des disques et changez la langue et le clavier de la session."
+     },
+     {
+      "item": true,
+      "text": "Fonctionne sur Xfce (Tyron), Plasma (Tyson) et GNOME (Boro), avec X11 et Wayland"
+     },
+     {
+      "item": true,
+      "text": "Secours simple : l'ordinateur ne démarre pas, un mot de passe oublié, une mise à jour qui a échoué"
+     },
+     {
+      "item": true,
+      "text": "Trouve tout seul les systèmes installés, sous-volumes BTRFS compris"
+     },
+     {
+      "item": true,
+      "text": "Changement de langue et de clavier avec migration automatique des dossiers de l'utilisateur"
+     },
+     {
+      "item": true,
+      "text": "Disponible en 8 langues (ES, EN, FR, PT, DE, IT, RU, RO)"
+     }
+    ]
+   },
+   "it": {
+    "summary": "Schermata di benvenuto della sessione live di Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "Soplos Welcome Live è la prima cosa che vedi nella sessione live di Soplos Linux. Installa Soplos, ripara un sistema che hai già senza conoscere alcun comando, partiziona i dischi e cambia la lingua e la tastiera della sessione."
+     },
+     {
+      "item": true,
+      "text": "Funziona su Xfce (Tyron), Plasma (Tyson) e GNOME (Boro), con X11 e Wayland"
+     },
+     {
+      "item": true,
+      "text": "Ripristino semplice: il computer non si avvia, una password dimenticata, un aggiornamento fallito"
+     },
+     {
+      "item": true,
+      "text": "Trova da solo i sistemi installati, compresi i sottovolumi BTRFS"
+     },
+     {
+      "item": true,
+      "text": "Cambio di lingua e tastiera con migrazione automatica delle cartelle dell'utente"
+     },
+     {
+      "item": true,
+      "text": "Disponibile in 8 lingue (ES, EN, FR, PT, DE, IT, RU, RO)"
+     }
+    ]
+   },
+   "pt": {
+    "summary": "Ecrã de boas-vindas da sessão live do Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "O Soplos Welcome Live é a primeira coisa que vê na sessão live do Soplos Linux. Instale o Soplos, repare um sistema que já tenha sem saber nenhum comando, particione discos e altere o idioma e o teclado da sessão."
+     },
+     {
+      "item": true,
+      "text": "Funciona em Xfce (Tyron), Plasma (Tyson) e GNOME (Boro), com X11 e Wayland"
+     },
+     {
+      "item": true,
+      "text": "Resgate simples: o computador não arranca, uma palavra-passe esquecida, uma atualização falhada"
+     },
+     {
+      "item": true,
+      "text": "Encontra sozinho os sistemas instalados, incluindo os subvolumes BTRFS"
+     },
+     {
+      "item": true,
+      "text": "Alteração do idioma e do teclado com migração automática das pastas do utilizador"
+     },
+     {
+      "item": true,
+      "text": "Disponível em 8 idiomas (ES, EN, FR, PT, DE, IT, RU, RO)"
+     }
+    ]
+   },
+   "ro": {
+    "summary": "Ecranul de bun venit al sesiunii live Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "Soplos Welcome Live este primul lucru pe care îl vezi în sesiunea live Soplos Linux. Instalează Soplos, repară un sistem pe care îl ai deja fără să știi nicio comandă, partiționează discuri și schimbă limba și tastatura sesiunii."
+     },
+     {
+      "item": true,
+      "text": "Funcționează pe Xfce (Tyron), Plasma (Tyson) și GNOME (Boro), cu X11 și Wayland"
+     },
+     {
+      "item": true,
+      "text": "Salvare simplă: computerul nu pornește, o parolă uitată, o actualizare eșuată"
+     },
+     {
+      "item": true,
+      "text": "Găsește singur sistemele instalate, inclusiv subvolumele BTRFS"
+     },
+     {
+      "item": true,
+      "text": "Schimbarea limbii și a tastaturii cu migrarea automată a folderelor utilizatorului"
+     },
+     {
+      "item": true,
+      "text": "Disponibil în 8 limbi (ES, EN, FR, PT, DE, IT, RU, RO)"
+     }
+    ]
+   },
+   "ru": {
+    "summary": "Экран приветствия live-сессии Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "Soplos Welcome Live — первое, что вы видите в live-сессии Soplos Linux. Установите Soplos, почините уже установленную систему, не зная ни одной команды, разметьте диски и измените язык и клавиатуру сессии."
+     },
+     {
+      "item": true,
+      "text": "Работает в Xfce (Tyron), Plasma (Tyson) и GNOME (Boro), с X11 и Wayland"
+     },
+     {
+      "item": true,
+      "text": "Простое восстановление: компьютер не запускается, забытый пароль, неудачное обновление"
+     },
+     {
+      "item": true,
+      "text": "Сам находит установленные системы, включая подтома BTRFS"
+     },
+     {
+      "item": true,
+      "text": "Смена языка и клавиатуры с автоматическим переносом папок пользователя"
+     },
+     {
+      "item": true,
+      "text": "Доступно на 8 языках (ES, EN, FR, PT, DE, IT, RU, RO)"
+     }
+    ]
+   }
+  }
+ }
+]

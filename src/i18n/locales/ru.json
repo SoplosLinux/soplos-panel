@@ -1,0 +1,100 @@
+{
+  "app": {
+    "window": {
+      "minimize": "Свернуть",
+      "maximize": "Развернуть",
+      "restore": "Восстановить",
+      "close": "Закрыть"
+    },
+    "title": "Soplos Panel",
+    "tabs": {
+      "all": {
+        "label": "Все",
+        "title": "Приложения Soplos",
+        "description": "Всё, что делает Soplos."
+      },
+      "system": {
+        "label": "Система",
+        "title": "Система",
+        "description": "Инструменты управления и обслуживания системы."
+      },
+      "desktop": {
+        "label": "Оформление",
+        "title": "Оформление",
+        "description": "Внешний вид рабочего стола и экрана загрузки."
+      },
+      "boot": {
+        "label": "Загрузка",
+        "title": "Загрузчик",
+        "description": "Редактор вашего загрузчика."
+      },
+      "dev": {
+        "label": "Разработка",
+        "title": "Для разработчиков",
+        "description": "Создание ISO-образов и репозиториев."
+      },
+      "live": {
+        "label": "Live ISO",
+        "title": "Live ISO",
+        "description": "Что есть на ISO для пробы и установки Soplos."
+      }
+    }
+  },
+  "common": {
+    "apply": "Применить",
+    "cancel": "Отмена",
+    "close": "Закрыть",
+    "done": "Готово",
+    "error": "Ошибка",
+    "ok": "OK",
+    "remove": "Удалить",
+    "save": "Сохранить"
+  },
+  "shell": {
+    "notes": "Заметки"
+  },
+  "sidebar": {
+    "language": "Язык",
+    "switchToLight": "Перейти на светлую тему",
+    "switchToDark": "Перейти на тёмную тему",
+    "aboutTooltip": "О программе Soplos Panel"
+  },
+  "about": {
+    "version": "Версия {version}",
+    "tagline": "Приложения Soplos Linux в одном месте.",
+    "copyright": "Copyright © 2026 Sergi Perich",
+    "license": "Лицензия GPL-3.0-or-later",
+    "website": "soplos.org"
+  },
+  "job": {
+    "runningTitle": "Программы",
+    "running": "Выполняется. Не закрывайте программу.",
+    "doneTitle": "Готово",
+    "done": "Готово.",
+    "failedTitle": "Что-то пошло не так",
+    "failed": "Не получилось. Причина в журнале.",
+    "waiting": "Ожидание первого вывода...",
+    "showLog": "Показать журнал",
+    "hideLog": "Скрыть журнал",
+    "close": "Закрыть"
+  },
+  "panel": {
+    "search": "Поиск",
+    "refresh": "Обновить список",
+    "nothing": "Здесь нечего показывать.",
+    "install": "Установить",
+    "open": "Открыть",
+    "update": "Обновить",
+    "remove": "Удалить",
+    "installed": "Установлено {version}",
+    "unavailable": "Нет в ваших репозиториях",
+    "liveOnly": "Используется с live-ISO.",
+    "removeTitle": "Удалить {name}?",
+    "removeBody": "Удаляется только это приложение; если от него что-то зависит, ничего не происходит.",
+    "installedShort": "Установлено",
+    "onlyFor": "Только для {name}",
+    "previous": "Назад",
+    "next": "Вперёд",
+    "noShots": "Снимков пока нет."
+  }
+}

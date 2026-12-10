@@ -1,0 +1,33 @@
+.TH "SOPLOS-PANEL" "1" "2026-12-10" "Soplos Linux" "User Commands"
+.SH NAME
+soplos-panel \- catalog of the applications of Soplos Linux
+.SH SYNOPSIS
+.B soplos-panel
+.SH DESCRIPTION
+Presents every application of Soplos Linux with its screenshots and what it is
+for, and installs, opens, updates or uninstalls them. Install is only available
+for the applications that fit the desktop and the boot loader of the system,
+and whose package one of the configured repositories has. Those of the live ISO
+can only be installed from a live session.
+.PP
+The window never runs as root. Changes go through a helper authorized by
+Polkit, which only accepts the applications of its catalog.
+.SH KEYS
+.TP
+.B F1
+About.
+.TP
+.B Ctrl+Q
+Quit.
+.TP
+.B Ctrl+Tab, Ctrl+Shift+Tab
+Next or previous category.
+.TP
+.B Escape, Left, Right
+Close the sheet of an application, or move through its screenshots.
+.SH FILES
+.TP
+.I /usr/share/polkit-1/actions/org.soplos.panel.policy
+The Polkit action of the helper.
+.SH AUTHOR
+Sergi Perich <info@soploslinux.com>

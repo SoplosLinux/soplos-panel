@@ -1,0 +1,100 @@
+{
+  "app": {
+    "window": {
+      "minimize": "Minimize",
+      "maximize": "Maximize",
+      "restore": "Restore",
+      "close": "Close"
+    },
+    "title": "Soplos Panel",
+    "tabs": {
+      "all": {
+        "label": "All",
+        "title": "Soplos applications",
+        "description": "Everything Soplos makes."
+      },
+      "system": {
+        "label": "System",
+        "title": "System",
+        "description": "Tools to manage and maintain the system."
+      },
+      "desktop": {
+        "label": "Customize",
+        "title": "Customize",
+        "description": "The look of your desktop and of the boot screen."
+      },
+      "boot": {
+        "label": "Boot",
+        "title": "Boot loader",
+        "description": "The editor of the boot loader you use."
+      },
+      "dev": {
+        "label": "Developers",
+        "title": "For developers",
+        "description": "Build ISO images and repositories."
+      },
+      "live": {
+        "label": "Live ISO",
+        "title": "Live ISO",
+        "description": "What comes with the ISO to try and install Soplos."
+      }
+    }
+  },
+  "common": {
+    "apply": "Apply",
+    "cancel": "Cancel",
+    "close": "Close",
+    "done": "Done",
+    "error": "Error",
+    "ok": "OK",
+    "remove": "Remove",
+    "save": "Save"
+  },
+  "shell": {
+    "notes": "Notes"
+  },
+  "sidebar": {
+    "language": "Language",
+    "switchToLight": "Switch to the light theme",
+    "switchToDark": "Switch to the dark theme",
+    "aboutTooltip": "About Soplos Panel"
+  },
+  "about": {
+    "version": "Version {version}",
+    "tagline": "The applications of Soplos Linux in one place.",
+    "copyright": "Copyright © 2026 Sergi Perich",
+    "license": "License GPL-3.0-or-later",
+    "website": "soplos.org"
+  },
+  "job": {
+    "runningTitle": "Software",
+    "running": "Working on it. Do not close the program.",
+    "doneTitle": "Done",
+    "done": "Done.",
+    "failedTitle": "Something failed",
+    "failed": "It could not be done. The log says why.",
+    "waiting": "Waiting for the first output...",
+    "showLog": "Show log",
+    "hideLog": "Hide log",
+    "close": "Close"
+  },
+  "panel": {
+    "search": "Search",
+    "refresh": "Update list",
+    "nothing": "Nothing to show here.",
+    "install": "Install",
+    "open": "Open",
+    "update": "Update",
+    "remove": "Uninstall",
+    "installed": "Installed {version}",
+    "unavailable": "Not in your repositories",
+    "liveOnly": "Used from the live ISO.",
+    "removeTitle": "Uninstall {name}?",
+    "removeBody": "Only this application is removed; if something else depends on it, nothing is done.",
+    "installedShort": "Installed",
+    "onlyFor": "Only for {name}",
+    "previous": "Previous",
+    "next": "Next",
+    "noShots": "No screenshots yet."
+  }
+}

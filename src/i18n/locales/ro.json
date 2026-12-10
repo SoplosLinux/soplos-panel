@@ -1,0 +1,100 @@
+{
+  "app": {
+    "window": {
+      "minimize": "Minimizează",
+      "maximize": "Maximizează",
+      "restore": "Restaurează",
+      "close": "Închide"
+    },
+    "title": "Soplos Panel",
+    "tabs": {
+      "all": {
+        "label": "Toate",
+        "title": "Aplicații Soplos",
+        "description": "Tot ce face Soplos."
+      },
+      "system": {
+        "label": "Sistem",
+        "title": "Sistem",
+        "description": "Unelte pentru administrarea și întreținerea sistemului."
+      },
+      "desktop": {
+        "label": "Personalizare",
+        "title": "Personalizare",
+        "description": "Aspectul desktopului și al ecranului de pornire."
+      },
+      "boot": {
+        "label": "Pornire",
+        "title": "Încărcătorul de boot",
+        "description": "Editorul încărcătorului pe care îl folosești."
+      },
+      "dev": {
+        "label": "Dezvoltare",
+        "title": "Pentru dezvoltatori",
+        "description": "Creează imagini ISO și depozite."
+      },
+      "live": {
+        "label": "Live ISO",
+        "title": "Live ISO",
+        "description": "Ce aduce ISO-ul pentru a încerca și instala Soplos."
+      }
+    }
+  },
+  "common": {
+    "apply": "Aplică",
+    "cancel": "Anulează",
+    "close": "Închide",
+    "done": "Gata",
+    "error": "Eroare",
+    "ok": "OK",
+    "remove": "Elimină",
+    "save": "Salvează"
+  },
+  "shell": {
+    "notes": "Adnotări"
+  },
+  "sidebar": {
+    "language": "Limbă",
+    "switchToLight": "Treci la tema luminoasă",
+    "switchToDark": "Treci la tema întunecată",
+    "aboutTooltip": "Despre Soplos Panel"
+  },
+  "about": {
+    "version": "Versiunea {version}",
+    "tagline": "Aplicațiile Soplos Linux într-un singur loc.",
+    "copyright": "Copyright © 2026 Sergi Perich",
+    "license": "Licență GPL-3.0-or-later",
+    "website": "soplos.org"
+  },
+  "job": {
+    "runningTitle": "Programe",
+    "running": "În lucru. Nu închide programul.",
+    "doneTitle": "Gata",
+    "done": "Gata.",
+    "failedTitle": "Ceva a eșuat",
+    "failed": "Nu s-a putut. Jurnalul spune de ce.",
+    "waiting": "Se așteaptă prima ieșire...",
+    "showLog": "Arată jurnalul",
+    "hideLog": "Ascunde jurnalul",
+    "close": "Închide"
+  },
+  "panel": {
+    "search": "Caută",
+    "refresh": "Actualizează lista",
+    "nothing": "Nu este nimic de afișat.",
+    "install": "Instalează",
+    "open": "Deschide",
+    "update": "Actualizează",
+    "remove": "Dezinstalează",
+    "installed": "Instalată {version}",
+    "unavailable": "Nu este în depozitele tale",
+    "liveOnly": "Se folosește din ISO-ul live.",
+    "removeTitle": "Dezinstalezi {name}?",
+    "removeBody": "Se elimină doar această aplicație; dacă altceva depinde de ea, nu se face nimic.",
+    "installedShort": "Instalată",
+    "onlyFor": "Doar pentru {name}",
+    "previous": "Anterioara",
+    "next": "Următoarea",
+    "noShots": "Încă nu există capturi."
+  }
+}

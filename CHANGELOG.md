@@ -1,0 +1,18 @@
+# Changelog
+
+All notable changes to Soplos Panel are documented in this file.
+
+## [3.0.0] - 2026-12-10
+
+First stable release.
+
+### Added
+
+- Catalog of the 20 applications of Soplos Linux, by category (system,
+  customization, boot, development and live ISO) and with a search box.
+- A sheet for each application with its screenshots and full description.
+- Install, open, update and uninstall. Install is disabled where the
+  application does not fit the desktop or the boot loader, outside a live
+  session for those of the ISO, or when no repository has the package.
+- Removing an application never takes anything else with it.
+- Eight languages.

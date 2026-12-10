@@ -1,0 +1,100 @@
+{
+  "app": {
+    "window": {
+      "minimize": "Riduci a icona",
+      "maximize": "Ingrandisci",
+      "restore": "Ripristina",
+      "close": "Chiudi"
+    },
+    "title": "Soplos Panel",
+    "tabs": {
+      "all": {
+        "label": "Tutte",
+        "title": "Applicazioni Soplos",
+        "description": "Tutto ciò che fa Soplos."
+      },
+      "system": {
+        "label": "Sistema",
+        "title": "Sistema",
+        "description": "Strumenti per gestire e mantenere il sistema."
+      },
+      "desktop": {
+        "label": "Personalizza",
+        "title": "Personalizza",
+        "description": "L’aspetto del desktop e della schermata di avvio."
+      },
+      "boot": {
+        "label": "Avvio",
+        "title": "Bootloader",
+        "description": "L’editor del bootloader che usi."
+      },
+      "dev": {
+        "label": "Sviluppo",
+        "title": "Per sviluppatori",
+        "description": "Crea immagini ISO e repository."
+      },
+      "live": {
+        "label": "Live ISO",
+        "title": "Live ISO",
+        "description": "Ciò che include la ISO per provare e installare Soplos."
+      }
+    }
+  },
+  "common": {
+    "apply": "Applica",
+    "cancel": "Annulla",
+    "close": "Chiudi",
+    "done": "Fatto",
+    "error": "Errore",
+    "ok": "OK",
+    "remove": "Rimuovi",
+    "save": "Salva"
+  },
+  "shell": {
+    "notes": "Annotazioni"
+  },
+  "sidebar": {
+    "language": "Lingua",
+    "switchToLight": "Passa al tema chiaro",
+    "switchToDark": "Passa al tema scuro",
+    "aboutTooltip": "Informazioni su Soplos Panel"
+  },
+  "about": {
+    "version": "Versione {version}",
+    "tagline": "Le applicazioni di Soplos Linux in un unico posto.",
+    "copyright": "Copyright © 2026 Sergi Perich",
+    "license": "Licenza GPL-3.0-or-later",
+    "website": "soplos.org"
+  },
+  "job": {
+    "runningTitle": "Software",
+    "running": "In corso. Non chiudere il programma.",
+    "doneTitle": "Fatto",
+    "done": "Fatto.",
+    "failedTitle": "Qualcosa è andato storto",
+    "failed": "Non è stato possibile. Il registro spiega perché.",
+    "waiting": "In attesa del primo output...",
+    "showLog": "Mostra registro",
+    "hideLog": "Nascondi registro",
+    "close": "Chiudi"
+  },
+  "panel": {
+    "search": "Cerca",
+    "refresh": "Aggiorna elenco",
+    "nothing": "Niente da mostrare qui.",
+    "install": "Installa",
+    "open": "Apri",
+    "update": "Aggiorna",
+    "remove": "Disinstalla",
+    "installed": "Installata {version}",
+    "unavailable": "Non presente nei tuoi repository",
+    "liveOnly": "Si usa dalla ISO live.",
+    "removeTitle": "Disinstallare {name}?",
+    "removeBody": "Si rimuove solo questa applicazione; se altro ne dipende, non si fa nulla.",
+    "installedShort": "Installata",
+    "onlyFor": "Solo per {name}",
+    "previous": "Precedente",
+    "next": "Successiva",
+    "noShots": "Ancora nessuna schermata."
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "app": {
+    "window": {
+      "minimize": "Minimizar",
+      "maximize": "Maximizar",
+      "restore": "Restaurar",
+      "close": "Fechar"
+    },
+    "title": "Soplos Panel",
+    "tabs": {
+      "all": {
+        "label": "Todas",
+        "title": "Aplicações Soplos",
+        "description": "Tudo o que o Soplos faz."
+      },
+      "system": {
+        "label": "Sistema",
+        "title": "Sistema",
+        "description": "Ferramentas para gerir e manter o sistema."
+      },
+      "desktop": {
+        "label": "Personalizar",
+        "title": "Personalizar",
+        "description": "O aspeto do ambiente de trabalho e do ecrã de arranque."
+      },
+      "boot": {
+        "label": "Arranque",
+        "title": "Carregador de arranque",
+        "description": "O editor do carregador de arranque que usas."
+      },
+      "dev": {
+        "label": "Desenvolvimento",
+        "title": "Para programadores",
+        "description": "Cria imagens ISO e repositórios."
+      },
+      "live": {
+        "label": "Live ISO",
+        "title": "Live ISO",
+        "description": "O que vem na ISO para experimentar e instalar o Soplos."
+      }
+    }
+  },
+  "common": {
+    "apply": "Aplicar",
+    "cancel": "Cancelar",
+    "close": "Fechar",
+    "done": "Concluído",
+    "error": "Erro",
+    "ok": "OK",
+    "remove": "Remover",
+    "save": "Guardar"
+  },
+  "shell": {
+    "notes": "Anotações"
+  },
+  "sidebar": {
+    "language": "Idioma",
+    "switchToLight": "Mudar para o tema claro",
+    "switchToDark": "Mudar para o tema escuro",
+    "aboutTooltip": "Acerca do Soplos Panel"
+  },
+  "about": {
+    "version": "Versão {version}",
+    "tagline": "As aplicações do Soplos Linux num só lugar.",
+    "copyright": "Copyright © 2026 Sergi Perich",
+    "license": "Licença GPL-3.0-or-later",
+    "website": "soplos.org"
+  },
+  "job": {
+    "runningTitle": "Programas",
+    "running": "A trabalhar. Não feches o programa.",
+    "doneTitle": "Concluído",
+    "done": "Concluído.",
+    "failedTitle": "Algo falhou",
+    "failed": "Não foi possível. O registo diz porquê.",
+    "waiting": "A aguardar a primeira saída...",
+    "showLog": "Ver registo",
+    "hideLog": "Ocultar registo",
+    "close": "Fechar"
+  },
+  "panel": {
+    "search": "Procurar",
+    "refresh": "Atualizar lista",
+    "nothing": "Nada para mostrar aqui.",
+    "install": "Instalar",
+    "open": "Abrir",
+    "update": "Atualizar",
+    "remove": "Desinstalar",
+    "installed": "Instalada {version}",
+    "unavailable": "Não está nos teus repositórios",
+    "liveOnly": "Usa-se a partir da ISO live.",
+    "removeTitle": "Desinstalar {name}?",
+    "removeBody": "Apenas esta aplicação é removida; se algo depender dela, nada é feito.",
+    "installedShort": "Instalada",
+    "onlyFor": "Apenas para {name}",
+    "previous": "Anterior",
+    "next": "Seguinte",
+    "noShots": "Ainda não há capturas."
+  }
+}
