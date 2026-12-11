@@ -2,6 +2,15 @@
 
 All notable changes to Soplos Panel are documented in this file.
 
+## [3.0.0-1] - 2026-12-11
+
+### Changed
+
+- The sheet of ISO Builder shows the screenshots and the description of its
+  3.0 version.
+- `tools/catalog.py` rebuilds the catalog from the metainfo and screenshots of
+  each project.
+
 ## [3.0.0] - 2026-12-10
 
 First stable release.

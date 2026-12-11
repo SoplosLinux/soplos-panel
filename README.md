@@ -1,6 +1,6 @@
 # Soplos Panel 3.0
 
-![Version](https://img.shields.io/badge/version-3.0.0-blue)
+![Version](https://img.shields.io/badge/version-3.0.0--1-blue)
 ![License](https://img.shields.io/badge/license-GPL--3.0--or--later-green)
 ![Platform](https://img.shields.io/badge/platform-Linux-lightgrey)
 ![Tauri](https://img.shields.io/badge/Tauri-2-orange)
@@ -48,7 +48,7 @@ The window never runs as root. A Polkit-gated helper (`src-tauri/src/commands/pr
 
 ## The data
 
-`src/lib/catalog.json` holds the name, texts in 8 languages, package, desktop, boot loader and screenshot captions of each application, taken from the AppStream metainfo of each project. Icons are in `public/assets/apps/` and screenshots in `public/assets/shots/`.
+`src/lib/catalog.json` holds the name, texts in 8 languages, package, desktop, boot loader and screenshot captions of each application, taken from the AppStream metainfo of each project. Icons are in `public/assets/apps/` and screenshots in `public/assets/shots/`. It is a copy: after a project changes its metainfo or screenshots, run `python3 -I tools/catalog.py` and package again.
 
 ## Keyboard shortcuts
 

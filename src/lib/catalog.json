@@ -1,98 +1,6 @@
 [
  {
   "id": "store",
-  "shots": [
-   {
-    "en": "Explore: a carousel of highlighted apps for each section",
-    "es": "Explorar: carrusel de aplicaciones destacadas para cada sección",
-    "de": "Entdecken: Karussell mit empfohlenen Anwendungen",
-    "fr": "Explorer : carrousel d'applications en vedette",
-    "it": "Esplora: carosello di applicazioni in evidenza",
-    "pt": "Explorar: carrossel de aplicações em destaque",
-    "ro": "Explorare: carusel cu aplicații recomandate",
-    "ru": "Обзор: карусель рекомендуемых приложений"
-   },
-   {
-    "en": "App page: screenshots, ratings, details and links",
-    "es": "Ficha de la aplicación: capturas, valoraciones, detalles y enlaces",
-    "de": "App-Seite: Bildschirmfotos, Bewertungen, Details und Links",
-    "fr": "Fiche de l'application : captures, avis, détails et liens",
-    "it": "Scheda applicazione: schermate, valutazioni, dettagli e collegamenti",
-    "pt": "Página da aplicação: capturas, classificações, detalhes e ligações",
-    "ro": "Pagina aplicației: capturi, evaluări, detalii și linkuri",
-    "ru": "Страница приложения: скриншоты, оценки, сведения и ссылки"
-   },
-   {
-    "en": "Categories: complete catalog by software category",
-    "es": "Categorías: catálogo completo por categoría de software",
-    "de": "Kategorien: vollständiger Katalog nach Softwarekategorie",
-    "fr": "Catégories : catalogue complet par catégorie de logiciels",
-    "it": "Categorie: catalogo completo per categoria software",
-    "pt": "Categorias: catálogo completo por categoria de software",
-    "ro": "Categorii: catalog complet pe categorii de software",
-    "ru": "Категории: полный каталог по категориям программ"
-   },
-   {
-    "en": "Category page: subcategories, top rated apps and filters",
-    "es": "Página de categoría: subcategorías, apps mejor valoradas y filtros",
-    "de": "Kategorieseite: Unterkategorien, bestbewertete Apps und Filter",
-    "fr": "Page de catégorie : sous-catégories, applications les mieux notées et filtres",
-    "it": "Pagina di categoria: sottocategorie, app più votate e filtri",
-    "pt": "Página de categoria: subcategorias, aplicações mais bem avaliadas e filtros",
-    "ro": "Pagina categoriei: subcategorii, aplicații de top și filtre",
-    "ru": "Страница категории: подкатегории, лучшие приложения и фильтры"
-   },
-   {
-    "en": "Installed apps: manage and search installed software across sources",
-    "es": "Aplicaciones instaladas: gestión y búsqueda de software instalado",
-    "de": "Installierte Apps: Verwaltung und Suche installierter Software",
-    "fr": "Applications installées : gestion et recherche de logiciels installés",
-    "it": "Applicazioni installate: gestione e ricerca del software installato",
-    "pt": "Aplicações instaladas: gestão e pesquisa de software instalado",
-    "ro": "Aplicații instalate: gestionarea și căutarea software-ului instalat",
-    "ru": "Установленные приложения: управление и поиск установленных программ"
-   },
-   {
-    "en": "Batch uninstall: select multiple installed apps for bulk removal",
-    "es": "Desinstalación múltiple: selección de varias aplicaciones para desinstalación por lotes",
-    "de": "Mehrfachdeinstallation: mehrere installierte Apps zur Sammelentfernung auswählen",
-    "fr": "Désinstallation groupée : sélection multiple pour suppression par lots",
-    "it": "Disinstallazione multipla: seleziona più applicazioni da rimuovere in blocco",
-    "pt": "Desinstalação múltipla: selecionar várias aplicações para remoção em lote",
-    "ro": "Dezinstalare multiplă: selectarea mai multor aplicații pentru eliminare în bloc",
-    "ru": "Массовое удаление: выбор нескольких приложений для пакетного удаления"
-   },
-   {
-    "en": "Updates: pending updates with real-time progress logging",
-    "es": "Actualizaciones: actualizaciones pendientes con registro de progreso en tiempo real",
-    "de": "Aktualisierungen: ausstehende Updates mit Echtzeit-Fortschrittsanzeige",
-    "fr": "Mises à jour : mises à jour en attente avec suivi en direct",
-    "it": "Aggiornamenti: aggiornamenti in sospeso con avanzamento in tempo reale",
-    "pt": "Atualizações: atualizações pendentes com registo de progresso em tempo real",
-    "ro": "Actualizări: actualizări în așteptare cu jurnal de progres în timp real",
-    "ru": "Обновления: ожидающие обновления с отслеживанием прогресса в реальном времени"
-   },
-   {
-    "en": "Up to date: clean unified view when all packages are up to date",
-    "es": "Todo al día: vista limpia y unificada cuando el sistema está actualizado",
-    "de": "Auf dem neuesten Stand: saubere Ansicht, wenn alles aktualisiert ist",
-    "fr": "À jour : vue unifiée lorsque tous les paquets sont à jour",
-    "it": "Aggiornato: vista unificata quando tutti i pacchetti sono aggiornati",
-    "pt": "Atualizado: vista unificada quando todos os pacotes estão atualizados",
-    "ro": "La zi: vizualizare unificată când toate pachetele sunt actualizate",
-    "ru": "Всё обновлено: единое представление, когда система обновлена"
-   },
-   {
-    "en": "Settings: manage software sources, update checks and maintenance",
-    "es": "Ajustes: gestión de orígenes de software, comprobaciones y mantenimiento",
-    "de": "Einstellungen: Softwarequellen verwalten, Update-Prüfungen und Wartung",
-    "fr": "Paramètres : gestion des sources de logiciels, vérifications et maintenance",
-    "it": "Impostazioni: gestione sorgenti software, verifiche e manutenzione",
-    "pt": "Definições: gestão de origens de software, verificações e manutenção",
-    "ro": "Setări: gestionarea surselor de software, verificări și întreținere",
-    "ru": "Настройки: управление источниками программ, проверки и обслуживание"
-   }
-  ],
   "package": "soplos-store",
   "name": "Store",
   "group": "system",
@@ -203,10 +111,181 @@
      }
     ]
    }
-  }
+  },
+  "shots": [
+   {
+    "en": "Explore: a carousel of highlighted apps for each section",
+    "es": "Explorar: carrusel de aplicaciones destacadas para cada sección",
+    "de": "Entdecken: Karussell mit empfohlenen Anwendungen",
+    "fr": "Explorer : carrousel d'applications en vedette",
+    "it": "Esplora: carosello di applicazioni in evidenza",
+    "pt": "Explorar: carrossel de aplicações em destaque",
+    "ro": "Explorare: carusel cu aplicații recomandate",
+    "ru": "Обзор: карусель рекомендуемых приложений"
+   },
+   {
+    "en": "App page: screenshots, ratings, details and links",
+    "es": "Ficha de la aplicación: capturas, valoraciones, detalles y enlaces",
+    "de": "App-Seite: Bildschirmfotos, Bewertungen, Details und Links",
+    "fr": "Fiche de l'application : captures, avis, détails et liens",
+    "it": "Scheda applicazione: schermate, valutazioni, dettagli e collegamenti",
+    "pt": "Página da aplicação: capturas, classificações, detalhes e ligações",
+    "ro": "Pagina aplicației: capturi, evaluări, detalii și linkuri",
+    "ru": "Страница приложения: скриншоты, оценки, сведения и ссылки"
+   },
+   {
+    "en": "Categories: complete catalog by software category",
+    "es": "Categorías: catálogo completo por categoría de software",
+    "de": "Kategorien: vollständiger Katalog nach Softwarekategorie",
+    "fr": "Catégories : catalogue complet par catégorie de logiciels",
+    "it": "Categorie: catalogo completo per categoria software",
+    "pt": "Categorias: catálogo completo por categoria de software",
+    "ro": "Categorii: catalog complet pe categorii de software",
+    "ru": "Категории: полный каталог по категориям программ"
+   },
+   {
+    "en": "Category page: subcategories, top rated apps and filters",
+    "es": "Página de categoría: subcategorías, apps mejor valoradas y filtros",
+    "de": "Kategorieseite: Unterkategorien, bestbewertete Apps und Filter",
+    "fr": "Page de catégorie : sous-catégories, applications les mieux notées et filtres",
+    "it": "Pagina di categoria: sottocategorie, app più votate e filtri",
+    "pt": "Página de categoria: subcategorias, aplicações mais bem avaliadas e filtros",
+    "ro": "Pagina categoriei: subcategorii, aplicații de top și filtre",
+    "ru": "Страница категории: подкатегории, лучшие приложения и фильтры"
+   },
+   {
+    "en": "Installed apps: manage and search installed software across sources",
+    "es": "Aplicaciones instaladas: gestión y búsqueda de software instalado",
+    "de": "Installierte Apps: Verwaltung und Suche installierter Software",
+    "fr": "Applications installées : gestion et recherche de logiciels installés",
+    "it": "Applicazioni installate: gestione e ricerca del software installato",
+    "pt": "Aplicações instaladas: gestão e pesquisa de software instalado",
+    "ro": "Aplicații instalate: gestionarea și căutarea software-ului instalat",
+    "ru": "Установленные приложения: управление и поиск установленных программ"
+   },
+   {
+    "en": "Batch uninstall: select multiple installed apps for bulk removal",
+    "es": "Desinstalación múltiple: selección de varias aplicaciones para desinstalación por lotes",
+    "de": "Mehrfachdeinstallation: mehrere installierte Apps zur Sammelentfernung auswählen",
+    "fr": "Désinstallation groupée : sélection multiple pour suppression par lots",
+    "it": "Disinstallazione multipla: seleziona più applicazioni da rimuovere in blocco",
+    "pt": "Desinstalação múltipla: selecionar várias aplicações para remoção em lote",
+    "ro": "Dezinstalare multiplă: selectarea mai multor aplicații pentru eliminare în bloc",
+    "ru": "Массовое удаление: выбор нескольких приложений для пакетного удаления"
+   },
+   {
+    "en": "Updates: pending updates with real-time progress logging",
+    "es": "Actualizaciones: actualizaciones pendientes con registro de progreso en tiempo real",
+    "de": "Aktualisierungen: ausstehende Updates mit Echtzeit-Fortschrittsanzeige",
+    "fr": "Mises à jour : mises à jour en attente avec suivi en direct",
+    "it": "Aggiornamenti: aggiornamenti in sospeso con avanzamento in tempo reale",
+    "pt": "Atualizações: atualizações pendentes com registo de progresso em tempo real",
+    "ro": "Actualizări: actualizări în așteptare cu jurnal de progres în timp real",
+    "ru": "Обновления: ожидающие обновления с отслеживанием прогресса в реальном времени"
+   },
+   {
+    "en": "Up to date: clean unified view when all packages are up to date",
+    "es": "Todo al día: vista limpia y unificada cuando el sistema está actualizado",
+    "de": "Auf dem neuesten Stand: saubere Ansicht, wenn alles aktualisiert ist",
+    "fr": "À jour : vue unifiée lorsque tous les paquets sont à jour",
+    "it": "Aggiornato: vista unificata quando tutti i pacchetti sono aggiornati",
+    "pt": "Atualizado: vista unificada quando todos os pacotes estão atualizados",
+    "ro": "La zi: vizualizare unificată când toate pachetele sunt actualizate",
+    "ru": "Всё обновлено: единое представление, когда система обновлена"
+   },
+   {
+    "en": "Settings: manage software sources, update checks and maintenance",
+    "es": "Ajustes: gestión de orígenes de software, comprobaciones y mantenimiento",
+    "de": "Einstellungen: Softwarequellen verwalten, Update-Prüfungen und Wartung",
+    "fr": "Paramètres : gestion des sources de logiciels, vérifications et maintenance",
+    "it": "Impostazioni: gestione sorgenti software, verifiche e manutenzione",
+    "pt": "Definições: gestão de origens de software, verificações e manutenção",
+    "ro": "Setări: gestionarea surselor de software, verificări și întreținere",
+    "ru": "Настройки: управление источниками программ, проверки и обслуживание"
+   }
+  ]
  },
  {
   "id": "welcome",
+  "package": "soplos-welcome",
+  "name": "Welcome",
+  "group": "system",
+  "desktop": null,
+  "bootloader": null,
+  "text": {
+   "en": {
+    "summary": "Welcome and system setup application for Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "A welcome application for new users of Soplos Linux. Provides easy access to common system configuration and software installation tasks: driver setup, recommended applications, kernel management, security tools, customization and gaming optimizations."
+     }
+    ]
+   },
+   "es": {
+    "summary": "Aplicación de bienvenida y configuración para Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "Aplicación de bienvenida para nuevos usuarios de Soplos Linux. Proporciona acceso rápido a la configuración del sistema y tareas de instalación: instalación de controladores, aplicaciones recomendadas, gestión de kernels, herramientas de seguridad, personalización y optimizaciones para juegos."
+     }
+    ]
+   },
+   "de": {
+    "summary": "Willkommens- und Einrichtungsanwendung für Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "Willkommensanwendung für neue Benutzer von Soplos Linux. Bietet einfachen Zugriff auf gängige Systemkonfigurationen und Softwareinstallationen: Treiber, empfohlene Anwendungen, Kernelverwaltung, Sicherheitswerkzeuge, Anpassungen und Gaming-Optimierungen."
+     }
+    ]
+   },
+   "fr": {
+    "summary": "Application d'accueil et de configuration pour Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "Application d'accueil pour les nouveaux utilisateurs de Soplos Linux. Fournit un accès facile à la configuration du système et à l'installation de logiciels : pilotes, applications recommandées, gestion des noyaux, outils de sécurité, personnalisation et optimisations pour les jeux."
+     }
+    ]
+   },
+   "it": {
+    "summary": "Applicazione di benvenuto e configurazione per Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "Applicazione di benvenuto per i nuovi utenti di Soplos Linux. Offre facile accesso alla configurazione del sistema e alle attività di installazione: driver, applicazioni consigliate, gestione dei kernel, strumenti di sicurezza, personalizzazione e ottimizzazioni per i giochi."
+     }
+    ]
+   },
+   "pt": {
+    "summary": "Aplicação de boas-vindas e configuração para o Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "Aplicação de boas-vindas para novos utilizadores do Soplos Linux. Facilita o acesso à configuração do sistema e tarefas de instalação: controladores, aplicações recomendadas, gestão de kernels, ferramentas de segurança, personalização e otimizações para jogos."
+     }
+    ]
+   },
+   "ro": {
+    "summary": "Aplicație de bun venit și configurare pentru Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "Aplicație de bun venit pentru noii utilizatori de Soplos Linux. Oferă acces rapid la configurarea sistemului și instalarea software-ului: drivere, aplicații recomandate, gestionarea kernelurilor, securitate, personalizare și optimizări pentru jocuri."
+     }
+    ]
+   },
+   "ru": {
+    "summary": "Приложение приветствия и настройки для Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "Приложение приветствия для новых пользователей Soplos Linux. Обеспечивает быстрый доступ к настройке системы и установке программ: установка драйверов, рекомендуемые приложения, управление ядрами, безопасность, персонализация и оптимизация для игр."
+     }
+    ]
+   }
+  },
   "shots": [
    {
     "en": "Home screen with system overview and quick links",
@@ -288,131 +367,10 @@
     "ro": "Centru de jocuri cu optimizări și lansatoare",
     "ru": "Игровой центр с оптимизациями и лаунчерами"
    }
-  ],
-  "package": "soplos-welcome",
-  "name": "Welcome",
-  "group": "system",
-  "desktop": null,
-  "bootloader": null,
-  "text": {
-   "en": {
-    "summary": "Welcome and system setup application for Soplos Linux",
-    "body": [
-     {
-      "item": false,
-      "text": "A welcome application for new users of Soplos Linux. Provides easy access to common system configuration and software installation tasks: driver setup, recommended applications, kernel management, security tools, customization and gaming optimizations."
-     }
-    ]
-   },
-   "es": {
-    "summary": "Aplicación de bienvenida y configuración para Soplos Linux",
-    "body": [
-     {
-      "item": false,
-      "text": "Aplicación de bienvenida para nuevos usuarios de Soplos Linux. Proporciona acceso rápido a la configuración del sistema y tareas de instalación: instalación de controladores, aplicaciones recomendadas, gestión de kernels, herramientas de seguridad, personalización y optimizaciones para juegos."
-     }
-    ]
-   },
-   "de": {
-    "summary": "Willkommens- und Einrichtungsanwendung für Soplos Linux",
-    "body": [
-     {
-      "item": false,
-      "text": "Willkommensanwendung für neue Benutzer von Soplos Linux. Bietet einfachen Zugriff auf gängige Systemkonfigurationen und Softwareinstallationen: Treiber, empfohlene Anwendungen, Kernelverwaltung, Sicherheitswerkzeuge, Anpassungen und Gaming-Optimierungen."
-     }
-    ]
-   },
-   "fr": {
-    "summary": "Application d'accueil et de configuration pour Soplos Linux",
-    "body": [
-     {
-      "item": false,
-      "text": "Application d'accueil pour les nouveaux utilisateurs de Soplos Linux. Fournit un accès facile à la configuration du système et à l'installation de logiciels : pilotes, applications recommandées, gestion des noyaux, outils de sécurité, personnalisation et optimisations pour les jeux."
-     }
-    ]
-   },
-   "it": {
-    "summary": "Applicazione di benvenuto e configurazione per Soplos Linux",
-    "body": [
-     {
-      "item": false,
-      "text": "Applicazione di benvenuto per i nuovi utenti di Soplos Linux. Offre facile accesso alla configurazione del sistema e alle attività di installazione: driver, applicazioni consigliate, gestione dei kernel, strumenti di sicurezza, personalizzazione e ottimizzazioni per i giochi."
-     }
-    ]
-   },
-   "pt": {
-    "summary": "Aplicação de boas-vindas e configuração para o Soplos Linux",
-    "body": [
-     {
-      "item": false,
-      "text": "Aplicação de boas-vindas para novos utilizadores do Soplos Linux. Facilita o acesso à configuração do sistema e tarefas de instalação: controladores, aplicações recomendadas, gestão de kernels, ferramentas de segurança, personalização e otimizações para jogos."
-     }
-    ]
-   },
-   "ro": {
-    "summary": "Aplicație de bun venit și configurare pentru Soplos Linux",
-    "body": [
-     {
-      "item": false,
-      "text": "Aplicație de bun venit pentru noii utilizatori de Soplos Linux. Oferă acces rapid la configurarea sistemului și instalarea software-ului: drivere, aplicații recomandate, gestionarea kernelurilor, securitate, personalizare și optimizări pentru jocuri."
-     }
-    ]
-   },
-   "ru": {
-    "summary": "Приложение приветствия и настройки для Soplos Linux",
-    "body": [
-     {
-      "item": false,
-      "text": "Приложение приветствия для новых пользователей Soplos Linux. Обеспечивает быстрый доступ к настройке системы и установке программ: установка драйверов, рекомендуемые приложения, управление ядрами, безопасность, персонализация и оптимизация для игр."
-     }
-    ]
-   }
-  }
+  ]
  },
  {
   "id": "kernel-installer",
-  "shots": [
-   {
-    "en": "Build assistant: choose what you will use the computer for",
-    "es": "Asistente de compilación: elige para qué usarás el equipo",
-    "de": "Kompilierassistent: Wählen Sie den Verwendungszweck des Computers",
-    "fr": "Assistant de compilation : choisissez l'usage de l'ordinateur",
-    "it": "Assistente di compilazione: scegli a cosa userai il computer",
-    "pt": "Assistente de compilação: escolha para que vai usar o computador",
-    "ro": "Asistent de compilare: alege pentru ce vei folosi calculatorul",
-    "ru": "Мастер сборки: выберите, для чего вы будете использовать компьютер"
-   },
-   {
-    "en": "Ready-made kernels of Soplos, Debian, XanMod and Liquorix",
-    "es": "Kernels ya hechos de Soplos, Debian, XanMod y Liquorix",
-    "de": "Fertige Kernel von Soplos, Debian, XanMod und Liquorix",
-    "fr": "Noyaux prêts à l'emploi de Soplos, Debian, XanMod et Liquorix",
-    "it": "Kernel già pronti di Soplos, Debian, XanMod e Liquorix",
-    "pt": "Kernels prontos de Soplos, Debian, XanMod e Liquorix",
-    "ro": "Kernele gata făcute de la Soplos, Debian, XanMod și Liquorix",
-    "ru": "Готовые ядра Soplos, Debian, XanMod и Liquorix"
-   },
-   {
-    "en": "The kernels installed on this computer",
-    "es": "Los kernels instalados en este equipo",
-    "de": "Die auf diesem Computer installierten Kernel",
-    "fr": "Les noyaux installés sur cet ordinateur",
-    "it": "I kernel installati su questo computer",
-    "pt": "Os kernels instalados neste computador",
-    "ro": "Kernelele instalate pe acest calculator",
-    "ru": "Ядра, установленные на этом компьютере"
-   },
-   {
-    "en": "Secure Boot guide, step by step",
-    "es": "Guía de Secure Boot, paso a paso",
-    "de": "Secure-Boot-Anleitung, Schritt für Schritt",
-    "fr": "Guide Secure Boot, pas à pas",
-    "it": "Guida a Secure Boot, passo dopo passo",
-    "pt": "Guia do Secure Boot, passo a passo",
-    "ro": "Ghid Secure Boot, pas cu pas",
-    "ru": "Руководство по Secure Boot, шаг за шагом"
-   }
-  ],
   "package": "soplos-kernel-installer",
   "name": "Kernel Installer",
   "group": "system",
@@ -683,52 +641,52 @@
      }
     ]
    }
-  }
+  },
+  "shots": [
+   {
+    "en": "Build assistant: choose what you will use the computer for",
+    "es": "Asistente de compilación: elige para qué usarás el equipo",
+    "de": "Kompilierassistent: Wählen Sie den Verwendungszweck des Computers",
+    "fr": "Assistant de compilation : choisissez l'usage de l'ordinateur",
+    "it": "Assistente di compilazione: scegli a cosa userai il computer",
+    "pt": "Assistente de compilação: escolha para que vai usar o computador",
+    "ro": "Asistent de compilare: alege pentru ce vei folosi calculatorul",
+    "ru": "Мастер сборки: выберите, для чего вы будете использовать компьютер"
+   },
+   {
+    "en": "Ready-made kernels of Soplos, Debian, XanMod and Liquorix",
+    "es": "Kernels ya hechos de Soplos, Debian, XanMod y Liquorix",
+    "de": "Fertige Kernel von Soplos, Debian, XanMod und Liquorix",
+    "fr": "Noyaux prêts à l'emploi de Soplos, Debian, XanMod et Liquorix",
+    "it": "Kernel già pronti di Soplos, Debian, XanMod e Liquorix",
+    "pt": "Kernels prontos de Soplos, Debian, XanMod e Liquorix",
+    "ro": "Kernele gata făcute de la Soplos, Debian, XanMod și Liquorix",
+    "ru": "Готовые ядра Soplos, Debian, XanMod и Liquorix"
+   },
+   {
+    "en": "The kernels installed on this computer",
+    "es": "Los kernels instalados en este equipo",
+    "de": "Die auf diesem Computer installierten Kernel",
+    "fr": "Les noyaux installés sur cet ordinateur",
+    "it": "I kernel installati su questo computer",
+    "pt": "Os kernels instalados neste computador",
+    "ro": "Kernelele instalate pe acest calculator",
+    "ru": "Ядра, установленные на этом компьютере"
+   },
+   {
+    "en": "Secure Boot guide, step by step",
+    "es": "Guía de Secure Boot, paso a paso",
+    "de": "Secure-Boot-Anleitung, Schritt für Schritt",
+    "fr": "Guide Secure Boot, pas à pas",
+    "it": "Guida a Secure Boot, passo dopo passo",
+    "pt": "Guia do Secure Boot, passo a passo",
+    "ro": "Ghid Secure Boot, pas cu pas",
+    "ru": "Руководство по Secure Boot, шаг за шагом"
+   }
+  ]
  },
  {
   "id": "repo-selector",
-  "shots": [
-   {
-    "en": "Repositories list, with repos enabled or disabled per source",
-    "es": "Lista de repositorios con activación y desactivación por fuente",
-    "de": "Paketquellen-Liste mit Aktivierung oder Deaktivierung pro Quelle",
-    "fr": "Liste des dépôts avec activation ou désactivation par source",
-    "it": "Elenco dei repository con attivazione o disattivazione per sorgente",
-    "pt": "Lista de repositórios com ativação ou desativação por fonte",
-    "ro": "Lista depozitelor cu activare sau dezactivare per sursă",
-    "ru": "Список репозиториев с включением и отключением по источникам"
-   },
-   {
-    "en": "Sources Generator: choosing distribution, components and mirror",
-    "es": "Generador de fuentes: selección de distribución, componentes y espejo",
-    "de": "Quellengenerator: Auswahl von Distribution, Komponenten und Spiegelserver",
-    "fr": "Générateur de sources : choix de la distribution, des composants et du miroir",
-    "it": "Generatore di sorgenti: selezione di distribuzione, componenti e mirror",
-    "pt": "Gerador de fontes: escolha de distribuição, componentes e espelho",
-    "ro": "Generator de surse: alegerea distribuției, componentelor și oglinzii",
-    "ru": "Генератор источников: выбор дистрибутива, компонентов и зеркала"
-   },
-   {
-    "en": "Sources Generator: live mirror speed test",
-    "es": "Generador de fuentes: prueba de velocidad de espejos en tiempo real",
-    "de": "Quellengenerator: Live-Geschwindigkeitstest der Spiegelserver",
-    "fr": "Générateur de sources : test de vitesse des miroirs en direct",
-    "it": "Generatore di sorgenti: test di velocità dei mirror in tempo reale",
-    "pt": "Gerador de fontes: teste de velocidade de espelhos em tempo real",
-    "ro": "Generator de surse: test de viteză a oglinzilor în timp real",
-    "ru": "Генератор источников: проверка скорости зеркал в реальном времени"
-   },
-   {
-    "en": "GPG Keys: imported Debian and third-party signing keys",
-    "es": "Claves GPG: claves de firma de Debian y de terceros importadas",
-    "de": "GPG-Schlüssel: importierte Debian- und Drittanbieter-Signaturschlüssel",
-    "fr": "Clés GPG : clés de signature Debian et tierces importées",
-    "it": "Chiavi GPG: chiavi di firma Debian e di terze parti importate",
-    "pt": "Chaves GPG: chaves de assinatura do Debian e de terceiros importadas",
-    "ro": "Chei GPG: chei de semnare Debian și terțe importate",
-    "ru": "Ключи GPG: импортированные ключи подписи Debian и сторонних репозиториев"
-   }
-  ],
   "package": "soplos-repo-selector",
   "name": "Repo Selector",
   "group": "system",
@@ -807,10 +765,131 @@
      }
     ]
    }
-  }
+  },
+  "shots": [
+   {
+    "en": "Repositories list, with repos enabled or disabled per source",
+    "es": "Lista de repositorios con activación y desactivación por fuente",
+    "de": "Paketquellen-Liste mit Aktivierung oder Deaktivierung pro Quelle",
+    "fr": "Liste des dépôts avec activation ou désactivation par source",
+    "it": "Elenco dei repository con attivazione o disattivazione per sorgente",
+    "pt": "Lista de repositórios com ativação ou desativação por fonte",
+    "ro": "Lista depozitelor cu activare sau dezactivare per sursă",
+    "ru": "Список репозиториев с включением и отключением по источникам"
+   },
+   {
+    "en": "Sources Generator: choosing distribution, components and mirror",
+    "es": "Generador de fuentes: selección de distribución, componentes y espejo",
+    "de": "Quellengenerator: Auswahl von Distribution, Komponenten und Spiegelserver",
+    "fr": "Générateur de sources : choix de la distribution, des composants et du miroir",
+    "it": "Generatore di sorgenti: selezione di distribuzione, componenti e mirror",
+    "pt": "Gerador de fontes: escolha de distribuição, componentes e espelho",
+    "ro": "Generator de surse: alegerea distribuției, componentelor și oglinzii",
+    "ru": "Генератор источников: выбор дистрибутива, компонентов и зеркала"
+   },
+   {
+    "en": "Sources Generator: live mirror speed test",
+    "es": "Generador de fuentes: prueba de velocidad de espejos en tiempo real",
+    "de": "Quellengenerator: Live-Geschwindigkeitstest der Spiegelserver",
+    "fr": "Générateur de sources : test de vitesse des miroirs en direct",
+    "it": "Generatore di sorgenti: test di velocità dei mirror in tempo reale",
+    "pt": "Gerador de fontes: teste de velocidade de espelhos em tempo real",
+    "ro": "Generator de surse: test de viteză a oglinzilor în timp real",
+    "ru": "Генератор источников: проверка скорости зеркал в реальном времени"
+   },
+   {
+    "en": "GPG Keys: imported Debian and third-party signing keys",
+    "es": "Claves GPG: claves de firma de Debian y de terceros importadas",
+    "de": "GPG-Schlüssel: importierte Debian- und Drittanbieter-Signaturschlüssel",
+    "fr": "Clés GPG : clés de signature Debian et tierces importées",
+    "it": "Chiavi GPG: chiavi di firma Debian e di terze parti importate",
+    "pt": "Chaves GPG: chaves de assinatura do Debian e de terceiros importadas",
+    "ro": "Chei GPG: chei de semnare Debian și terțe importate",
+    "ru": "Ключи GPG: импортированные ключи подписи Debian и сторонних репозиториев"
+   }
+  ]
  },
  {
   "id": "system-service",
+  "package": "soplos-system-service",
+  "name": "System Service",
+  "group": "system",
+  "desktop": null,
+  "bootloader": null,
+  "text": {
+   "en": {
+    "summary": "Systemd service manager for Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "Soplos System Service shows what the systemd services of the computer are doing and lets you control them: start, stop, restart, enable and disable services and timers, read the system and per-service logs, see how long the system takes to boot and what slows it down, and get suggestions about what this computer does not need. Every change is recorded in a history and can be undone. A diagnosis page tells what is broken, based on what systemd and the package system report, and repairs it with apt, dpkg or systemctl after showing what will change."
+     }
+    ]
+   },
+   "es": {
+    "summary": "Gestor de servicios systemd para Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "Soplos System Service muestra el estado de los servicios systemd del equipo y permite controlarlos: iniciar, detener, reiniciar, habilitar y deshabilitar servicios y temporizadores, leer el registro del sistema y de cada servicio, ver cuánto tarda el arranque y qué lo ralentiza, y obtener sugerencias sobre lo que este equipo no necesita. Cada cambio queda registrado en el historial y puede deshacerse. Una página de diagnóstico indica qué está roto, basándose en lo que informan systemd y el sistema de paquetes, y lo repara con apt, dpkg o systemctl mostrando primero qué cambiará."
+     }
+    ]
+   },
+   "de": {
+    "summary": "Systemd-Dienstverwaltung für Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "Soplos System Service zeigt den Zustand der systemd-Dienste des Computers und erlaubt deren Steuerung: Starten, Stoppen, Neustarten, Aktivieren und Deaktivieren von Diensten und Timern, Lesen der System- und Dienstprotokolle, Anzeigen der Bootdauer und was sie verlangsamt, sowie Vorschläge, was dieser Computer nicht benötigt. Jede Änderung wird im Verlauf gespeichert und kann rückgängig gemacht werden. Eine Diagnoseseite zeigt, was defekt ist, und repariert es mit apt, dpkg oder systemctl."
+     }
+    ]
+   },
+   "fr": {
+    "summary": "Gestionnaire de services systemd pour Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "Soplos System Service affiche l'état des services systemd de l'ordinateur et permet de les contrôler : démarrer, arrêter, redémarrer, activer et désactiver les services et minuteries, lire les journaux du système et par service, voir la durée du démarrage et ce qui le ralentit, et obtenir des suggestions sur ce dont cet ordinateur n'a pas besoin. Chaque modification est enregistrée dans un historique et peut être annulée. Une page de diagnostic indique ce qui est cassé et le répare avec apt, dpkg ou systemctl après avoir montré ce qui changera."
+     }
+    ]
+   },
+   "it": {
+    "summary": "Gestore dei servizi systemd per Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "Soplos System Service mostra lo stato dei servizi systemd del computer e consente di controllarli: avviare, fermare, riavviare, abilitare e disabilitare servizi e timer, leggere i log di sistema e per servizio, vedere quanto impiega l'avvio e cosa lo rallenta, e ottenere suggerimenti su ciò di cui questo computer non ha bisogno. Ogni modifica viene registrata nella cronologia e può essere annullata. Una pagina di diagnosi indica cosa è rotto e lo ripara con apt, dpkg o systemctl mostrando prima cosa cambierà."
+     }
+    ]
+   },
+   "pt": {
+    "summary": "Gestor de serviços systemd para Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "Soplos System Service mostra o estado dos serviços systemd do computador e permite controlá-los: iniciar, parar, reiniciar, ativar e desativar serviços e temporizadores, ler os registos do sistema e por serviço, ver quanto tempo demora o arranque e o que o atrasa, e obter sugestões sobre o que este computador não precisa. Cada alteração fica registada no histórico e pode ser desfeita. Uma página de diagnóstico indica o que está avariado e repara-o com apt, dpkg ou systemctl mostrando primeiro o que vai mudar."
+     }
+    ]
+   },
+   "ro": {
+    "summary": "Manager de servicii systemd pentru Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "Soplos System Service arată starea serviciilor systemd ale computerului și permite controlul lor: pornire, oprire, repornire, activare și dezactivare a serviciilor și timerelor, citirea jurnalelor de sistem și per serviciu, vizualizarea duratei de pornire și a cauzelor întârzierii, și sugestii despre ce nu are nevoie acest computer. Fiecare modificare este înregistrată în istoric și poate fi anulată. O pagină de diagnostic arată ce este defect și îl repară cu apt, dpkg sau systemctl după ce arată ce se va schimba."
+     }
+    ]
+   },
+   "ru": {
+    "summary": "Менеджер служб systemd для Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "Soplos System Service показывает состояние служб systemd компьютера и позволяет управлять ими: запускать, останавливать, перезапускать, включать и отключать службы и таймеры, читать системные журналы и журналы отдельных служб, видеть время загрузки и что её замедляет, а также получать рекомендации о том, что этому компьютеру не нужно. Каждое изменение записывается в историю и может быть отменено. Страница диагностики показывает, что сломано, и исправляет это с помощью apt, dpkg или systemctl, предварительно показывая, что изменится."
+     }
+    ]
+   }
+  },
   "shots": [
    {
     "en": "Overview: the state of the services at a glance",
@@ -892,131 +971,10 @@
     "ro": "Istoricul fiecărei modificări, cu anulare",
     "ru": "История каждого изменения с возможностью отмены"
    }
-  ],
-  "package": "soplos-system-service",
-  "name": "System Service",
-  "group": "system",
-  "desktop": null,
-  "bootloader": null,
-  "text": {
-   "en": {
-    "summary": "Systemd service manager for Soplos Linux",
-    "body": [
-     {
-      "item": false,
-      "text": "Soplos System Service shows what the systemd services of the computer are doing and lets you control them: start, stop, restart, enable and disable services and timers, read the system and per-service logs, see how long the system takes to boot and what slows it down, and get suggestions about what this computer does not need. Every change is recorded in a history and can be undone. A diagnosis page tells what is broken, based on what systemd and the package system report, and repairs it with apt, dpkg or systemctl after showing what will change."
-     }
-    ]
-   },
-   "es": {
-    "summary": "Gestor de servicios systemd para Soplos Linux",
-    "body": [
-     {
-      "item": false,
-      "text": "Soplos System Service muestra el estado de los servicios systemd del equipo y permite controlarlos: iniciar, detener, reiniciar, habilitar y deshabilitar servicios y temporizadores, leer el registro del sistema y de cada servicio, ver cuánto tarda el arranque y qué lo ralentiza, y obtener sugerencias sobre lo que este equipo no necesita. Cada cambio queda registrado en el historial y puede deshacerse. Una página de diagnóstico indica qué está roto, basándose en lo que informan systemd y el sistema de paquetes, y lo repara con apt, dpkg o systemctl mostrando primero qué cambiará."
-     }
-    ]
-   },
-   "de": {
-    "summary": "Systemd-Dienstverwaltung für Soplos Linux",
-    "body": [
-     {
-      "item": false,
-      "text": "Soplos System Service zeigt den Zustand der systemd-Dienste des Computers und erlaubt deren Steuerung: Starten, Stoppen, Neustarten, Aktivieren und Deaktivieren von Diensten und Timern, Lesen der System- und Dienstprotokolle, Anzeigen der Bootdauer und was sie verlangsamt, sowie Vorschläge, was dieser Computer nicht benötigt. Jede Änderung wird im Verlauf gespeichert und kann rückgängig gemacht werden. Eine Diagnoseseite zeigt, was defekt ist, und repariert es mit apt, dpkg oder systemctl."
-     }
-    ]
-   },
-   "fr": {
-    "summary": "Gestionnaire de services systemd pour Soplos Linux",
-    "body": [
-     {
-      "item": false,
-      "text": "Soplos System Service affiche l'état des services systemd de l'ordinateur et permet de les contrôler : démarrer, arrêter, redémarrer, activer et désactiver les services et minuteries, lire les journaux du système et par service, voir la durée du démarrage et ce qui le ralentit, et obtenir des suggestions sur ce dont cet ordinateur n'a pas besoin. Chaque modification est enregistrée dans un historique et peut être annulée. Une page de diagnostic indique ce qui est cassé et le répare avec apt, dpkg ou systemctl après avoir montré ce qui changera."
-     }
-    ]
-   },
-   "it": {
-    "summary": "Gestore dei servizi systemd per Soplos Linux",
-    "body": [
-     {
-      "item": false,
-      "text": "Soplos System Service mostra lo stato dei servizi systemd del computer e consente di controllarli: avviare, fermare, riavviare, abilitare e disabilitare servizi e timer, leggere i log di sistema e per servizio, vedere quanto impiega l'avvio e cosa lo rallenta, e ottenere suggerimenti su ciò di cui questo computer non ha bisogno. Ogni modifica viene registrata nella cronologia e può essere annullata. Una pagina di diagnosi indica cosa è rotto e lo ripara con apt, dpkg o systemctl mostrando prima cosa cambierà."
-     }
-    ]
-   },
-   "pt": {
-    "summary": "Gestor de serviços systemd para Soplos Linux",
-    "body": [
-     {
-      "item": false,
-      "text": "Soplos System Service mostra o estado dos serviços systemd do computador e permite controlá-los: iniciar, parar, reiniciar, ativar e desativar serviços e temporizadores, ler os registos do sistema e por serviço, ver quanto tempo demora o arranque e o que o atrasa, e obter sugestões sobre o que este computador não precisa. Cada alteração fica registada no histórico e pode ser desfeita. Uma página de diagnóstico indica o que está avariado e repara-o com apt, dpkg ou systemctl mostrando primeiro o que vai mudar."
-     }
-    ]
-   },
-   "ro": {
-    "summary": "Manager de servicii systemd pentru Soplos Linux",
-    "body": [
-     {
-      "item": false,
-      "text": "Soplos System Service arată starea serviciilor systemd ale computerului și permite controlul lor: pornire, oprire, repornire, activare și dezactivare a serviciilor și timerelor, citirea jurnalelor de sistem și per serviciu, vizualizarea duratei de pornire și a cauzelor întârzierii, și sugestii despre ce nu are nevoie acest computer. Fiecare modificare este înregistrată în istoric și poate fi anulată. O pagină de diagnostic arată ce este defect și îl repară cu apt, dpkg sau systemctl după ce arată ce se va schimba."
-     }
-    ]
-   },
-   "ru": {
-    "summary": "Менеджер служб systemd для Soplos Linux",
-    "body": [
-     {
-      "item": false,
-      "text": "Soplos System Service показывает состояние служб systemd компьютера и позволяет управлять ими: запускать, останавливать, перезапускать, включать и отключать службы и таймеры, читать системные журналы и журналы отдельных служб, видеть время загрузки и что её замедляет, а также получать рекомендации о том, что этому компьютеру не нужно. Каждое изменение записывается в историю и может быть отменено. Страница диагностики показывает, что сломано, и исправляет это с помощью apt, dpkg или systemctl, предварительно показывая, что изменится."
-     }
-    ]
-   }
-  }
+  ]
  },
  {
   "id": "sys-cleaner",
-  "shots": [
-   {
-    "en": "Basic program: health ring and one standard cleanup",
-    "es": "Programa básico: anillo de salud y limpieza estándar en un clic",
-    "de": "Basisprogramm: Systemzustandsring und Standardbereinigung",
-    "fr": "Programme de base : jauge de santé et nettoyage standard",
-    "it": "Programma base: anello di stato e pulizia standard",
-    "pt": "Programa básico: indicador de saúde e limpeza padrão",
-    "ro": "Program de bază: inel de stare și o curățare standard",
-    "ru": "Базовая программа: кольцо состояния и стандартная очистка"
-   },
-   {
-    "en": "Advanced program: Overview with space by category, storage and system card",
-    "es": "Programa avanzado: visión general con espacio por categoría y tarjeta del sistema",
-    "de": "Erweitertes Programm: Übersicht mit Speicher nach Kategorie und Systemkarte",
-    "fr": "Programme avancé : vue d'ensemble avec espace par catégorie et carte système",
-    "it": "Programma avanzato: panoramica con spazio per categoria e scheda di sistema",
-    "pt": "Programa avançado: visão geral com espaço por categoria e estado do sistema",
-    "ro": "Program avansat: prezentare generală cu spațiu pe categorii și card de sistem",
-    "ru": "Расширенная программа: обзор с местом по категориям и карточка системы"
-   },
-   {
-    "en": "Languages: one row per language, with its regional variants grouped and risk labels",
-    "es": "Idiomas: una fila por idioma con variantes regionales agrupadas y etiquetas de riesgo",
-    "de": "Sprachen: eine Zeile pro Sprache mit Varianten und Risikokennzeichnung",
-    "fr": "Langues : une ligne par langue avec variantes régionales et étiquettes de risque",
-    "it": "Lingue: una riga per lingua con varianti raggruppate ed etichette di rischio",
-    "pt": "Idiomas: uma linha por idioma com variantes agrupadas e etiquetas de risco",
-    "ro": "Limbi: un rând pe limbă cu variante regionale grupate și etichete de risc",
-    "ru": "Языки: одна строка на язык с группировкой региональных вариантов и метками риска"
-   },
-   {
-    "en": "History with a receipt for every cleanup",
-    "es": "Historial con informe detallado de cada limpieza realizada",
-    "de": "Verlauf mit detailliertem Protokoll für jede Bereinigung",
-    "fr": "Historique avec reçu détaillé pour chaque nettoyage",
-    "it": "Cronologia con ricevuta dettagliata per ogni pulizia",
-    "pt": "Histórico com relatório detalhado de cada limpeza realizada",
-    "ro": "Istoric cu raport detaliat pentru fiecare curățare",
-    "ru": "История с подробным отчётом по каждой очистке"
-   }
-  ],
   "package": "soplos-sys-cleaner",
   "name": "Sys Cleaner",
   "group": "system",
@@ -1095,62 +1053,52 @@
      }
     ]
    }
-  }
+  },
+  "shots": [
+   {
+    "en": "Basic program: health ring and one standard cleanup",
+    "es": "Programa básico: anillo de salud y limpieza estándar en un clic",
+    "de": "Basisprogramm: Systemzustandsring und Standardbereinigung",
+    "fr": "Programme de base : jauge de santé et nettoyage standard",
+    "it": "Programma base: anello di stato e pulizia standard",
+    "pt": "Programa básico: indicador de saúde e limpeza padrão",
+    "ro": "Program de bază: inel de stare și o curățare standard",
+    "ru": "Базовая программа: кольцо состояния и стандартная очистка"
+   },
+   {
+    "en": "Advanced program: Overview with space by category, storage and system card",
+    "es": "Programa avanzado: visión general con espacio por categoría y tarjeta del sistema",
+    "de": "Erweitertes Programm: Übersicht mit Speicher nach Kategorie und Systemkarte",
+    "fr": "Programme avancé : vue d'ensemble avec espace par catégorie et carte système",
+    "it": "Programma avanzato: panoramica con spazio per categoria e scheda di sistema",
+    "pt": "Programa avançado: visão geral com espaço por categoria e estado do sistema",
+    "ro": "Program avansat: prezentare generală cu spațiu pe categorii și card de sistem",
+    "ru": "Расширенная программа: обзор с местом по категориям и карточка системы"
+   },
+   {
+    "en": "Languages: one row per language, with its regional variants grouped and risk labels",
+    "es": "Idiomas: una fila por idioma con variantes regionales agrupadas y etiquetas de riesgo",
+    "de": "Sprachen: eine Zeile pro Sprache mit Varianten und Risikokennzeichnung",
+    "fr": "Langues : une ligne par langue avec variantes régionales et étiquettes de risque",
+    "it": "Lingue: una riga per lingua con varianti raggruppate ed etichette di rischio",
+    "pt": "Idiomas: uma linha por idioma com variantes agrupadas e etiquetas de risco",
+    "ro": "Limbi: un rând pe limbă cu variante regionale grupate și etichete de risc",
+    "ru": "Языки: одна строка на язык с группировкой региональных вариантов и метками риска"
+   },
+   {
+    "en": "History with a receipt for every cleanup",
+    "es": "Historial con informe detallado de cada limpieza realizada",
+    "de": "Verlauf mit detailliertem Protokoll für jede Bereinigung",
+    "fr": "Historique avec reçu détaillé pour chaque nettoyage",
+    "it": "Cronologia con ricevuta dettagliata per ogni pulizia",
+    "pt": "Histórico com relatório detalhado de cada limpeza realizada",
+    "ro": "Istoric cu raport detaliat pentru fiecare curățare",
+    "ru": "История с подробным отчётом по каждой очистке"
+   }
+  ]
  },
  {
   "id": "appimage-manager",
-  "shots": [
-   {
-    "en": "Main window with the hero banner and an integrated AppImage",
-    "es": "Ventana principal con el panel superior y una AppImage integrada",
-    "de": "Hauptfenster mit Hero-Banner und einer integrierten AppImage",
-    "fr": "Fenêtre principale avec la bannière et une AppImage intégrée",
-    "it": "Finestra principale con banner superiore e un'AppImage integrata",
-    "pt": "Janela principal com o painel superior e uma AppImage integrada",
-    "ro": "Fereastra principală cu panoul superior și o AppImage integrată",
-    "ru": "Главное окно с верхним баннером и интегрированным AppImage"
-   },
-   {
-    "en": "Editing an AppImage's name, version, description and categories",
-    "es": "Edición del nombre, versión, descripción y categorías de una AppImage",
-    "de": "Bearbeiten von Name, Version, Beschreibung und Kategorien",
-    "fr": "Édition du nom, de la version, de la description et des catégories",
-    "it": "Modifica di nome, versione, descrizione e categorie di un'AppImage",
-    "pt": "Edição de nome, versão, descrição e categorias de uma AppImage",
-    "ro": "Editarea numelui, versiunii, descrierii și categoriilor unei AppImage",
-    "ru": "Редактирование названия, версии, описания и категорий AppImage"
-   },
-   {
-    "en": "Choosing whether to move the original file or keep a copy when adding",
-    "es": "Elección entre mover el archivo original o conservar una copia al añadir",
-    "de": "Auswahl zwischen Verschieben der Originaldatei oder Behalten einer Kopie",
-    "fr": "Choix entre déplacer le fichier original ou conserver une copie",
-    "it": "Scelta tra spostare il file originale o mantenerne una copia",
-    "pt": "Escolha entre mover o ficheiro original ou manter uma cópia ao adicionar",
-    "ro": "Alegerea între mutarea fișierului original sau păstrarea unei copii",
-    "ru": "Выбор между перемещением исходного файла или сохранением копии"
-   },
-   {
-    "en": "Several AppImages integrated, each with its own icon, size and version",
-    "es": "Varias AppImages integradas con icono, tamaño y versión individuales",
-    "de": "Mehrere integrierte AppImages mit jeweils eigenem Icon, Größe und Version",
-    "fr": "Plusieurs AppImages intégrées avec icône, taille et version",
-    "it": "Diverse AppImage integrate ciascuna con icona, dimensione e versione",
-    "pt": "Várias AppImages integradas com ícone, tamanho e versão individuais",
-    "ro": "Mai multe AppImage integrate cu pictogramă, dimensiune și versiune",
-    "ru": "Несколько интегрированных AppImage со значком, размером и версией"
-   },
-   {
-    "en": "Trying to add an AppImage that's already installed",
-    "es": "Aviso al intentar añadir una AppImage que ya se encuentra instalada",
-    "de": "Warnung beim Versuch, ein bereits installiertes AppImage hinzuzufügen",
-    "fr": "Avertissement lors de l'ajout d'une AppImage déjà installée",
-    "it": "Avviso quando si tenta di aggiungere un'AppImage già installata",
-    "pt": "Aviso ao tentar adicionar uma AppImage que já está instalada",
-    "ro": "Avertisment la încercarea de a adăuga o AppImage deja instalată",
-    "ru": "Предупреждение при попытке добавить уже установленный AppImage"
-   }
-  ],
   "package": "soplos-appimage-manager",
   "name": "AppImage Manager",
   "group": "system",
@@ -1229,52 +1177,62 @@
      }
     ]
    }
-  }
+  },
+  "shots": [
+   {
+    "en": "Main window with the hero banner and an integrated AppImage",
+    "es": "Ventana principal con el panel superior y una AppImage integrada",
+    "de": "Hauptfenster mit Hero-Banner und einer integrierten AppImage",
+    "fr": "Fenêtre principale avec la bannière et une AppImage intégrée",
+    "it": "Finestra principale con banner superiore e un'AppImage integrata",
+    "pt": "Janela principal com o painel superior e uma AppImage integrada",
+    "ro": "Fereastra principală cu panoul superior și o AppImage integrată",
+    "ru": "Главное окно с верхним баннером и интегрированным AppImage"
+   },
+   {
+    "en": "Editing an AppImage's name, version, description and categories",
+    "es": "Edición del nombre, versión, descripción y categorías de una AppImage",
+    "de": "Bearbeiten von Name, Version, Beschreibung und Kategorien",
+    "fr": "Édition du nom, de la version, de la description et des catégories",
+    "it": "Modifica di nome, versione, descrizione e categorie di un'AppImage",
+    "pt": "Edição de nome, versão, descrição e categorias de uma AppImage",
+    "ro": "Editarea numelui, versiunii, descrierii și categoriilor unei AppImage",
+    "ru": "Редактирование названия, версии, описания и категорий AppImage"
+   },
+   {
+    "en": "Choosing whether to move the original file or keep a copy when adding",
+    "es": "Elección entre mover el archivo original o conservar una copia al añadir",
+    "de": "Auswahl zwischen Verschieben der Originaldatei oder Behalten einer Kopie",
+    "fr": "Choix entre déplacer le fichier original ou conserver une copie",
+    "it": "Scelta tra spostare il file originale o mantenerne una copia",
+    "pt": "Escolha entre mover o ficheiro original ou manter uma cópia ao adicionar",
+    "ro": "Alegerea între mutarea fișierului original sau păstrarea unei copii",
+    "ru": "Выбор между перемещением исходного файла или сохранением копии"
+   },
+   {
+    "en": "Several AppImages integrated, each with its own icon, size and version",
+    "es": "Varias AppImages integradas con icono, tamaño y versión individuales",
+    "de": "Mehrere integrierte AppImages mit jeweils eigenem Icon, Größe und Version",
+    "fr": "Plusieurs AppImages intégrées avec icône, taille et version",
+    "it": "Diverse AppImage integrate ciascuna con icona, dimensione e versione",
+    "pt": "Várias AppImages integradas com ícone, tamanho e versão individuais",
+    "ro": "Mai multe AppImage integrate cu pictogramă, dimensiune și versiune",
+    "ru": "Несколько интегрированных AppImage со значком, размером и версией"
+   },
+   {
+    "en": "Trying to add an AppImage that's already installed",
+    "es": "Aviso al intentar añadir una AppImage que ya se encuentra instalada",
+    "de": "Warnung beim Versuch, ein bereits installiertes AppImage hinzuzufügen",
+    "fr": "Avertissement lors de l'ajout d'une AppImage déjà installée",
+    "it": "Avviso quando si tenta di aggiungere un'AppImage già installata",
+    "pt": "Aviso ao tentar adicionar uma AppImage que já está instalada",
+    "ro": "Avertisment la încercarea de a adăuga o AppImage deja instalată",
+    "ru": "Предупреждение при попытке добавить уже установленный AppImage"
+   }
+  ]
  },
  {
   "id": "webapp-manager",
-  "shots": [
-   {
-    "en": "Main window with the hero banner and the list of WebApps",
-    "es": "Ventana principal con el banner y la lista de aplicaciones web",
-    "de": "Hauptfenster mit dem Banner und der Liste der Web-Apps",
-    "fr": "Fenêtre principale avec la bannière et la liste des applications web",
-    "it": "Finestra principale con il banner e l'elenco delle applicazioni web",
-    "pt": "Janela principal com o banner e a lista de aplicações web",
-    "ro": "Fereastra principală cu bannerul și lista aplicațiilor web",
-    "ru": "Главное окно с баннером и списком веб-приложений"
-   },
-   {
-    "en": "Editing a WebApp's name, address, icon and browser",
-    "es": "Editando el nombre, dirección, icono y navegador de una aplicación web",
-    "de": "Name, Adresse, Symbol und Browser einer Web-App bearbeiten",
-    "fr": "Modification du nom, de l'adresse, de l'icône et du navigateur d'une application web",
-    "it": "Modifica del nome, indirizzo, icona e browser di una web app",
-    "pt": "Editando o nome, endereço, ícone e navegador de uma aplicação web",
-    "ro": "Editarea numelui, adresei, pictogramei și browserului unei aplicații web",
-    "ru": "Редактирование имени, адреса, значка и браузера веб-приложения"
-   },
-   {
-    "en": "Help for the extra browser launch parameters",
-    "es": "Ayuda para los parámetros de lanzamiento del navegador",
-    "de": "Hilfe zu den zusätzlichen Browser-Startparametern",
-    "fr": "Aide pour les paramètres de lancement supplémentaires du navigateur",
-    "it": "Guida ai parametri di avvio extra del browser",
-    "pt": "Ajuda para os parâmetros de lançamento extra do navegador",
-    "ro": "Ajutor pentru parametrii suplimentari de lansare a browserului",
-    "ru": "Справка по дополнительным параметрам запуска браузера"
-   },
-   {
-    "en": "Adding a new WebApp with automatic favicon lookup",
-    "es": "Añadiendo una nueva aplicación web con búsqueda automática de favicon",
-    "de": "Neue Web-App hinzufügen mit automatischer Favicon-Suche",
-    "fr": "Ajout d'une nouvelle application web avec recherche automatique de favicon",
-    "it": "Aggiunta di una nuova web app con ricerca automatica del favicon",
-    "pt": "Adicionando uma nova aplicação web com pesquisa automática de favicon",
-    "ro": "Adăugarea unei noi aplicații web cu căutare automată a favicon-ului",
-    "ru": "Добавление нового веб-приложения с автоматическим поиском favicon"
-   }
-  ],
   "package": "soplos-webapp-manager",
   "name": "WebApp Manager",
   "group": "system",
@@ -1353,62 +1311,52 @@
      }
     ]
    }
-  }
+  },
+  "shots": [
+   {
+    "en": "Main window with the hero banner and the list of WebApps",
+    "es": "Ventana principal con el banner y la lista de aplicaciones web",
+    "de": "Hauptfenster mit dem Banner und der Liste der Web-Apps",
+    "fr": "Fenêtre principale avec la bannière et la liste des applications web",
+    "it": "Finestra principale con il banner e l'elenco delle applicazioni web",
+    "pt": "Janela principal com o banner e a lista de aplicações web",
+    "ro": "Fereastra principală cu bannerul și lista aplicațiilor web",
+    "ru": "Главное окно с баннером и списком веб-приложений"
+   },
+   {
+    "en": "Editing a WebApp's name, address, icon and browser",
+    "es": "Editando el nombre, dirección, icono y navegador de una aplicación web",
+    "de": "Name, Adresse, Symbol und Browser einer Web-App bearbeiten",
+    "fr": "Modification du nom, de l'adresse, de l'icône et du navigateur d'une application web",
+    "it": "Modifica del nome, indirizzo, icona e browser di una web app",
+    "pt": "Editando o nome, endereço, ícone e navegador de uma aplicação web",
+    "ro": "Editarea numelui, adresei, pictogramei și browserului unei aplicații web",
+    "ru": "Редактирование имени, адреса, значка и браузера веб-приложения"
+   },
+   {
+    "en": "Help for the extra browser launch parameters",
+    "es": "Ayuda para los parámetros de lanzamiento del navegador",
+    "de": "Hilfe zu den zusätzlichen Browser-Startparametern",
+    "fr": "Aide pour les paramètres de lancement supplémentaires du navigateur",
+    "it": "Guida ai parametri di avvio extra del browser",
+    "pt": "Ajuda para os parâmetros de lançamento extra do navegador",
+    "ro": "Ajutor pentru parametrii suplimentari de lansare a browserului",
+    "ru": "Справка по дополнительным параметрам запуска браузера"
+   },
+   {
+    "en": "Adding a new WebApp with automatic favicon lookup",
+    "es": "Añadiendo una nueva aplicación web con búsqueda automática de favicon",
+    "de": "Neue Web-App hinzufügen mit automatischer Favicon-Suche",
+    "fr": "Ajout d'une nouvelle application web avec recherche automatique de favicon",
+    "it": "Aggiunta di una nuova web app con ricerca automatica del favicon",
+    "pt": "Adicionando uma nova aplicação web com pesquisa automática de favicon",
+    "ro": "Adăugarea unei noi aplicații web cu căutare automată a favicon-ului",
+    "ru": "Добавление нового веб-приложения с автоматическим поиском favicon"
+   }
+  ]
  },
  {
   "id": "gaming-panel",
-  "shots": [
-   {
-    "en": "Monitor with the use of the processor, the graphics card and the memory",
-    "es": "Monitor con el uso del procesador, de la tarjeta gráfica y de la memoria",
-    "de": "Monitor mit der Auslastung von Prozessor, Grafikkarte und Arbeitsspeicher",
-    "fr": "Moniteur avec l'utilisation du processeur, de la carte graphique et de la mémoire",
-    "it": "Monitor con l'uso del processore, della scheda grafica e della memoria",
-    "pt": "Monitor com o uso do processador, da placa gráfica e da memória",
-    "ro": "Monitor cu utilizarea procesorului, a plăcii grafice și a memoriei",
-    "ru": "Монитор с загрузкой процессора, видеокарты и памяти"
-   },
-   {
-    "en": "GameMode with the state of the mode, the profile and the optimizations of the system",
-    "es": "GameMode con el estado del modo, el perfil y las optimizaciones del sistema",
-    "de": "GameMode mit Zustand des Modus, Profil und Systemoptimierungen",
-    "fr": "GameMode avec l'état du mode, le profil et les optimisations du système",
-    "it": "GameMode con lo stato della modalità, il profilo e le ottimizzazioni di sistema",
-    "pt": "GameMode com o estado do modo, o perfil e as otimizações do sistema",
-    "ro": "GameMode cu starea modului, profilul și optimizările sistemului",
-    "ru": "GameMode с состоянием режима, профилем и оптимизациями системы"
-   },
-   {
-    "en": "The keys of the MangoHud file as boxes, grouped in sections",
-    "es": "Las claves del archivo de MangoHud como casillas, agrupadas en secciones",
-    "de": "Die Schlüssel der MangoHud-Datei als Kästchen, in Abschnitten gruppiert",
-    "fr": "Les clés du fichier de MangoHud sous forme de cases, groupées en sections",
-    "it": "Le chiavi del file di MangoHud come caselle, raggruppate in sezioni",
-    "pt": "As chaves do ficheiro do MangoHud como caixas, agrupadas em secções",
-    "ro": "Cheile fișierului MangoHud ca bifă, grupate în secțiuni",
-    "ru": "Ключи файла MangoHud в виде флажков, сгруппированные по разделам"
-   },
-   {
-    "en": "The library, with the games of the desktop menu and of Steam",
-    "es": "La biblioteca, con los juegos del menú del escritorio y de Steam",
-    "de": "Die Bibliothek mit den Spielen aus dem Desktop-Menü und aus Steam",
-    "fr": "La bibliothèque, avec les jeux du menu du bureau et de Steam",
-    "it": "La libreria, con i giochi del menu del desktop e di Steam",
-    "pt": "A biblioteca, com os jogos do menu do ambiente de trabalho e do Steam",
-    "ro": "Biblioteca, cu jocurile din meniul desktopului și din Steam",
-    "ru": "Библиотека с играми из меню рабочего стола и Steam"
-   },
-   {
-    "en": "Settings with the shortcuts, the overlay and the start with the session",
-    "es": "Ajustes con los atajos, la superposición y el inicio con la sesión",
-    "de": "Einstellungen mit Tastenkürzeln, Overlay und Start mit der Sitzung",
-    "fr": "Réglages avec les raccourcis, la superposition et le démarrage avec la session",
-    "it": "Impostazioni con le scorciatoie, la sovrapposizione e l'avvio con la sessione",
-    "pt": "Definições com os atalhos, a sobreposição e o arranque com a sessão",
-    "ro": "Setări cu scurtăturile, suprapunerea și pornirea cu sesiunea",
-    "ru": "Настройки с сочетаниями клавиш, оверлеем и запуском с сеансом"
-   }
-  ],
   "package": "soplos-gaming-panel",
   "name": "Gaming Panel",
   "group": "system",
@@ -1495,42 +1443,62 @@
      }
     ]
    }
-  }
+  },
+  "shots": [
+   {
+    "en": "Monitor with the use of the processor, the graphics card and the memory",
+    "es": "Monitor con el uso del procesador, de la tarjeta gráfica y de la memoria",
+    "de": "Monitor mit der Auslastung von Prozessor, Grafikkarte und Arbeitsspeicher",
+    "fr": "Moniteur avec l'utilisation du processeur, de la carte graphique et de la mémoire",
+    "it": "Monitor con l'uso del processore, della scheda grafica e della memoria",
+    "pt": "Monitor com o uso do processador, da placa gráfica e da memória",
+    "ro": "Monitor cu utilizarea procesorului, a plăcii grafice și a memoriei",
+    "ru": "Монитор с загрузкой процессора, видеокарты и памяти"
+   },
+   {
+    "en": "GameMode with the state of the mode, the profile and the optimizations of the system",
+    "es": "GameMode con el estado del modo, el perfil y las optimizaciones del sistema",
+    "de": "GameMode mit Zustand des Modus, Profil und Systemoptimierungen",
+    "fr": "GameMode avec l'état du mode, le profil et les optimisations du système",
+    "it": "GameMode con lo stato della modalità, il profilo e le ottimizzazioni di sistema",
+    "pt": "GameMode com o estado do modo, o perfil e as otimizações do sistema",
+    "ro": "GameMode cu starea modului, profilul și optimizările sistemului",
+    "ru": "GameMode с состоянием режима, профилем и оптимизациями системы"
+   },
+   {
+    "en": "The keys of the MangoHud file as boxes, grouped in sections",
+    "es": "Las claves del archivo de MangoHud como casillas, agrupadas en secciones",
+    "de": "Die Schlüssel der MangoHud-Datei als Kästchen, in Abschnitten gruppiert",
+    "fr": "Les clés du fichier de MangoHud sous forme de cases, groupées en sections",
+    "it": "Le chiavi del file di MangoHud come caselle, raggruppate in sezioni",
+    "pt": "As chaves do ficheiro do MangoHud como caixas, agrupadas em secções",
+    "ro": "Cheile fișierului MangoHud ca bifă, grupate în secțiuni",
+    "ru": "Ключи файла MangoHud в виде флажков, сгруппированные по разделам"
+   },
+   {
+    "en": "The library, with the games of the desktop menu and of Steam",
+    "es": "La biblioteca, con los juegos del menú del escritorio y de Steam",
+    "de": "Die Bibliothek mit den Spielen aus dem Desktop-Menü und aus Steam",
+    "fr": "La bibliothèque, avec les jeux du menu du bureau et de Steam",
+    "it": "La libreria, con i giochi del menu del desktop e di Steam",
+    "pt": "A biblioteca, com os jogos do menu do ambiente de trabalho e do Steam",
+    "ro": "Biblioteca, cu jocurile din meniul desktopului și din Steam",
+    "ru": "Библиотека с играми из меню рабочего стола и Steam"
+   },
+   {
+    "en": "Settings with the shortcuts, the overlay and the start with the session",
+    "es": "Ajustes con los atajos, la superposición y el inicio con la sesión",
+    "de": "Einstellungen mit Tastenkürzeln, Overlay und Start mit der Sitzung",
+    "fr": "Réglages avec les raccourcis, la superposition et le démarrage avec la session",
+    "it": "Impostazioni con le scorciatoie, la sovrapposizione e l'avvio con la sessione",
+    "pt": "Definições com os atalhos, a sobreposição e o arranque com a sessão",
+    "ro": "Setări cu scurtăturile, suprapunerea și pornirea cu sesiunea",
+    "ru": "Настройки с сочетаниями клавиш, оверлеем и запуском с сеансом"
+   }
+  ]
  },
  {
   "id": "plymouth-manager",
-  "shots": [
-   {
-    "en": "The gallery of boot screen themes, with the one in use marked",
-    "es": "La galería de temas de arranque, con el tema en uso marcado",
-    "de": "Die Galerie der Startbildschirm-Themes, das verwendete Theme ist markiert",
-    "fr": "La galerie des thèmes de démarrage, avec le thème utilisé marqué",
-    "it": "La galleria dei temi di avvio, con il tema in uso evidenziato",
-    "pt": "A galeria de temas de arranque, com o tema em uso marcado",
-    "ro": "Galeria temelor de pornire, cu tema în uz marcată",
-    "ru": "Галерея тем загрузочного экрана с отмеченной используемой темой"
-   },
-   {
-    "en": "Removing several selected themes at once",
-    "es": "Quitar varios temas seleccionados a la vez",
-    "de": "Mehrere ausgewählte Themes gleichzeitig entfernen",
-    "fr": "Suppression de plusieurs thèmes sélectionnés en une fois",
-    "it": "Rimozione di più temi selezionati in una volta",
-    "pt": "Remover vários temas selecionados de uma só vez",
-    "ro": "Eliminarea mai multor teme selectate deodată",
-    "ru": "Удаление нескольких выбранных тем одновременно"
-   },
-   {
-    "en": "A theme shown by the preview before applying it",
-    "es": "Un tema mostrado por la previsualización antes de aplicarlo",
-    "de": "Ein Theme in der Vorschau, bevor es angewendet wird",
-    "fr": "Un thème affiché par la prévisualisation avant de l'appliquer",
-    "it": "Un tema mostrato dall'anteprima prima di applicarlo",
-    "pt": "Um tema mostrado pela pré-visualização antes de o aplicar",
-    "ro": "O temă afișată de previzualizare înainte de a fi aplicată",
-    "ru": "Тема в предпросмотре перед применением"
-   }
-  ],
   "package": "soplos-plymouth-manager",
   "name": "Plymouth Manager",
   "group": "desktop",
@@ -1609,10 +1577,121 @@
      }
     ]
    }
-  }
+  },
+  "shots": [
+   {
+    "en": "The gallery of boot screen themes, with the one in use marked",
+    "es": "La galería de temas de arranque, con el tema en uso marcado",
+    "de": "Die Galerie der Startbildschirm-Themes, das verwendete Theme ist markiert",
+    "fr": "La galerie des thèmes de démarrage, avec le thème utilisé marqué",
+    "it": "La galleria dei temi di avvio, con il tema in uso evidenziato",
+    "pt": "A galeria de temas de arranque, com o tema em uso marcado",
+    "ro": "Galeria temelor de pornire, cu tema în uz marcată",
+    "ru": "Галерея тем загрузочного экрана с отмеченной используемой темой"
+   },
+   {
+    "en": "Removing several selected themes at once",
+    "es": "Quitar varios temas seleccionados a la vez",
+    "de": "Mehrere ausgewählte Themes gleichzeitig entfernen",
+    "fr": "Suppression de plusieurs thèmes sélectionnés en une fois",
+    "it": "Rimozione di più temi selezionati in una volta",
+    "pt": "Remover vários temas selecionados de uma só vez",
+    "ro": "Eliminarea mai multor teme selectate deodată",
+    "ru": "Удаление нескольких выбранных тем одновременно"
+   },
+   {
+    "en": "A theme shown by the preview before applying it",
+    "es": "Un tema mostrado por la previsualización antes de aplicarlo",
+    "de": "Ein Theme in der Vorschau, bevor es angewendet wird",
+    "fr": "Un thème affiché par la prévisualisation avant de l'appliquer",
+    "it": "Un tema mostrato dall'anteprima prima di applicarlo",
+    "pt": "Um tema mostrado pela pré-visualização antes de o aplicar",
+    "ro": "O temă afișată de previzualizare înainte de a fi aplicată",
+    "ru": "Тема в предпросмотре перед применением"
+   }
+  ]
  },
  {
   "id": "theme-manager",
+  "package": "soplos-theme-manager",
+  "name": "Theme Manager",
+  "group": "desktop",
+  "desktop": "xfce",
+  "bootloader": null,
+  "text": {
+   "en": {
+    "summary": "Desktop theme manager for Soplos Linux Tyron (Xfce)",
+    "body": [
+     {
+      "item": false,
+      "text": "Soplos Theme Manager manages the look of Soplos Linux Tyron (Xfce): complete desktop themes with their GTK theme, icons, cursor, fonts, window borders, wallpaper and panel, which can be saved, applied, exported and imported as .sth files. It also has a wallpaper browser, cards for the installed GTK themes, icon themes and cursor themes that apply with a click, an editor for the Xfce panels and for the dock, and the settings of the login screen."
+     }
+    ]
+   },
+   "es": {
+    "summary": "Gestor de temas de escritorio para Soplos Linux Tyron (Xfce)",
+    "body": [
+     {
+      "item": false,
+      "text": "El Gestor de Temas Soplos gestiona el aspecto de Soplos Linux Tyron (Xfce): temas de escritorio completos con su tema GTK, iconos, cursor, fuentes, bordes de ventana, fondo de pantalla y panel, que se pueden guardar, aplicar, exportar e importar como archivos .sth. También tiene un explorador de fondos, tarjetas para los temas GTK, de iconos y de cursores instalados que se aplican con un clic, un editor de los paneles de Xfce y del dock, y los ajustes de la pantalla de inicio de sesión."
+     }
+    ]
+   },
+   "de": {
+    "summary": "Desktop-Theme-Manager für Soplos Linux Tyron (Xfce)",
+    "body": [
+     {
+      "item": false,
+      "text": "Der Soplos Theme-Manager verwaltet das Erscheinungsbild von Soplos Linux Tyron (Xfce): vollständige Desktop-Themes mit GTK-Theme, Symbolen, Cursor, Schriften, Fensterrändern, Hintergrundbild und Panel, die als .sth-Dateien gespeichert, angewendet, exportiert und importiert werden können. Außerdem gibt es einen Hintergrundbild-Browser, Karten für die installierten GTK-, Symbol- und Cursor-Themes, die per Klick angewendet werden, einen Editor für die Xfce-Panels und das Dock sowie die Einstellungen des Anmeldebildschirms."
+     }
+    ]
+   },
+   "fr": {
+    "summary": "Gestionnaire de thèmes de bureau pour Soplos Linux Tyron (Xfce)",
+    "body": [
+     {
+      "item": false,
+      "text": "Le Gestionnaire de Thèmes Soplos gère l'apparence de Soplos Linux Tyron (Xfce) : des thèmes de bureau complets avec leur thème GTK, leurs icônes, leur curseur, leurs polices, les bordures de fenêtre, le fond d'écran et le panneau, qui peuvent être enregistrés, appliqués, exportés et importés sous forme de fichiers .sth. Il comprend aussi un navigateur de fonds d'écran, des cartes pour les thèmes GTK, d'icônes et de curseurs installés qui s'appliquent d'un clic, un éditeur des panneaux Xfce et du dock, et les réglages de l'écran de connexion."
+     }
+    ]
+   },
+   "it": {
+    "summary": "Gestore dei temi del desktop per Soplos Linux Tyron (Xfce)",
+    "body": [
+     {
+      "item": false,
+      "text": "Il Gestore Temi Soplos gestisce l'aspetto di Soplos Linux Tyron (Xfce): temi del desktop completi con il loro tema GTK, icone, cursore, font, bordi delle finestre, sfondo e pannello, che si possono salvare, applicare, esportare e importare come file .sth. Ha anche un browser di sfondi, schede per i temi GTK, di icone e di cursori installati che si applicano con un clic, un editor dei pannelli di Xfce e del dock, e le impostazioni della schermata di accesso."
+     }
+    ]
+   },
+   "pt": {
+    "summary": "Gerenciador de temas de área de trabalho para Soplos Linux Tyron (Xfce)",
+    "body": [
+     {
+      "item": false,
+      "text": "O Gerenciador de Temas Soplos gerencia a aparência do Soplos Linux Tyron (Xfce): temas de área de trabalho completos com o seu tema GTK, ícones, cursor, fontes, bordas de janela, papel de parede e painel, que podem ser guardados, aplicados, exportados e importados como ficheiros .sth. Também tem um navegador de papéis de parede, cartões para os temas GTK, de ícones e de cursores instalados que se aplicam com um clique, um editor dos painéis do Xfce e do dock, e as definições do ecrã de início de sessão."
+     }
+    ]
+   },
+   "ro": {
+    "summary": "Manager de teme desktop pentru Soplos Linux Tyron (Xfce)",
+    "body": [
+     {
+      "item": false,
+      "text": "Managerul de Teme Soplos gestionează aspectul Soplos Linux Tyron (Xfce): teme desktop complete cu tema GTK, pictogramele, cursorul, fonturile, marginile ferestrelor, fundalul și panoul, care se pot salva, aplica, exporta și importa ca fișiere .sth. Are și un browser de fundaluri, carduri pentru temele GTK, de pictograme și de cursor instalate, care se aplică cu un clic, un editor pentru panourile Xfce și pentru dock, și setările ecranului de autentificare."
+     }
+    ]
+   },
+   "ru": {
+    "summary": "Менеджер тем рабочего стола для Soplos Linux Tyron (Xfce)",
+    "body": [
+     {
+      "item": false,
+      "text": "Менеджер тем Soplos управляет внешним видом Soplos Linux Tyron (Xfce): полные темы рабочего стола с темой GTK, значками, курсором, шрифтами, рамками окон, обоями и панелью, которые можно сохранять, применять, экспортировать и импортировать в виде файлов .sth. Также есть обозреватель обоев, карточки установленных тем GTK, значков и курсоров, которые применяются щелчком, редактор панелей Xfce и дока, а также настройки экрана входа."
+     }
+    ]
+   }
+  },
   "shots": [
    {
     "en": "Themes: the complete desktop themes you have saved",
@@ -1704,221 +1783,10 @@
     "ro": "Ecran de autentificare: fundalul, temele, fontul și poziția casetei de autentificare",
     "ru": "Экран входа: фон, темы, шрифт и расположение окна входа"
    }
-  ],
-  "package": "soplos-theme-manager",
-  "name": "Theme Manager",
-  "group": "desktop",
-  "desktop": "xfce",
-  "bootloader": null,
-  "text": {
-   "en": {
-    "summary": "Desktop theme manager for Soplos Linux Tyron (Xfce)",
-    "body": [
-     {
-      "item": false,
-      "text": "Soplos Theme Manager manages the look of Soplos Linux Tyron (Xfce): complete desktop themes with their GTK theme, icons, cursor, fonts, window borders, wallpaper and panel, which can be saved, applied, exported and imported as .sth files. It also has a wallpaper browser, cards for the installed GTK themes, icon themes and cursor themes that apply with a click, an editor for the Xfce panels and for the dock, and the settings of the login screen."
-     }
-    ]
-   },
-   "es": {
-    "summary": "Gestor de temas de escritorio para Soplos Linux Tyron (Xfce)",
-    "body": [
-     {
-      "item": false,
-      "text": "El Gestor de Temas Soplos gestiona el aspecto de Soplos Linux Tyron (Xfce): temas de escritorio completos con su tema GTK, iconos, cursor, fuentes, bordes de ventana, fondo de pantalla y panel, que se pueden guardar, aplicar, exportar e importar como archivos .sth. También tiene un explorador de fondos, tarjetas para los temas GTK, de iconos y de cursores instalados que se aplican con un clic, un editor de los paneles de Xfce y del dock, y los ajustes de la pantalla de inicio de sesión."
-     }
-    ]
-   },
-   "de": {
-    "summary": "Desktop-Theme-Manager für Soplos Linux Tyron (Xfce)",
-    "body": [
-     {
-      "item": false,
-      "text": "Der Soplos Theme-Manager verwaltet das Erscheinungsbild von Soplos Linux Tyron (Xfce): vollständige Desktop-Themes mit GTK-Theme, Symbolen, Cursor, Schriften, Fensterrändern, Hintergrundbild und Panel, die als .sth-Dateien gespeichert, angewendet, exportiert und importiert werden können. Außerdem gibt es einen Hintergrundbild-Browser, Karten für die installierten GTK-, Symbol- und Cursor-Themes, die per Klick angewendet werden, einen Editor für die Xfce-Panels und das Dock sowie die Einstellungen des Anmeldebildschirms."
-     }
-    ]
-   },
-   "fr": {
-    "summary": "Gestionnaire de thèmes de bureau pour Soplos Linux Tyron (Xfce)",
-    "body": [
-     {
-      "item": false,
-      "text": "Le Gestionnaire de Thèmes Soplos gère l'apparence de Soplos Linux Tyron (Xfce) : des thèmes de bureau complets avec leur thème GTK, leurs icônes, leur curseur, leurs polices, les bordures de fenêtre, le fond d'écran et le panneau, qui peuvent être enregistrés, appliqués, exportés et importés sous forme de fichiers .sth. Il comprend aussi un navigateur de fonds d'écran, des cartes pour les thèmes GTK, d'icônes et de curseurs installés qui s'appliquent d'un clic, un éditeur des panneaux Xfce et du dock, et les réglages de l'écran de connexion."
-     }
-    ]
-   },
-   "it": {
-    "summary": "Gestore dei temi del desktop per Soplos Linux Tyron (Xfce)",
-    "body": [
-     {
-      "item": false,
-      "text": "Il Gestore Temi Soplos gestisce l'aspetto di Soplos Linux Tyron (Xfce): temi del desktop completi con il loro tema GTK, icone, cursore, font, bordi delle finestre, sfondo e pannello, che si possono salvare, applicare, esportare e importare come file .sth. Ha anche un browser di sfondi, schede per i temi GTK, di icone e di cursori installati che si applicano con un clic, un editor dei pannelli di Xfce e del dock, e le impostazioni della schermata di accesso."
-     }
-    ]
-   },
-   "pt": {
-    "summary": "Gerenciador de temas de área de trabalho para Soplos Linux Tyron (Xfce)",
-    "body": [
-     {
-      "item": false,
-      "text": "O Gerenciador de Temas Soplos gerencia a aparência do Soplos Linux Tyron (Xfce): temas de área de trabalho completos com o seu tema GTK, ícones, cursor, fontes, bordas de janela, papel de parede e painel, que podem ser guardados, aplicados, exportados e importados como ficheiros .sth. Também tem um navegador de papéis de parede, cartões para os temas GTK, de ícones e de cursores instalados que se aplicam com um clique, um editor dos painéis do Xfce e do dock, e as definições do ecrã de início de sessão."
-     }
-    ]
-   },
-   "ro": {
-    "summary": "Manager de teme desktop pentru Soplos Linux Tyron (Xfce)",
-    "body": [
-     {
-      "item": false,
-      "text": "Managerul de Teme Soplos gestionează aspectul Soplos Linux Tyron (Xfce): teme desktop complete cu tema GTK, pictogramele, cursorul, fonturile, marginile ferestrelor, fundalul și panoul, care se pot salva, aplica, exporta și importa ca fișiere .sth. Are și un browser de fundaluri, carduri pentru temele GTK, de pictograme și de cursor instalate, care se aplică cu un clic, un editor pentru panourile Xfce și pentru dock, și setările ecranului de autentificare."
-     }
-    ]
-   },
-   "ru": {
-    "summary": "Менеджер тем рабочего стола для Soplos Linux Tyron (Xfce)",
-    "body": [
-     {
-      "item": false,
-      "text": "Менеджер тем Soplos управляет внешним видом Soplos Linux Tyron (Xfce): полные темы рабочего стола с темой GTK, значками, курсором, шрифтами, рамками окон, обоями и панелью, которые можно сохранять, применять, экспортировать и импортировать в виде файлов .sth. Также есть обозреватель обоев, карточки установленных тем GTK, значков и курсоров, которые применяются щелчком, редактор панелей Xfce и дока, а также настройки экрана входа."
-     }
-    ]
-   }
-  }
+  ]
  },
  {
   "id": "look-manager",
-  "shots": [
-   {
-    "en": "The global themes of Plasma, applied with the choice of what to apply",
-    "es": "Los temas globales de Plasma, aplicados eligiendo qué aplicar",
-    "de": "Die globalen Designs von Plasma, angewendet mit der Wahl, was angewendet wird",
-    "fr": "Les thèmes globaux de Plasma, appliqués en choisissant ce qu'il faut appliquer",
-    "it": "I temi globali di Plasma, applicati scegliendo cosa applicare",
-    "pt": "Os temas globais do Plasma, aplicados escolhendo o que aplicar",
-    "ro": "Temele globale ale Plasma, aplicate alegând ce se aplică",
-    "ru": "Глобальные темы Plasma с выбором того, что применять"
-   },
-   {
-    "en": "Color schemes, drawn with their colors",
-    "es": "Esquemas de color, dibujados con sus colores",
-    "de": "Farbschemata, mit ihren Farben gezeichnet",
-    "fr": "Les jeux de couleurs, dessinés avec leurs couleurs",
-    "it": "Schemi di colore, disegnati con i loro colori",
-    "pt": "Esquemas de cores, desenhados com as suas cores",
-    "ro": "Scheme de culori, desenate cu culorile lor",
-    "ru": "Цветовые схемы, нарисованные своими цветами"
-   },
-   {
-    "en": "The style of the controls of the applications",
-    "es": "El estilo de los controles de las aplicaciones",
-    "de": "Der Stil der Bedienelemente der Anwendungen",
-    "fr": "Le style des contrôles des applications",
-    "it": "Lo stile dei controlli delle applicazioni",
-    "pt": "O estilo dos controlos das aplicações",
-    "ro": "Stilul controalelor aplicațiilor",
-    "ru": "Стиль элементов управления приложений"
-   },
-   {
-    "en": "Plasma style: the themes of the panel and the widgets",
-    "es": "Estilo de Plasma: los temas del panel y de los elementos gráficos",
-    "de": "Plasma-Stil: die Designs der Leiste und der Widgets",
-    "fr": "Style de Plasma : les thèmes du panneau et des composants graphiques",
-    "it": "Stile di Plasma: i temi del pannello e dei widget",
-    "pt": "Estilo do Plasma: os temas do painel e dos elementos gráficos",
-    "ro": "Stilul Plasma: temele panoului și ale widgeturilor",
-    "ru": "Стиль Plasma: темы панели и виджетов"
-   },
-   {
-    "en": "Window decorations",
-    "es": "Decoraciones de las ventanas",
-    "de": "Fensterdekorationen",
-    "fr": "Décorations des fenêtres",
-    "it": "Decorazioni delle finestre",
-    "pt": "Decorações das janelas",
-    "ro": "Decorațiunile ferestrelor",
-    "ru": "Оформление окон"
-   },
-   {
-    "en": "Icon themes, each with some of its icons",
-    "es": "Temas de iconos, cada uno con algunos de sus iconos",
-    "de": "Symboldesigns, jedes mit einigen seiner Symbole",
-    "fr": "Thèmes d'icônes, chacun avec quelques-unes de ses icônes",
-    "it": "Temi di icone, ognuno con alcune delle sue icone",
-    "pt": "Temas de ícones, cada um com alguns dos seus ícones",
-    "ro": "Teme de pictograme, fiecare cu câteva dintre pictogramele sale",
-    "ru": "Темы значков, каждая с несколькими своими значками"
-   },
-   {
-    "en": "Cursor themes, each with some of its cursors",
-    "es": "Temas de cursores, cada uno con algunos de sus cursores",
-    "de": "Zeigerdesigns, jedes mit einigen seiner Zeiger",
-    "fr": "Thèmes de curseurs, chacun avec quelques-uns de ses curseurs",
-    "it": "Temi di cursori, ognuno con alcuni dei suoi cursori",
-    "pt": "Temas de cursores, cada um com alguns dos seus cursores",
-    "ro": "Teme de cursoare, fiecare cu câteva dintre cursoarele sale",
-    "ru": "Темы курсоров, каждая с несколькими своими курсорами"
-   },
-   {
-    "en": "GTK themes, for GTK 3, GTK 4 and libadwaita",
-    "es": "Temas GTK, para GTK 3, GTK 4 y libadwaita",
-    "de": "GTK-Designs für GTK 3, GTK 4 und libadwaita",
-    "fr": "Thèmes GTK, pour GTK 3, GTK 4 et libadwaita",
-    "it": "Temi GTK, per GTK 3, GTK 4 e libadwaita",
-    "pt": "Temas GTK, para GTK 3, GTK 4 e libadwaita",
-    "ro": "Teme GTK, pentru GTK 3, GTK 4 și libadwaita",
-    "ru": "Темы GTK для GTK 3, GTK 4 и libadwaita"
-   },
-   {
-    "en": "System sounds",
-    "es": "Sonidos del sistema",
-    "de": "Systemklänge",
-    "fr": "Sons du système",
-    "it": "Suoni di sistema",
-    "pt": "Sons do sistema",
-    "ro": "Sunetele sistemului",
-    "ru": "Системные звуки"
-   },
-   {
-    "en": "The wallpapers of the system and of the user",
-    "es": "Los fondos de pantalla del sistema y del usuario",
-    "de": "Die Hintergrundbilder des Systems und des Benutzers",
-    "fr": "Les fonds d'écran du système et de l'utilisateur",
-    "it": "Gli sfondi del sistema e dell'utente",
-    "pt": "Os fundos de ecrã do sistema e do utilizador",
-    "ro": "Fundalurile sistemului și ale utilizatorului",
-    "ru": "Обои системы и пользователя"
-   },
-   {
-    "en": "Panel layout: the elements of the panel, its position and its size",
-    "es": "Disposición del panel: los elementos del panel, su posición y su tamaño",
-    "de": "Leistenanordnung: die Elemente der Leiste, ihre Position und ihre Größe",
-    "fr": "Disposition du panneau : ses éléments, sa position et sa taille",
-    "it": "Disposizione del pannello: i suoi elementi, la posizione e la dimensione",
-    "pt": "Disposição do painel: os seus elementos, a posição e o tamanho",
-    "ro": "Aranjarea panoului: elementele lui, poziția și dimensiunea",
-    "ru": "Компоновка панели: её элементы, положение и размер"
-   },
-   {
-    "en": "Panel layout: length, alignment, look and behavior",
-    "es": "Disposición del panel: longitud, alineación, aspecto y comportamiento",
-    "de": "Leistenanordnung: Länge, Ausrichtung, Aussehen und Verhalten",
-    "fr": "Disposition du panneau : longueur, alignement, apparence et comportement",
-    "it": "Disposizione del pannello: lunghezza, allineamento, aspetto e comportamento",
-    "pt": "Disposição do painel: comprimento, alinhamento, aspeto e comportamento",
-    "ro": "Aranjarea panoului: lungime, aliniere, aspect și comportament",
-    "ru": "Компоновка панели: длина, выравнивание, вид и поведение"
-   },
-   {
-    "en": "Window behavior: focus, placement and snapping",
-    "es": "Comportamiento de las ventanas: foco, colocación y ajuste",
-    "de": "Fensterverhalten: Fokus, Platzierung und Einrasten",
-    "fr": "Comportement des fenêtres : focus, placement et magnétisme",
-    "it": "Comportamento delle finestre: focus, posizionamento e aggancio",
-    "pt": "Comportamento das janelas: foco, posicionamento e encaixe",
-    "ro": "Comportamentul ferestrelor: focalizare, plasare și aliniere",
-    "ru": "Поведение окон: фокус, размещение и привязка"
-   }
-  ],
   "package": "soplos-look-manager",
   "name": "Look Manager",
   "group": "desktop",
@@ -2157,42 +2025,142 @@
      }
     ]
    }
-  }
+  },
+  "shots": [
+   {
+    "en": "The global themes of Plasma, applied with the choice of what to apply",
+    "es": "Los temas globales de Plasma, aplicados eligiendo qué aplicar",
+    "de": "Die globalen Designs von Plasma, angewendet mit der Wahl, was angewendet wird",
+    "fr": "Les thèmes globaux de Plasma, appliqués en choisissant ce qu'il faut appliquer",
+    "it": "I temi globali di Plasma, applicati scegliendo cosa applicare",
+    "pt": "Os temas globais do Plasma, aplicados escolhendo o que aplicar",
+    "ro": "Temele globale ale Plasma, aplicate alegând ce se aplică",
+    "ru": "Глобальные темы Plasma с выбором того, что применять"
+   },
+   {
+    "en": "Color schemes, drawn with their colors",
+    "es": "Esquemas de color, dibujados con sus colores",
+    "de": "Farbschemata, mit ihren Farben gezeichnet",
+    "fr": "Les jeux de couleurs, dessinés avec leurs couleurs",
+    "it": "Schemi di colore, disegnati con i loro colori",
+    "pt": "Esquemas de cores, desenhados com as suas cores",
+    "ro": "Scheme de culori, desenate cu culorile lor",
+    "ru": "Цветовые схемы, нарисованные своими цветами"
+   },
+   {
+    "en": "The style of the controls of the applications",
+    "es": "El estilo de los controles de las aplicaciones",
+    "de": "Der Stil der Bedienelemente der Anwendungen",
+    "fr": "Le style des contrôles des applications",
+    "it": "Lo stile dei controlli delle applicazioni",
+    "pt": "O estilo dos controlos das aplicações",
+    "ro": "Stilul controalelor aplicațiilor",
+    "ru": "Стиль элементов управления приложений"
+   },
+   {
+    "en": "Plasma style: the themes of the panel and the widgets",
+    "es": "Estilo de Plasma: los temas del panel y de los elementos gráficos",
+    "de": "Plasma-Stil: die Designs der Leiste und der Widgets",
+    "fr": "Style de Plasma : les thèmes du panneau et des composants graphiques",
+    "it": "Stile di Plasma: i temi del pannello e dei widget",
+    "pt": "Estilo do Plasma: os temas do painel e dos elementos gráficos",
+    "ro": "Stilul Plasma: temele panoului și ale widgeturilor",
+    "ru": "Стиль Plasma: темы панели и виджетов"
+   },
+   {
+    "en": "Window decorations",
+    "es": "Decoraciones de las ventanas",
+    "de": "Fensterdekorationen",
+    "fr": "Décorations des fenêtres",
+    "it": "Decorazioni delle finestre",
+    "pt": "Decorações das janelas",
+    "ro": "Decorațiunile ferestrelor",
+    "ru": "Оформление окон"
+   },
+   {
+    "en": "Icon themes, each with some of its icons",
+    "es": "Temas de iconos, cada uno con algunos de sus iconos",
+    "de": "Symboldesigns, jedes mit einigen seiner Symbole",
+    "fr": "Thèmes d'icônes, chacun avec quelques-unes de ses icônes",
+    "it": "Temi di icone, ognuno con alcune delle sue icone",
+    "pt": "Temas de ícones, cada um com alguns dos seus ícones",
+    "ro": "Teme de pictograme, fiecare cu câteva dintre pictogramele sale",
+    "ru": "Темы значков, каждая с несколькими своими значками"
+   },
+   {
+    "en": "Cursor themes, each with some of its cursors",
+    "es": "Temas de cursores, cada uno con algunos de sus cursores",
+    "de": "Zeigerdesigns, jedes mit einigen seiner Zeiger",
+    "fr": "Thèmes de curseurs, chacun avec quelques-uns de ses curseurs",
+    "it": "Temi di cursori, ognuno con alcuni dei suoi cursori",
+    "pt": "Temas de cursores, cada um com alguns dos seus cursores",
+    "ro": "Teme de cursoare, fiecare cu câteva dintre cursoarele sale",
+    "ru": "Темы курсоров, каждая с несколькими своими курсорами"
+   },
+   {
+    "en": "GTK themes, for GTK 3, GTK 4 and libadwaita",
+    "es": "Temas GTK, para GTK 3, GTK 4 y libadwaita",
+    "de": "GTK-Designs für GTK 3, GTK 4 und libadwaita",
+    "fr": "Thèmes GTK, pour GTK 3, GTK 4 et libadwaita",
+    "it": "Temi GTK, per GTK 3, GTK 4 e libadwaita",
+    "pt": "Temas GTK, para GTK 3, GTK 4 e libadwaita",
+    "ro": "Teme GTK, pentru GTK 3, GTK 4 și libadwaita",
+    "ru": "Темы GTK для GTK 3, GTK 4 и libadwaita"
+   },
+   {
+    "en": "System sounds",
+    "es": "Sonidos del sistema",
+    "de": "Systemklänge",
+    "fr": "Sons du système",
+    "it": "Suoni di sistema",
+    "pt": "Sons do sistema",
+    "ro": "Sunetele sistemului",
+    "ru": "Системные звуки"
+   },
+   {
+    "en": "The wallpapers of the system and of the user",
+    "es": "Los fondos de pantalla del sistema y del usuario",
+    "de": "Die Hintergrundbilder des Systems und des Benutzers",
+    "fr": "Les fonds d'écran du système et de l'utilisateur",
+    "it": "Gli sfondi del sistema e dell'utente",
+    "pt": "Os fundos de ecrã do sistema e do utilizador",
+    "ro": "Fundalurile sistemului și ale utilizatorului",
+    "ru": "Обои системы и пользователя"
+   },
+   {
+    "en": "Panel layout: the elements of the panel, its position and its size",
+    "es": "Disposición del panel: los elementos del panel, su posición y su tamaño",
+    "de": "Leistenanordnung: die Elemente der Leiste, ihre Position und ihre Größe",
+    "fr": "Disposition du panneau : ses éléments, sa position et sa taille",
+    "it": "Disposizione del pannello: i suoi elementi, la posizione e la dimensione",
+    "pt": "Disposição do painel: os seus elementos, a posição e o tamanho",
+    "ro": "Aranjarea panoului: elementele lui, poziția și dimensiunea",
+    "ru": "Компоновка панели: её элементы, положение и размер"
+   },
+   {
+    "en": "Panel layout: length, alignment, look and behavior",
+    "es": "Disposición del panel: longitud, alineación, aspecto y comportamiento",
+    "de": "Leistenanordnung: Länge, Ausrichtung, Aussehen und Verhalten",
+    "fr": "Disposition du panneau : longueur, alignement, apparence et comportement",
+    "it": "Disposizione del pannello: lunghezza, allineamento, aspetto e comportamento",
+    "pt": "Disposição do painel: comprimento, alinhamento, aspeto e comportamento",
+    "ro": "Aranjarea panoului: lungime, aliniere, aspect și comportament",
+    "ru": "Компоновка панели: длина, выравнивание, вид и поведение"
+   },
+   {
+    "en": "Window behavior: focus, placement and snapping",
+    "es": "Comportamiento de las ventanas: foco, colocación y ajuste",
+    "de": "Fensterverhalten: Fokus, Platzierung und Einrasten",
+    "fr": "Comportement des fenêtres : focus, placement et magnétisme",
+    "it": "Comportamento delle finestre: focus, posizionamento e aggancio",
+    "pt": "Comportamento das janelas: foco, posicionamento e encaixe",
+    "ro": "Comportamentul ferestrelor: focalizare, plasare și aliniere",
+    "ru": "Поведение окон: фокус, размещение и привязка"
+   }
+  ]
  },
  {
   "id": "layout-switcher",
-  "shots": [
-   {
-    "en": "The four layouts, one chosen, with Apply and Reload Desktop",
-    "es": "Los cuatro diseños, uno elegido, con Aplicar y Recargar escritorio",
-    "de": "Die vier Layouts, eines ausgewählt, mit Anwenden und Desktop neu laden",
-    "fr": "Les quatre dispositions, une choisie, avec Appliquer et Recharger le bureau",
-    "it": "I quattro layout, uno scelto, con Applica e Ricarica desktop",
-    "pt": "Os quatro desenhos, um escolhido, com Aplicar e Recarregar ambiente de trabalho",
-    "ro": "Cele patru aspecte, unul ales, cu Aplică și Reîncarcă desktopul",
-    "ru": "Четыре раскладки, одна выбрана, с кнопками Применить и Перезагрузить рабочий стол"
-   },
-   {
-    "en": "Settings: the switches and the tools of the desktop",
-    "es": "Ajustes: los interruptores y las herramientas del escritorio",
-    "de": "Einstellungen: die Schalter und die Werkzeuge des Desktops",
-    "fr": "Paramètres : les interrupteurs et les outils du bureau",
-    "it": "Impostazioni: gli interruttori e gli strumenti del desktop",
-    "pt": "Definições: os interruptores e as ferramentas do ambiente de trabalho",
-    "ro": "Setări: comutatoarele și instrumentele desktopului",
-    "ru": "Настройки: переключатели и инструменты рабочего стола"
-   },
-   {
-    "en": "Saving the desktop as it is now as a layout of your own",
-    "es": "Guardar el escritorio tal como está ahora como un diseño propio",
-    "de": "Den Desktop, wie er jetzt ist, als eigenes Layout speichern",
-    "fr": "Enregistrer le bureau tel qu'il est maintenant comme disposition personnelle",
-    "it": "Salvare il desktop com'è ora come layout personale",
-    "pt": "Guardar o ambiente de trabalho como está agora como um desenho próprio",
-    "ro": "Salvarea desktopului așa cum este acum ca aspect propriu",
-    "ru": "Сохранение рабочего стола в его текущем виде как собственной раскладки"
-   }
-  ],
   "package": "soplos-layout-switcher",
   "name": "Layout Switcher",
   "group": "desktop",
@@ -2367,82 +2335,42 @@
      }
     ]
    }
-  }
+  },
+  "shots": [
+   {
+    "en": "The four layouts, one chosen, with Apply and Reload Desktop",
+    "es": "Los cuatro diseños, uno elegido, con Aplicar y Recargar escritorio",
+    "de": "Die vier Layouts, eines ausgewählt, mit Anwenden und Desktop neu laden",
+    "fr": "Les quatre dispositions, une choisie, avec Appliquer et Recharger le bureau",
+    "it": "I quattro layout, uno scelto, con Applica e Ricarica desktop",
+    "pt": "Os quatro desenhos, um escolhido, com Aplicar e Recarregar ambiente de trabalho",
+    "ro": "Cele patru aspecte, unul ales, cu Aplică și Reîncarcă desktopul",
+    "ru": "Четыре раскладки, одна выбрана, с кнопками Применить и Перезагрузить рабочий стол"
+   },
+   {
+    "en": "Settings: the switches and the tools of the desktop",
+    "es": "Ajustes: los interruptores y las herramientas del escritorio",
+    "de": "Einstellungen: die Schalter und die Werkzeuge des Desktops",
+    "fr": "Paramètres : les interrupteurs et les outils du bureau",
+    "it": "Impostazioni: gli interruttori e gli strumenti del desktop",
+    "pt": "Definições: os interruptores e as ferramentas do ambiente de trabalho",
+    "ro": "Setări: comutatoarele și instrumentele desktopului",
+    "ru": "Настройки: переключатели и инструменты рабочего стола"
+   },
+   {
+    "en": "Saving the desktop as it is now as a layout of your own",
+    "es": "Guardar el escritorio tal como está ahora como un diseño propio",
+    "de": "Den Desktop, wie er jetzt ist, als eigenes Layout speichern",
+    "fr": "Enregistrer le bureau tel qu'il est maintenant comme disposition personnelle",
+    "it": "Salvare il desktop com'è ora come layout personale",
+    "pt": "Guardar o ambiente de trabalho como está agora como um desenho próprio",
+    "ro": "Salvarea desktopului așa cum este acum ca aspect propriu",
+    "ru": "Сохранение рабочего стола в его текущем виде как собственной раскладки"
+   }
+  ]
  },
  {
   "id": "grub-editor",
-  "shots": [
-   {
-    "en": "General settings: boot mode, timeout, resolution and kernel video mode",
-    "es": "Ajustes generales: modo de arranque por defecto, tiempo de espera, resolución de pantalla y modo de vídeo del kernel",
-    "de": "Allgemeine Einstellungen: Standard-Startmodus, Wartezeit, Bildschirmauflösung und Videomodus des Kernels",
-    "fr": "Réglages généraux : mode de démarrage par défaut, délai, résolution de l'écran et mode vidéo du noyau",
-    "it": "Impostazioni generali: modalità di avvio predefinita, timeout, risoluzione dello schermo e modalità video del kernel",
-    "pt": "Definições gerais: modo de arranque por defeito, tempo de espera, resolução do ecrã e modo de vídeo do kernel",
-    "ro": "Setări generale: modul implicit de pornire, timpul de așteptare, rezoluția ecranului și modul video al kernelului",
-    "ru": "Общие настройки: режим загрузки по умолчанию, время ожидания, разрешение экрана и видеорежим ядра"
-   },
-   {
-    "en": "General settings: menu options and kernel parameters",
-    "es": "Ajustes generales: opciones del menú y parámetros del kernel",
-    "de": "Allgemeine Einstellungen: Menüoptionen und Kernel-Parameter",
-    "fr": "Réglages généraux : options du menu et paramètres du noyau",
-    "it": "Impostazioni generali: opzioni del menu e parametri del kernel",
-    "pt": "Definições gerais: opções do menu e parâmetros do kernel",
-    "ro": "Setări generale: opțiunile meniului și parametrii kernelului",
-    "ru": "Общие настройки: параметры меню и параметры ядра"
-   },
-   {
-    "en": "Boot entries: kernels, memtest and firmware, with a switch for each one that can be changed",
-    "es": "Entradas de arranque: kernels, memtest y firmware, con un interruptor en cada una que se puede cambiar",
-    "de": "Booteinträge: Kernel, Memtest und Firmware, mit einem Schalter für jeden änderbaren Eintrag",
-    "fr": "Entrées de démarrage : noyaux, memtest et micrologiciel, avec un interrupteur pour chacune de celles qui sont modifiables",
-    "it": "Voci di avvio: kernel, memtest e firmware, con un interruttore per ognuna di quelle modificabili",
-    "pt": "Entradas de arranque: kernels, memtest e firmware, com um interruptor em cada uma que pode ser alterada",
-    "ro": "Intrări de boot: kerneluri, memtest și firmware, cu un comutator la fiecare care poate fi modificată",
-    "ru": "Пункты загрузки: ядра, memtest и прошивка, с переключателем у каждого изменяемого пункта"
-   },
-   {
-    "en": "Appearance: the installed themes, with the one in use marked",
-    "es": "Apariencia: los temas instalados, con el que está en uso marcado",
-    "de": "Erscheinungsbild: die installierten Themen, das verwendete ist markiert",
-    "fr": "Apparence : les thèmes installés, avec celui utilisé mis en évidence",
-    "it": "Aspetto: i temi installati, con quello in uso evidenziato",
-    "pt": "Aparência: os temas instalados, com o que está em uso assinalado",
-    "ro": "Aspect: temele instalate, cu cea folosită marcată",
-    "ru": "Внешний вид: установленные темы с отметкой используемой"
-   },
-   {
-    "en": "Appearance: how the menu will look with the chosen background and colors",
-    "es": "Apariencia: cómo quedará el menú con el fondo y los colores elegidos",
-    "de": "Erscheinungsbild: so sieht das Menü mit dem gewählten Hintergrund und den Farben aus",
-    "fr": "Apparence : aperçu du menu avec le fond et les couleurs choisis",
-    "it": "Aspetto: come apparirà il menu con lo sfondo e i colori scelti",
-    "pt": "Aparência: como ficará o menu com o fundo e as cores escolhidos",
-    "ro": "Aspect: cum va arăta meniul cu fundalul și culorile alese",
-    "ru": "Внешний вид: как будет выглядеть меню с выбранными фоном и цветами"
-   },
-   {
-    "en": "Appearance: the background image and the colors of the menu",
-    "es": "Apariencia: la imagen de fondo y los colores del menú",
-    "de": "Erscheinungsbild: Hintergrundbild und Farben des Menüs",
-    "fr": "Apparence : l'image de fond et les couleurs du menu",
-    "it": "Aspetto: l'immagine di sfondo e i colori del menu",
-    "pt": "Aparência: a imagem de fundo e as cores do menu",
-    "ro": "Aspect: imaginea de fundal și culorile meniului",
-    "ru": "Внешний вид: фоновое изображение и цвета меню"
-   },
-   {
-    "en": "Appearance: converting a font to GRUB's format and choosing the installed ones",
-    "es": "Apariencia: convertir una fuente al formato de GRUB y elegir entre las instaladas",
-    "de": "Erscheinungsbild: eine Schrift in das GRUB-Format umwandeln und installierte Schriften auswählen",
-    "fr": "Apparence : convertir une police au format de GRUB et choisir parmi celles installées",
-    "it": "Aspetto: convertire un font nel formato di GRUB e scegliere tra quelli installati",
-    "pt": "Aparência: converter um tipo de letra para o formato do GRUB e escolher entre os instalados",
-    "ro": "Aspect: convertirea unui font în formatul GRUB și alegerea celor instalate",
-    "ru": "Внешний вид: преобразование шрифта в формат GRUB и выбор установленных"
-   }
-  ],
   "package": "soplos-grub-editor",
   "name": "GRUB Editor",
   "group": "boot",
@@ -2521,62 +2449,82 @@
      }
     ]
    }
-  }
+  },
+  "shots": [
+   {
+    "en": "General settings: boot mode, timeout, resolution and kernel video mode",
+    "es": "Ajustes generales: modo de arranque por defecto, tiempo de espera, resolución de pantalla y modo de vídeo del kernel",
+    "de": "Allgemeine Einstellungen: Standard-Startmodus, Wartezeit, Bildschirmauflösung und Videomodus des Kernels",
+    "fr": "Réglages généraux : mode de démarrage par défaut, délai, résolution de l'écran et mode vidéo du noyau",
+    "it": "Impostazioni generali: modalità di avvio predefinita, timeout, risoluzione dello schermo e modalità video del kernel",
+    "pt": "Definições gerais: modo de arranque por defeito, tempo de espera, resolução do ecrã e modo de vídeo do kernel",
+    "ro": "Setări generale: modul implicit de pornire, timpul de așteptare, rezoluția ecranului și modul video al kernelului",
+    "ru": "Общие настройки: режим загрузки по умолчанию, время ожидания, разрешение экрана и видеорежим ядра"
+   },
+   {
+    "en": "General settings: menu options and kernel parameters",
+    "es": "Ajustes generales: opciones del menú y parámetros del kernel",
+    "de": "Allgemeine Einstellungen: Menüoptionen und Kernel-Parameter",
+    "fr": "Réglages généraux : options du menu et paramètres du noyau",
+    "it": "Impostazioni generali: opzioni del menu e parametri del kernel",
+    "pt": "Definições gerais: opções do menu e parâmetros do kernel",
+    "ro": "Setări generale: opțiunile meniului și parametrii kernelului",
+    "ru": "Общие настройки: параметры меню и параметры ядра"
+   },
+   {
+    "en": "Boot entries: kernels, memtest and firmware, with a switch for each one that can be changed",
+    "es": "Entradas de arranque: kernels, memtest y firmware, con un interruptor en cada una que se puede cambiar",
+    "de": "Booteinträge: Kernel, Memtest und Firmware, mit einem Schalter für jeden änderbaren Eintrag",
+    "fr": "Entrées de démarrage : noyaux, memtest et micrologiciel, avec un interrupteur pour chacune de celles qui sont modifiables",
+    "it": "Voci di avvio: kernel, memtest e firmware, con un interruttore per ognuna di quelle modificabili",
+    "pt": "Entradas de arranque: kernels, memtest e firmware, com um interruptor em cada uma que pode ser alterada",
+    "ro": "Intrări de boot: kerneluri, memtest și firmware, cu un comutator la fiecare care poate fi modificată",
+    "ru": "Пункты загрузки: ядра, memtest и прошивка, с переключателем у каждого изменяемого пункта"
+   },
+   {
+    "en": "Appearance: the installed themes, with the one in use marked",
+    "es": "Apariencia: los temas instalados, con el que está en uso marcado",
+    "de": "Erscheinungsbild: die installierten Themen, das verwendete ist markiert",
+    "fr": "Apparence : les thèmes installés, avec celui utilisé mis en évidence",
+    "it": "Aspetto: i temi installati, con quello in uso evidenziato",
+    "pt": "Aparência: os temas instalados, com o que está em uso assinalado",
+    "ro": "Aspect: temele instalate, cu cea folosită marcată",
+    "ru": "Внешний вид: установленные темы с отметкой используемой"
+   },
+   {
+    "en": "Appearance: how the menu will look with the chosen background and colors",
+    "es": "Apariencia: cómo quedará el menú con el fondo y los colores elegidos",
+    "de": "Erscheinungsbild: so sieht das Menü mit dem gewählten Hintergrund und den Farben aus",
+    "fr": "Apparence : aperçu du menu avec le fond et les couleurs choisis",
+    "it": "Aspetto: come apparirà il menu con lo sfondo e i colori scelti",
+    "pt": "Aparência: como ficará o menu com o fundo e as cores escolhidos",
+    "ro": "Aspect: cum va arăta meniul cu fundalul și culorile alese",
+    "ru": "Внешний вид: как будет выглядеть меню с выбранными фоном и цветами"
+   },
+   {
+    "en": "Appearance: the background image and the colors of the menu",
+    "es": "Apariencia: la imagen de fondo y los colores del menú",
+    "de": "Erscheinungsbild: Hintergrundbild und Farben des Menüs",
+    "fr": "Apparence : l'image de fond et les couleurs du menu",
+    "it": "Aspetto: l'immagine di sfondo e i colori del menu",
+    "pt": "Aparência: a imagem de fundo e as cores do menu",
+    "ro": "Aspect: imaginea de fundal și culorile meniului",
+    "ru": "Внешний вид: фоновое изображение и цвета меню"
+   },
+   {
+    "en": "Appearance: converting a font to GRUB's format and choosing the installed ones",
+    "es": "Apariencia: convertir una fuente al formato de GRUB y elegir entre las instaladas",
+    "de": "Erscheinungsbild: eine Schrift in das GRUB-Format umwandeln und installierte Schriften auswählen",
+    "fr": "Apparence : convertir une police au format de GRUB et choisir parmi celles installées",
+    "it": "Aspetto: convertire un font nel formato di GRUB e scegliere tra quelli installati",
+    "pt": "Aparência: converter um tipo de letra para o formato do GRUB e escolher entre os instalados",
+    "ro": "Aspect: convertirea unui font în formatul GRUB și alegerea celor instalate",
+    "ru": "Внешний вид: преобразование шрифта в формат GRUB и выбор установленных"
+   }
+  ]
  },
  {
   "id": "limine-editor",
-  "shots": [
-   {
-    "en": "General settings: default entry, timeout and menu contents",
-    "es": "Ajustes generales: entrada por defecto, tiempo de espera y contenido del menú",
-    "de": "Allgemeine Einstellungen: Standardeintrag, Wartezeit und Menüinhalt",
-    "fr": "Réglages généraux : entrée par défaut, délai et contenu du menu",
-    "it": "Impostazioni generali: voce predefinita, timeout e contenuto del menu",
-    "pt": "Definições gerais: entrada por defeito, tempo de espera e conteúdo do menu",
-    "ro": "Setări generale: intrarea implicită, timpul de așteptare și conținutul meniului",
-    "ru": "Общие настройки: запись по умолчанию, время ожидания и содержимое меню"
-   },
-   {
-    "en": "General settings: the kernel parameters",
-    "es": "Ajustes generales: los parámetros del kernel",
-    "de": "Allgemeine Einstellungen: die Kernel-Parameter",
-    "fr": "Réglages généraux : les paramètres du noyau",
-    "it": "Impostazioni generali: i parametri del kernel",
-    "pt": "Definições gerais: os parâmetros do kernel",
-    "ro": "Setări generale: parametrii kernelului",
-    "ru": "Общие настройки: параметры ядра"
-   },
-   {
-    "en": "Boot entries: the menu with its submenu, and entries of your own",
-    "es": "Entradas de arranque: el menú con su submenú y entradas propias",
-    "de": "Booteinträge: das Menü mit Untermenü und eigene Einträge",
-    "fr": "Entrées de démarrage : le menu, son sous-menu et vos entrées",
-    "it": "Voci di avvio: il menu con il sottomenu e le voci personali",
-    "pt": "Entradas de arranque: o menu com o submenu e entradas próprias",
-    "ro": "Intrări de boot: meniul cu submeniul și intrări proprii",
-    "ru": "Пункты загрузки: меню с подменю и собственные записи"
-   },
-   {
-    "en": "Appearance: how the menu will look",
-    "es": "Apariencia: cómo quedará el menú",
-    "de": "Erscheinungsbild: so sieht das Menü aus",
-    "fr": "Apparence : aperçu du menu",
-    "it": "Aspetto: come apparirà il menu",
-    "pt": "Aparência: como ficará o menu",
-    "ro": "Aspect: cum va arăta meniul",
-    "ru": "Внешний вид: как будет выглядеть меню"
-   },
-   {
-    "en": "Appearance: background image, resolution and colors",
-    "es": "Apariencia: imagen de fondo, resolución y colores",
-    "de": "Erscheinungsbild: Hintergrundbild, Auflösung und Farben",
-    "fr": "Apparence : image de fond, résolution et couleurs",
-    "it": "Aspetto: immagine di sfondo, risoluzione e colori",
-    "pt": "Aparência: imagem de fundo, resolução e cores",
-    "ro": "Aspect: imaginea de fundal, rezoluția și culorile",
-    "ru": "Внешний вид: фоновое изображение, разрешение и цвета"
-   }
-  ],
   "package": "soplos-limine-editor",
   "name": "Limine Editor",
   "group": "boot",
@@ -2655,20 +2603,17 @@
      }
     ]
    }
-  }
- },
- {
-  "id": "systemd-boot-editor",
+  },
   "shots": [
    {
-    "en": "General settings: default entry, timeout, text size and menu",
-    "es": "Ajustes generales: entrada por defecto, espera, tamaño del texto y menú",
-    "de": "Allgemeine Einstellungen: Standardeintrag, Wartezeit, Textgröße und Menü",
-    "fr": "Réglages généraux : entrée par défaut, délai, taille du texte et menu",
-    "it": "Impostazioni generali: voce predefinita, timeout, testo e menu",
-    "pt": "Definições gerais: entrada por defeito, espera, tamanho do texto e menu",
-    "ro": "Setări generale: intrarea implicită, așteptarea, textul și meniul",
-    "ru": "Общие настройки: запись по умолчанию, ожидание, размер текста и меню"
+    "en": "General settings: default entry, timeout and menu contents",
+    "es": "Ajustes generales: entrada por defecto, tiempo de espera y contenido del menú",
+    "de": "Allgemeine Einstellungen: Standardeintrag, Wartezeit und Menüinhalt",
+    "fr": "Réglages généraux : entrée par défaut, délai et contenu du menu",
+    "it": "Impostazioni generali: voce predefinita, timeout e contenuto del menu",
+    "pt": "Definições gerais: entrada por defeito, tempo de espera e conteúdo do menu",
+    "ro": "Setări generale: intrarea implicită, timpul de așteptare și conținutul meniului",
+    "ru": "Общие настройки: запись по умолчанию, время ожидания и содержимое меню"
    },
    {
     "en": "General settings: the kernel parameters",
@@ -2681,16 +2626,39 @@
     "ru": "Общие настройки: параметры ядра"
    },
    {
-    "en": "Boot entries: the installed kernels and your own entries",
-    "es": "Entradas de arranque: los kernels instalados y tus propias entradas",
-    "de": "Booteinträge: die installierten Kernel und eigene Einträge",
-    "fr": "Entrées de démarrage : les noyaux installés et vos entrées",
-    "it": "Voci di avvio: i kernel installati e le voci personali",
-    "pt": "Entradas de arranque: os kernels instalados e as tuas entradas",
-    "ro": "Intrări de boot: kernelurile instalate și intrările proprii",
-    "ru": "Пункты загрузки: установленные ядра и собственные записи"
+    "en": "Boot entries: the menu with its submenu, and entries of your own",
+    "es": "Entradas de arranque: el menú con su submenú y entradas propias",
+    "de": "Booteinträge: das Menü mit Untermenü und eigene Einträge",
+    "fr": "Entrées de démarrage : le menu, son sous-menu et vos entrées",
+    "it": "Voci di avvio: il menu con il sottomenu e le voci personali",
+    "pt": "Entradas de arranque: o menu com o submenu e entradas próprias",
+    "ro": "Intrări de boot: meniul cu submeniul și intrări proprii",
+    "ru": "Пункты загрузки: меню с подменю и собственные записи"
+   },
+   {
+    "en": "Appearance: how the menu will look",
+    "es": "Apariencia: cómo quedará el menú",
+    "de": "Erscheinungsbild: so sieht das Menü aus",
+    "fr": "Apparence : aperçu du menu",
+    "it": "Aspetto: come apparirà il menu",
+    "pt": "Aparência: como ficará o menu",
+    "ro": "Aspect: cum va arăta meniul",
+    "ru": "Внешний вид: как будет выглядеть меню"
+   },
+   {
+    "en": "Appearance: background image, resolution and colors",
+    "es": "Apariencia: imagen de fondo, resolución y colores",
+    "de": "Erscheinungsbild: Hintergrundbild, Auflösung und Farben",
+    "fr": "Apparence : image de fond, résolution et couleurs",
+    "it": "Aspetto: immagine di sfondo, risoluzione e colori",
+    "pt": "Aparência: imagem de fundo, resolução e cores",
+    "ro": "Aspect: imaginea de fundal, rezoluția și culorile",
+    "ru": "Внешний вид: фоновое изображение, разрешение и цвета"
    }
-  ],
+  ]
+ },
+ {
+  "id": "systemd-boot-editor",
   "package": "soplos-systemd-boot-editor",
   "name": "systemd-boot Editor",
   "group": "boot",
@@ -2769,11 +2737,42 @@
      }
     ]
    }
-  }
+  },
+  "shots": [
+   {
+    "en": "General settings: default entry, timeout, text size and menu",
+    "es": "Ajustes generales: entrada por defecto, espera, tamaño del texto y menú",
+    "de": "Allgemeine Einstellungen: Standardeintrag, Wartezeit, Textgröße und Menü",
+    "fr": "Réglages généraux : entrée par défaut, délai, taille du texte et menu",
+    "it": "Impostazioni generali: voce predefinita, timeout, testo e menu",
+    "pt": "Definições gerais: entrada por defeito, espera, tamanho do texto e menu",
+    "ro": "Setări generale: intrarea implicită, așteptarea, textul și meniul",
+    "ru": "Общие настройки: запись по умолчанию, ожидание, размер текста и меню"
+   },
+   {
+    "en": "General settings: the kernel parameters",
+    "es": "Ajustes generales: los parámetros del kernel",
+    "de": "Allgemeine Einstellungen: die Kernel-Parameter",
+    "fr": "Réglages généraux : les paramètres du noyau",
+    "it": "Impostazioni generali: i parametri del kernel",
+    "pt": "Definições gerais: os parâmetros do kernel",
+    "ro": "Setări generale: parametrii kernelului",
+    "ru": "Общие настройки: параметры ядра"
+   },
+   {
+    "en": "Boot entries: the installed kernels and your own entries",
+    "es": "Entradas de arranque: los kernels instalados y tus propias entradas",
+    "de": "Booteinträge: die installierten Kernel und eigene Einträge",
+    "fr": "Entrées de démarrage : les noyaux installés et vos entrées",
+    "it": "Voci di avvio: i kernel installati e le voci personali",
+    "pt": "Entradas de arranque: os kernels instalados e as tuas entradas",
+    "ro": "Intrări de boot: kernelurile instalate și intrările proprii",
+    "ru": "Пункты загрузки: установленные ядра и собственные записи"
+   }
+  ]
  },
  {
   "id": "iso-builder",
-  "shots": [],
   "package": "soplos-iso-builder",
   "name": "ISO Builder",
   "group": "dev",
@@ -2781,193 +2780,259 @@
   "bootloader": null,
   "text": {
    "en": {
-    "summary": "ISO creator for Soplos Linux",
+    "summary": "Build a live ISO of Soplos Linux",
     "body": [
      {
       "item": false,
-      "text": "A powerful and easy-to-use graphical tool for creating customized Soplos Linux ISOs."
+      "text": "Soplos ISO Builder turns a Soplos Linux installed in a virtual machine into a live ISO, step by step: it checks the system, makes the initrd of the live session, copies and cleans the system, and builds the squashfs and the ISO."
+     },
+     {
+      "item": true,
+      "text": "Checks the system and offers to fix what is missing, after a confirmation and with the commands in view"
+     },
+     {
+      "item": true,
+      "text": "Editions Boro, Tyron and Tyson built in, and new editions made from a form"
+     },
+     {
+      "item": true,
+      "text": "Interface in eight languages, with light and dark theme"
      }
     ]
    },
    "es": {
-    "summary": "Creador de ISO para Soplos Linux",
+    "summary": "Crea una ISO live de Soplos Linux",
     "body": [
      {
       "item": false,
-      "text": "Una herramienta gráfica potente y fácil de usar para crear ISOs personalizadas de Soplos Linux."
+      "text": "Soplos ISO Builder convierte un Soplos Linux instalado en una máquina virtual en una ISO live, paso a paso: comprueba el sistema, genera el initrd de la sesión live, copia y limpia el sistema y construye el squashfs y la ISO."
+     },
+     {
+      "item": true,
+      "text": "Comprueba el sistema y ofrece arreglar lo que falta, tras una confirmación y con las órdenes a la vista"
+     },
+     {
+      "item": true,
+      "text": "Ediciones Boro, Tyron y Tyson incluidas, y ediciones nuevas creadas desde un formulario"
+     },
+     {
+      "item": true,
+      "text": "Interfaz en ocho idiomas, con tema claro y oscuro"
      }
     ]
    },
    "de": {
-    "summary": "ISO-Ersteller für Soplos Linux",
+    "summary": "Eine Live-ISO von Soplos Linux erstellen",
     "body": [
      {
       "item": false,
-      "text": "Ein leistungsfähiges und benutzerfreundliches grafisches Tool zum Erstellen angepasster Soplos Linux ISOs."
+      "text": "Soplos ISO Builder macht aus einem in einer virtuellen Maschine installierten Soplos Linux Schritt für Schritt eine Live-ISO: Es prüft das System, erzeugt die Initrd der Live-Sitzung, kopiert und bereinigt das System und baut das Squashfs und die ISO."
+     },
+     {
+      "item": true,
+      "text": "Prüft das System und bietet an, Fehlendes nach Bestätigung zu beheben, mit sichtbaren Befehlen"
+     },
+     {
+      "item": true,
+      "text": "Die Editionen Boro, Tyron und Tyson sind enthalten, neue Editionen entstehen über ein Formular"
+     },
+     {
+      "item": true,
+      "text": "Oberfläche in acht Sprachen, mit hellem und dunklem Design"
      }
     ]
    },
    "fr": {
-    "summary": "Créateur d'ISO pour Soplos Linux",
+    "summary": "Créer une ISO live de Soplos Linux",
     "body": [
      {
       "item": false,
-      "text": "Un outil graphique puissant et facile à utiliser pour créer des ISO personnalisées de Soplos Linux."
+      "text": "Soplos ISO Builder transforme un Soplos Linux installé dans une machine virtuelle en une ISO live, étape par étape : il vérifie le système, crée l’initrd de la session live, copie et nettoie le système, puis construit le squashfs et l’ISO."
+     },
+     {
+      "item": true,
+      "text": "Vérifie le système et propose de corriger ce qui manque, après confirmation et avec les commandes affichées"
+     },
+     {
+      "item": true,
+      "text": "Éditions Boro, Tyron et Tyson intégrées, et nouvelles éditions créées à partir d’un formulaire"
+     },
+     {
+      "item": true,
+      "text": "Interface en huit langues, avec thème clair et sombre"
      }
     ]
    },
    "it": {
-    "summary": "Creatore di ISO per Soplos Linux",
+    "summary": "Crea un’ISO live di Soplos Linux",
     "body": [
      {
       "item": false,
-      "text": "Uno strumento grafico potente e facile da usare per creare ISO personalizzate di Soplos Linux."
+      "text": "Soplos ISO Builder trasforma un Soplos Linux installato in una macchina virtuale in un’ISO live, passo dopo passo: controlla il sistema, crea l’initrd della sessione live, copia e pulisce il sistema e costruisce lo squashfs e l’ISO."
+     },
+     {
+      "item": true,
+      "text": "Controlla il sistema e propone di correggere ciò che manca, dopo una conferma e con i comandi in vista"
+     },
+     {
+      "item": true,
+      "text": "Edizioni Boro, Tyron e Tyson incluse, e nuove edizioni create da un modulo"
+     },
+     {
+      "item": true,
+      "text": "Interfaccia in otto lingue, con tema chiaro e scuro"
      }
     ]
    },
    "pt": {
-    "summary": "Criador de ISO para Soplos Linux",
+    "summary": "Criar uma ISO live do Soplos Linux",
     "body": [
      {
       "item": false,
-      "text": "Uma ferramenta gráfica poderosa e fácil de usar para criar ISOs personalizadas do Soplos Linux."
+      "text": "O Soplos ISO Builder transforma um Soplos Linux instalado numa máquina virtual numa ISO live, passo a passo: verifica o sistema, cria o initrd da sessão live, copia e limpa o sistema e constrói o squashfs e a ISO."
+     },
+     {
+      "item": true,
+      "text": "Verifica o sistema e propõe corrigir o que falta, após confirmação e com os comandos à vista"
+     },
+     {
+      "item": true,
+      "text": "Edições Boro, Tyron e Tyson incluídas, e novas edições criadas a partir de um formulário"
+     },
+     {
+      "item": true,
+      "text": "Interface em oito idiomas, com tema claro e escuro"
      }
     ]
    },
    "ro": {
-    "summary": "Creator de ISO pentru Soplos Linux",
+    "summary": "Creează un ISO live de Soplos Linux",
     "body": [
      {
       "item": false,
-      "text": "Un instrument grafic puternic și ușor de utilizat pentru crearea de ISO-uri personalizate Soplos Linux."
+      "text": "Soplos ISO Builder transformă un Soplos Linux instalat într-o mașină virtuală într-un ISO live, pas cu pas: verifică sistemul, creează initrd-ul sesiunii live, copiază și curăță sistemul și construiește squashfs-ul și ISO-ul."
+     },
+     {
+      "item": true,
+      "text": "Verifică sistemul și propune să repare ce lipsește, după o confirmare și cu comenzile la vedere"
+     },
+     {
+      "item": true,
+      "text": "Edițiile Boro, Tyron și Tyson incluse și ediții noi create dintr-un formular"
+     },
+     {
+      "item": true,
+      "text": "Interfață în opt limbi, cu temă luminoasă și întunecată"
      }
     ]
    },
    "ru": {
-    "summary": "Создатель ISO для Soplos Linux",
+    "summary": "Сборка live-образа ISO Soplos Linux",
     "body": [
      {
       "item": false,
-      "text": "Мощный и простой в использовании графический инструмент для создания настраиваемых ISO Soplos Linux."
+      "text": "Soplos ISO Builder шаг за шагом превращает Soplos Linux, установленный в виртуальной машине, в live-образ ISO: проверяет систему, создаёт initrd live-сеанса, копирует и очищает систему, собирает squashfs и ISO."
+     },
+     {
+      "item": true,
+      "text": "Проверяет систему и предлагает исправить недостающее после подтверждения, показывая команды"
+     },
+     {
+      "item": true,
+      "text": "Встроенные редакции Boro, Tyron и Tyson и создание новых редакций через форму"
+     },
+     {
+      "item": true,
+      "text": "Интерфейс на восьми языках, светлая и тёмная темы"
      }
     ]
    }
-  }
+  },
+  "shots": [
+   {
+    "en": "The cover: what the builder needs and the way to create an edition",
+    "es": "La portada: lo que necesita el programa y el acceso para crear una edición",
+    "de": "Die Startseite: was das Programm braucht und der Weg zur eigenen Edition",
+    "fr": "La page d’accueil : ce qu’il faut au programme et l’accès à la création d’une édition",
+    "it": "La copertina: cosa serve al programma e l’accesso per creare un’edizione",
+    "pt": "A capa: o que o programa precisa e o acesso para criar uma edição",
+    "ro": "Pagina de întâmpinare: de ce are nevoie programul și accesul la crearea unei ediții",
+    "ru": "Стартовая страница: что нужно программе и переход к созданию редакции"
+   },
+   {
+    "en": "The editions, with the data and identity files of the chosen one",
+    "es": "Las ediciones, con los datos y los ficheros de identidad de la elegida",
+    "de": "Die Editionen mit den Daten und Identitätsdateien der gewählten",
+    "fr": "Les éditions, avec les données et les fichiers d’identité de celle choisie",
+    "it": "Le edizioni, con i dati e i file di identità di quella scelta",
+    "pt": "As edições, com os dados e os ficheiros de identidade da escolhida",
+    "ro": "Edițiile, cu datele și fișierele de identitate ale celei alese",
+    "ru": "Редакции с данными и файлами идентификации выбранной"
+   },
+   {
+    "en": "The details of an edition",
+    "es": "Los detalles de una edición",
+    "de": "Die Einzelheiten einer Edition",
+    "fr": "Les détails d’une édition",
+    "it": "I dettagli di un’edizione",
+    "pt": "Os detalhes de uma edição",
+    "ro": "Detaliile unei ediții",
+    "ru": "Подробности редакции"
+   },
+   {
+    "en": "Preparing the system: what has to be solved before building",
+    "es": "Preparar el sistema: lo que hay que resolver antes de construir",
+    "de": "Das System vorbereiten: was vor dem Bauen zu lösen ist",
+    "fr": "Préparer le système : ce qu’il faut régler avant de construire",
+    "it": "Preparare il sistema: cosa risolvere prima di creare",
+    "pt": "Preparar o sistema: o que é preciso resolver antes de construir",
+    "ro": "Pregătirea sistemului: ce trebuie rezolvat înainte de construire",
+    "ru": "Подготовка системы: что нужно исправить перед сборкой"
+   },
+   {
+    "en": "All the checks of the system",
+    "es": "Todas las comprobaciones del sistema",
+    "de": "Alle Prüfungen des Systems",
+    "fr": "Toutes les vérifications du système",
+    "it": "Tutti i controlli del sistema",
+    "pt": "Todas as verificações do sistema",
+    "ro": "Toate verificările sistemului",
+    "ru": "Все проверки системы"
+   },
+   {
+    "en": "Building the ISO: version, release date and stages",
+    "es": "Construir la ISO: versión, fecha de publicación y etapas",
+    "de": "Die ISO bauen: Version, Veröffentlichungsdatum und Schritte",
+    "fr": "Construire l’ISO : version, date de publication et étapes",
+    "it": "Creare l’ISO: versione, data di rilascio e fasi",
+    "pt": "Construir a ISO: versão, data de lançamento e etapas",
+    "ro": "Construirea ISO-ului: versiunea, data lansării și etapele",
+    "ru": "Сборка ISO: версия, дата выпуска и этапы"
+   },
+   {
+    "en": "The identity files and the metainfo that the ISO will carry",
+    "es": "Los ficheros de identidad y el metainfo que llevará la ISO",
+    "de": "Die Identitätsdateien und die Metainfo, die die ISO enthalten wird",
+    "fr": "Les fichiers d’identité et les métadonnées que contiendra l’ISO",
+    "it": "I file di identità e il metainfo che avrà l’ISO",
+    "pt": "Os ficheiros de identidade e o metainfo que a ISO terá",
+    "ro": "Fișierele de identitate și metainfo-ul pe care le va avea ISO-ul",
+    "ru": "Файлы идентификации и метаданные, которые получит ISO"
+   },
+   {
+    "en": "The history of the ISOs built",
+    "es": "El historial de las ISOs construidas",
+    "de": "Der Verlauf der gebauten ISOs",
+    "fr": "L’historique des ISO construites",
+    "it": "La cronologia delle ISO create",
+    "pt": "O histórico das ISOs construídas",
+    "ro": "Istoricul ISO-urilor construite",
+    "ru": "История собранных ISO"
+   }
+  ]
  },
  {
   "id": "repo-manager",
-  "shots": [
-   {
-    "en": "The repositories, each with its signing key, its packages and where it is published",
-    "es": "Los repositorios, cada uno con su clave de firma, sus paquetes y dónde se publica",
-    "de": "Die Paketquellen, jede mit ihrem Signierschlüssel, ihren Paketen und ihrem Veröffentlichungsort",
-    "fr": "Les dépôts, chacun avec sa clé de signature, ses paquets et l’endroit où il est publié",
-    "it": "I repository, ognuno con la sua chiave di firma, i suoi pacchetti e dove è pubblicato",
-    "pt": "Os repositórios, cada um com a sua chave de assinatura, os seus pacotes e onde é publicado",
-    "ro": "Depozitele, fiecare cu cheia de semnare, pachetele și locul unde este publicat",
-    "ru": "Репозитории, каждый со своим ключом подписи, пакетами и местом публикации"
-   },
-   {
-    "en": "The packages of a repository",
-    "es": "Los paquetes de un repositorio",
-    "de": "Die Pakete einer Paketquelle",
-    "fr": "Les paquets d’un dépôt",
-    "it": "I pacchetti di un repository",
-    "pt": "Os pacotes de um repositório",
-    "ro": "Pachetele unui depozit",
-    "ru": "Пакеты репозитория"
-   },
-   {
-    "en": "The review before adding: what is new and what is already there",
-    "es": "La revisión antes de añadir: lo nuevo y lo que ya estaba",
-    "de": "Die Prüfung vor dem Hinzufügen: was neu ist und was schon da ist",
-    "fr": "La révision avant l’ajout : ce qui est nouveau et ce qui existe déjà",
-    "it": "La revisione prima di aggiungere: cosa è nuovo e cosa c’è già",
-    "pt": "A revisão antes de adicionar: o que é novo e o que já existe",
-    "ro": "Examinarea înainte de adăugare: ce este nou și ce există deja",
-    "ru": "Проверка перед добавлением: что новое и что уже есть"
-   },
-   {
-    "en": "Building a package from a program, with its desktop integration",
-    "es": "Crear un paquete a partir de un programa, con su integración en el escritorio",
-    "de": "Ein Paket aus einem Programm erstellen, mit Desktop-Integration",
-    "fr": "Créer un paquet à partir d’un programme, avec son intégration au bureau",
-    "it": "Creare un pacchetto da un programma, con l’integrazione nel desktop",
-    "pt": "Criar um pacote a partir de um programa, com a integração no ambiente de trabalho",
-    "ro": "Crearea unui pachet dintr-un program, cu integrarea în desktop",
-    "ru": "Создание пакета из программы с интеграцией в рабочий стол"
-   },
-   {
-    "en": "Checking packages before they are published",
-    "es": "Comprobar paquetes antes de publicarlos",
-    "de": "Pakete vor der Veröffentlichung prüfen",
-    "fr": "Vérifier des paquets avant de les publier",
-    "it": "Verificare i pacchetti prima di pubblicarli",
-    "pt": "Verificar pacotes antes de os publicar",
-    "ro": "Verificarea pachetelor înainte de publicare",
-    "ru": "Проверка пакетов перед публикацией"
-   },
-   {
-    "en": "The proposals the team sends, to accept or reject",
-    "es": "Las propuestas que envía el equipo, para aceptarlas o rechazarlas",
-    "de": "Die Vorschläge des Teams, zum Annehmen oder Ablehnen",
-    "fr": "Les propositions envoyées par l’équipe, à accepter ou à refuser",
-    "it": "Le proposte inviate dal team, da accettare o rifiutare",
-    "pt": "As propostas enviadas pela equipa, para aceitar ou rejeitar",
-    "ro": "Propunerile trimise de echipă, de acceptat sau de respins",
-    "ru": "Предложения команды, которые можно принять или отклонить"
-   },
-   {
-    "en": "Sending packages to a repository for review",
-    "es": "Enviar paquetes a un repositorio para su revisión",
-    "de": "Pakete zur Prüfung an eine Paketquelle senden",
-    "fr": "Envoyer des paquets à un dépôt pour révision",
-    "it": "Inviare pacchetti a un repository per la revisione",
-    "pt": "Enviar pacotes para um repositório para revisão",
-    "ro": "Trimiterea pachetelor spre examinare într-un depozit",
-    "ru": "Отправка пакетов в репозиторий на проверку"
-   },
-   {
-    "en": "The destinations proposals are sent to",
-    "es": "Los destinos a los que se envían las propuestas",
-    "de": "Die Ziele, an die Vorschläge gesendet werden",
-    "fr": "Les destinations auxquelles les propositions sont envoyées",
-    "it": "Le destinazioni a cui si inviano le proposte",
-    "pt": "Os destinos para onde as propostas são enviadas",
-    "ro": "Destinațiile la care sunt trimise propunerile",
-    "ru": "Цели, куда отправляются предложения"
-   },
-   {
-    "en": "The GitHub accounts used to send proposals and to publish",
-    "es": "Las cuentas de GitHub con las que se envían propuestas y se publica",
-    "de": "Die GitHub-Konten, mit denen Vorschläge gesendet und Pakete veröffentlicht werden",
-    "fr": "Les comptes GitHub avec lesquels on envoie des propositions et on publie",
-    "it": "Gli account GitHub con cui si inviano proposte e si pubblica",
-    "pt": "As contas do GitHub com que se enviam propostas e se publica",
-    "ro": "Conturile GitHub cu care se trimit propuneri și se publică",
-    "ru": "Учётные записи GitHub, с которыми отправляются предложения и ведётся публикация"
-   },
-   {
-    "en": "The GPG keys that sign the repositories",
-    "es": "Las claves GPG que firman los repositorios",
-    "de": "Die GPG-Schlüssel, die die Paketquellen signieren",
-    "fr": "Les clés GPG qui signent les dépôts",
-    "it": "Le chiavi GPG che firmano i repository",
-    "pt": "As chaves GPG que assinam os repositórios",
-    "ro": "Cheile GPG care semnează depozitele",
-    "ru": "Ключи GPG, которыми подписаны репозитории"
-   },
-   {
-    "en": "Emptying a repository, or resetting its history",
-    "es": "Vaciar un repositorio o reiniciar su historial",
-    "de": "Eine Paketquelle leeren oder ihren Verlauf zurücksetzen",
-    "fr": "Vider un dépôt ou réinitialiser son historique",
-    "it": "Svuotare un repository o azzerarne la cronologia",
-    "pt": "Esvaziar um repositório ou reiniciar o seu histórico",
-    "ro": "Golirea unui depozit sau resetarea istoricului său",
-    "ru": "Очистка репозитория или сброс его истории"
-   }
-  ],
   "package": "soplos-repo-manager",
   "name": "Repo Manager",
   "group": "dev",
@@ -3174,102 +3239,122 @@
      }
     ]
    }
-  }
+  },
+  "shots": [
+   {
+    "en": "The repositories, each with its signing key, its packages and where it is published",
+    "es": "Los repositorios, cada uno con su clave de firma, sus paquetes y dónde se publica",
+    "de": "Die Paketquellen, jede mit ihrem Signierschlüssel, ihren Paketen und ihrem Veröffentlichungsort",
+    "fr": "Les dépôts, chacun avec sa clé de signature, ses paquets et l’endroit où il est publié",
+    "it": "I repository, ognuno con la sua chiave di firma, i suoi pacchetti e dove è pubblicato",
+    "pt": "Os repositórios, cada um com a sua chave de assinatura, os seus pacotes e onde é publicado",
+    "ro": "Depozitele, fiecare cu cheia de semnare, pachetele și locul unde este publicat",
+    "ru": "Репозитории, каждый со своим ключом подписи, пакетами и местом публикации"
+   },
+   {
+    "en": "The packages of a repository",
+    "es": "Los paquetes de un repositorio",
+    "de": "Die Pakete einer Paketquelle",
+    "fr": "Les paquets d’un dépôt",
+    "it": "I pacchetti di un repository",
+    "pt": "Os pacotes de um repositório",
+    "ro": "Pachetele unui depozit",
+    "ru": "Пакеты репозитория"
+   },
+   {
+    "en": "The review before adding: what is new and what is already there",
+    "es": "La revisión antes de añadir: lo nuevo y lo que ya estaba",
+    "de": "Die Prüfung vor dem Hinzufügen: was neu ist und was schon da ist",
+    "fr": "La révision avant l’ajout : ce qui est nouveau et ce qui existe déjà",
+    "it": "La revisione prima di aggiungere: cosa è nuovo e cosa c’è già",
+    "pt": "A revisão antes de adicionar: o que é novo e o que já existe",
+    "ro": "Examinarea înainte de adăugare: ce este nou și ce există deja",
+    "ru": "Проверка перед добавлением: что новое и что уже есть"
+   },
+   {
+    "en": "Building a package from a program, with its desktop integration",
+    "es": "Crear un paquete a partir de un programa, con su integración en el escritorio",
+    "de": "Ein Paket aus einem Programm erstellen, mit Desktop-Integration",
+    "fr": "Créer un paquet à partir d’un programme, avec son intégration au bureau",
+    "it": "Creare un pacchetto da un programma, con l’integrazione nel desktop",
+    "pt": "Criar um pacote a partir de um programa, com a integração no ambiente de trabalho",
+    "ro": "Crearea unui pachet dintr-un program, cu integrarea în desktop",
+    "ru": "Создание пакета из программы с интеграцией в рабочий стол"
+   },
+   {
+    "en": "Checking packages before they are published",
+    "es": "Comprobar paquetes antes de publicarlos",
+    "de": "Pakete vor der Veröffentlichung prüfen",
+    "fr": "Vérifier des paquets avant de les publier",
+    "it": "Verificare i pacchetti prima di pubblicarli",
+    "pt": "Verificar pacotes antes de os publicar",
+    "ro": "Verificarea pachetelor înainte de publicare",
+    "ru": "Проверка пакетов перед публикацией"
+   },
+   {
+    "en": "The proposals the team sends, to accept or reject",
+    "es": "Las propuestas que envía el equipo, para aceptarlas o rechazarlas",
+    "de": "Die Vorschläge des Teams, zum Annehmen oder Ablehnen",
+    "fr": "Les propositions envoyées par l’équipe, à accepter ou à refuser",
+    "it": "Le proposte inviate dal team, da accettare o rifiutare",
+    "pt": "As propostas enviadas pela equipa, para aceitar ou rejeitar",
+    "ro": "Propunerile trimise de echipă, de acceptat sau de respins",
+    "ru": "Предложения команды, которые можно принять или отклонить"
+   },
+   {
+    "en": "Sending packages to a repository for review",
+    "es": "Enviar paquetes a un repositorio para su revisión",
+    "de": "Pakete zur Prüfung an eine Paketquelle senden",
+    "fr": "Envoyer des paquets à un dépôt pour révision",
+    "it": "Inviare pacchetti a un repository per la revisione",
+    "pt": "Enviar pacotes para um repositório para revisão",
+    "ro": "Trimiterea pachetelor spre examinare într-un depozit",
+    "ru": "Отправка пакетов в репозиторий на проверку"
+   },
+   {
+    "en": "The destinations proposals are sent to",
+    "es": "Los destinos a los que se envían las propuestas",
+    "de": "Die Ziele, an die Vorschläge gesendet werden",
+    "fr": "Les destinations auxquelles les propositions sont envoyées",
+    "it": "Le destinazioni a cui si inviano le proposte",
+    "pt": "Os destinos para onde as propostas são enviadas",
+    "ro": "Destinațiile la care sunt trimise propunerile",
+    "ru": "Цели, куда отправляются предложения"
+   },
+   {
+    "en": "The GitHub accounts used to send proposals and to publish",
+    "es": "Las cuentas de GitHub con las que se envían propuestas y se publica",
+    "de": "Die GitHub-Konten, mit denen Vorschläge gesendet und Pakete veröffentlicht werden",
+    "fr": "Les comptes GitHub avec lesquels on envoie des propositions et on publie",
+    "it": "Gli account GitHub con cui si inviano proposte e si pubblica",
+    "pt": "As contas do GitHub com que se enviam propostas e se publica",
+    "ro": "Conturile GitHub cu care se trimit propuneri și se publică",
+    "ru": "Учётные записи GitHub, с которыми отправляются предложения и ведётся публикация"
+   },
+   {
+    "en": "The GPG keys that sign the repositories",
+    "es": "Las claves GPG que firman los repositorios",
+    "de": "Die GPG-Schlüssel, die die Paketquellen signieren",
+    "fr": "Les clés GPG qui signent les dépôts",
+    "it": "Le chiavi GPG che firmano i repository",
+    "pt": "As chaves GPG que assinam os repositórios",
+    "ro": "Cheile GPG care semnează depozitele",
+    "ru": "Ключи GPG, которыми подписаны репозитории"
+   },
+   {
+    "en": "Emptying a repository, or resetting its history",
+    "es": "Vaciar un repositorio o reiniciar su historial",
+    "de": "Eine Paketquelle leeren oder ihren Verlauf zurücksetzen",
+    "fr": "Vider un dépôt ou réinitialiser son historique",
+    "it": "Svuotare un repository o azzerarne la cronologia",
+    "pt": "Esvaziar um repositório ou reiniciar o seu histórico",
+    "ro": "Golirea unui depozit sau resetarea istoricului său",
+    "ru": "Очистка репозитория или сброс его истории"
+   }
+  ]
  },
  {
   "id": "linux-installer",
-  "shots": [
-   {
-    "en": "Welcome: the language of the installer and the requirements of the edition",
-    "es": "Bienvenida: el idioma del instalador y los requisitos de la edición",
-    "de": "Willkommen: die Sprache des Installationsprogramms und die Anforderungen der Edition",
-    "fr": "Bienvenue : la langue de l'installateur et les prérequis de l'édition",
-    "it": "Benvenuto: la lingua del programma di installazione e i requisiti dell'edizione",
-    "pt": "Boas-vindas: o idioma do instalador e os requisitos da edição",
-    "ro": "Bun venit: limba programului de instalare și cerințele ediției",
-    "ru": "Приветствие: язык установщика и требования выпуска"
-   },
-   {
-    "en": "Location: the map, the language, the formats and the keyboard",
-    "es": "Ubicación: el mapa, el idioma, los formatos y el teclado",
-    "de": "Ort: die Karte, die Sprache, die Formate und die Tastatur",
-    "fr": "Emplacement : la carte, la langue, les formats et le clavier",
-    "it": "Posizione: la mappa, la lingua, i formati e la tastiera",
-    "pt": "Localização: o mapa, o idioma, os formatos e o teclado",
-    "ro": "Locație: harta, limba, formatele și tastatura",
-    "ru": "Местоположение: карта, язык, форматы и клавиатура"
-   },
-   {
-    "en": "Boot loader: GRUB, systemd-boot or Limine",
-    "es": "Cargador de arranque: GRUB, systemd-boot o Limine",
-    "de": "Bootloader: GRUB, systemd-boot oder Limine",
-    "fr": "Chargeur d'amorçage : GRUB, systemd-boot ou Limine",
-    "it": "Caricatore di avvio: GRUB, systemd-boot o Limine",
-    "pt": "Carregador de arranque: GRUB, systemd-boot ou Limine",
-    "ro": "Bootloader: GRUB, systemd-boot sau Limine",
-    "ru": "Загрузчик: GRUB, systemd-boot или Limine"
-   },
-   {
-    "en": "Kernel: the kind of installation and the Soplos kernel for the processor",
-    "es": "Kernel: el tipo de instalación y el kernel Soplos para el procesador",
-    "de": "Kernel: die Art der Installation und der Soplos-Kernel für den Prozessor",
-    "fr": "Noyau : le type d'installation et le noyau Soplos pour le processeur",
-    "it": "Kernel: il tipo di installazione e il kernel Soplos per il processore",
-    "pt": "Kernel: o tipo de instalação e o kernel Soplos para o processador",
-    "ro": "Kernel: tipul de instalare și kernelul Soplos pentru procesor",
-    "ru": "Ядро: тип установки и ядро Soplos для процессора"
-   },
-   {
-    "en": "Disk: the disk as it will be, before anything is touched",
-    "es": "Disco: el disco tal como quedará, antes de tocar nada",
-    "de": "Datenträger: der Datenträger, wie er sein wird, bevor etwas angefasst wird",
-    "fr": "Disque : le disque tel qu'il sera, avant de toucher à quoi que ce soit",
-    "it": "Disco: il disco come sarà, prima di toccare qualsiasi cosa",
-    "pt": "Disco: o disco tal como ficará, antes de tocar em nada",
-    "ro": "Disc: discul așa cum va fi, înainte de a atinge ceva",
-    "ru": "Диск: диск таким, каким он будет, прежде чем что-то трогать"
-   },
-   {
-    "en": "User: the account, the computer name and the passwords",
-    "es": "Usuario: la cuenta, el nombre del equipo y las contraseñas",
-    "de": "Benutzer: das Konto, der Computername und die Passwörter",
-    "fr": "Utilisateur : le compte, le nom de l'ordinateur et les mots de passe",
-    "it": "Utente: l'account, il nome del computer e le password",
-    "pt": "Utilizador: a conta, o nome do computador e as palavras-passe",
-    "ro": "Utilizator: contul, numele calculatorului și parolele",
-    "ru": "Пользователь: учётная запись, имя компьютера и пароли"
-   },
-   {
-    "en": "Summary: everything chosen, and what will be done to the disk",
-    "es": "Resumen: todo lo elegido y lo que se hará con el disco",
-    "de": "Zusammenfassung: alles Gewählte und was mit dem Datenträger geschieht",
-    "fr": "Résumé : tout ce qui a été choisi et ce qui sera fait du disque",
-    "it": "Riepilogo: tutto ciò che è stato scelto e cosa sarà fatto al disco",
-    "pt": "Resumo: tudo o que foi escolhido e o que será feito no disco",
-    "ro": "Rezumat: tot ce s-a ales și ce se va face cu discul",
-    "ru": "Сводка: всё выбранное и что будет сделано с диском"
-   },
-   {
-    "en": "Installation: the presentation of the three editions",
-    "es": "Instalación: la presentación de las tres ediciones",
-    "de": "Installation: die Vorstellung der drei Editionen",
-    "fr": "Installation : la présentation des trois éditions",
-    "it": "Installazione: la presentazione delle tre edizioni",
-    "pt": "Instalação: a apresentação das três edições",
-    "ro": "Instalare: prezentarea celor trei ediții",
-    "ru": "Установка: представление трёх выпусков"
-   },
-   {
-    "en": "Finished: install done, and the computer can restart",
-    "es": "Terminado: instalación hecha, y el equipo puede reiniciar",
-    "de": "Fertig: Installation abgeschlossen, und der Rechner kann neu starten",
-    "fr": "Terminé : installation terminée, et l'ordinateur peut redémarrer",
-    "it": "Finito: installazione fatta, e il computer può riavviarsi",
-    "pt": "Concluído: instalação feita, e o computador pode reiniciar",
-    "ro": "Terminat: instalarea e gata, iar calculatorul poate reporni",
-    "ru": "Готово: установка завершена, компьютер может перезагрузиться"
-   }
-  ],
   "package": "soplos-linux-installer",
   "name": "Linux Installer",
   "group": "live",
@@ -3636,92 +3721,102 @@
      }
     ]
    }
-  }
+  },
+  "shots": [
+   {
+    "en": "Welcome: the language of the installer and the requirements of the edition",
+    "es": "Bienvenida: el idioma del instalador y los requisitos de la edición",
+    "de": "Willkommen: die Sprache des Installationsprogramms und die Anforderungen der Edition",
+    "fr": "Bienvenue : la langue de l'installateur et les prérequis de l'édition",
+    "it": "Benvenuto: la lingua del programma di installazione e i requisiti dell'edizione",
+    "pt": "Boas-vindas: o idioma do instalador e os requisitos da edição",
+    "ro": "Bun venit: limba programului de instalare și cerințele ediției",
+    "ru": "Приветствие: язык установщика и требования выпуска"
+   },
+   {
+    "en": "Location: the map, the language, the formats and the keyboard",
+    "es": "Ubicación: el mapa, el idioma, los formatos y el teclado",
+    "de": "Ort: die Karte, die Sprache, die Formate und die Tastatur",
+    "fr": "Emplacement : la carte, la langue, les formats et le clavier",
+    "it": "Posizione: la mappa, la lingua, i formati e la tastiera",
+    "pt": "Localização: o mapa, o idioma, os formatos e o teclado",
+    "ro": "Locație: harta, limba, formatele și tastatura",
+    "ru": "Местоположение: карта, язык, форматы и клавиатура"
+   },
+   {
+    "en": "Boot loader: GRUB, systemd-boot or Limine",
+    "es": "Cargador de arranque: GRUB, systemd-boot o Limine",
+    "de": "Bootloader: GRUB, systemd-boot oder Limine",
+    "fr": "Chargeur d'amorçage : GRUB, systemd-boot ou Limine",
+    "it": "Caricatore di avvio: GRUB, systemd-boot o Limine",
+    "pt": "Carregador de arranque: GRUB, systemd-boot ou Limine",
+    "ro": "Bootloader: GRUB, systemd-boot sau Limine",
+    "ru": "Загрузчик: GRUB, systemd-boot или Limine"
+   },
+   {
+    "en": "Kernel: the kind of installation and the Soplos kernel for the processor",
+    "es": "Kernel: el tipo de instalación y el kernel Soplos para el procesador",
+    "de": "Kernel: die Art der Installation und der Soplos-Kernel für den Prozessor",
+    "fr": "Noyau : le type d'installation et le noyau Soplos pour le processeur",
+    "it": "Kernel: il tipo di installazione e il kernel Soplos per il processore",
+    "pt": "Kernel: o tipo de instalação e o kernel Soplos para o processador",
+    "ro": "Kernel: tipul de instalare și kernelul Soplos pentru procesor",
+    "ru": "Ядро: тип установки и ядро Soplos для процессора"
+   },
+   {
+    "en": "Disk: the disk as it will be, before anything is touched",
+    "es": "Disco: el disco tal como quedará, antes de tocar nada",
+    "de": "Datenträger: der Datenträger, wie er sein wird, bevor etwas angefasst wird",
+    "fr": "Disque : le disque tel qu'il sera, avant de toucher à quoi que ce soit",
+    "it": "Disco: il disco come sarà, prima di toccare qualsiasi cosa",
+    "pt": "Disco: o disco tal como ficará, antes de tocar em nada",
+    "ro": "Disc: discul așa cum va fi, înainte de a atinge ceva",
+    "ru": "Диск: диск таким, каким он будет, прежде чем что-то трогать"
+   },
+   {
+    "en": "User: the account, the computer name and the passwords",
+    "es": "Usuario: la cuenta, el nombre del equipo y las contraseñas",
+    "de": "Benutzer: das Konto, der Computername und die Passwörter",
+    "fr": "Utilisateur : le compte, le nom de l'ordinateur et les mots de passe",
+    "it": "Utente: l'account, il nome del computer e le password",
+    "pt": "Utilizador: a conta, o nome do computador e as palavras-passe",
+    "ro": "Utilizator: contul, numele calculatorului și parolele",
+    "ru": "Пользователь: учётная запись, имя компьютера и пароли"
+   },
+   {
+    "en": "Summary: everything chosen, and what will be done to the disk",
+    "es": "Resumen: todo lo elegido y lo que se hará con el disco",
+    "de": "Zusammenfassung: alles Gewählte und was mit dem Datenträger geschieht",
+    "fr": "Résumé : tout ce qui a été choisi et ce qui sera fait du disque",
+    "it": "Riepilogo: tutto ciò che è stato scelto e cosa sarà fatto al disco",
+    "pt": "Resumo: tudo o que foi escolhido e o que será feito no disco",
+    "ro": "Rezumat: tot ce s-a ales și ce se va face cu discul",
+    "ru": "Сводка: всё выбранное и что будет сделано с диском"
+   },
+   {
+    "en": "Installation: the presentation of the three editions",
+    "es": "Instalación: la presentación de las tres ediciones",
+    "de": "Installation: die Vorstellung der drei Editionen",
+    "fr": "Installation : la présentation des trois éditions",
+    "it": "Installazione: la presentazione delle tre edizioni",
+    "pt": "Instalação: a apresentação das três edições",
+    "ro": "Instalare: prezentarea celor trei ediții",
+    "ru": "Установка: представление трёх выпусков"
+   },
+   {
+    "en": "Finished: install done, and the computer can restart",
+    "es": "Terminado: instalación hecha, y el equipo puede reiniciar",
+    "de": "Fertig: Installation abgeschlossen, und der Rechner kann neu starten",
+    "fr": "Terminé : installation terminée, et l'ordinateur peut redémarrer",
+    "it": "Finito: installazione fatta, e il computer può riavviarsi",
+    "pt": "Concluído: instalação feita, e o computador pode reiniciar",
+    "ro": "Terminat: instalarea e gata, iar calculatorul poate reporni",
+    "ru": "Готово: установка завершена, компьютер может перезагрузиться"
+   }
+  ]
  },
  {
   "id": "welcome-live",
-  "shots": [
-   {
-    "en": "Home: the edition, the hardware and the three things you can do",
-    "es": "Inicio: la edición, el hardware y las tres cosas que puedes hacer",
-    "de": "Start: die Edition, die Hardware und die drei Dinge, die du tun kannst",
-    "fr": "Accueil : l'édition, le matériel et les trois choses que vous pouvez faire",
-    "it": "Home: l'edizione, l'hardware e le tre cose che puoi fare",
-    "pt": "Início: a edição, o hardware e as três coisas que pode fazer",
-    "ro": "Acasă: ediția, hardware-ul și cele trei lucruri pe care le poți face",
-    "ru": "Главная: выпуск, оборудование и три действия на выбор"
-   },
-   {
-    "en": "Language and keyboard: the language, the region and the layout of the session",
-    "es": "Idioma y teclado: el idioma, la región y la distribución de la sesión",
-    "de": "Sprache und Tastatur: die Sprache, die Region und das Layout der Sitzung",
-    "fr": "Langue et clavier : la langue, la région et la disposition de la session",
-    "it": "Lingua e tastiera: la lingua, la regione e la disposizione della sessione",
-    "pt": "Idioma e teclado: o idioma, a região e a disposição da sessão",
-    "ro": "Limbă și tastatură: limba, regiunea și aranjarea sesiunii",
-    "ru": "Язык и клавиатура: язык, регион и раскладка сессии"
-   },
-   {
-    "en": "Install: what to check before starting the installer",
-    "es": "Instalar: qué comprobar antes de iniciar el instalador",
-    "de": "Installieren: was vor dem Start des Installationsprogramms zu prüfen ist",
-    "fr": "Installer : ce qu'il faut vérifier avant de lancer l'installateur",
-    "it": "Installa: cosa controllare prima di avviare il programma di installazione",
-    "pt": "Instalar: o que verificar antes de iniciar o instalador",
-    "ro": "Instalare: ce să verifici înainte de a porni programul de instalare",
-    "ru": "Установка: что проверить перед запуском установщика"
-   },
-   {
-    "en": "Rescue: say what happened, in plain words",
-    "es": "Rescate: di qué ha pasado, con palabras normales",
-    "de": "Rettung: sag, was passiert ist, in einfachen Worten",
-    "fr": "Secours : dites ce qui s'est passé, avec des mots simples",
-    "it": "Ripristino: di' cosa è successo, con parole semplici",
-    "pt": "Resgate: diga o que aconteceu, em palavras simples",
-    "ro": "Salvare: spune ce s-a întâmplat, în cuvinte simple",
-    "ru": "Восстановление: опишите, что случилось, простыми словами"
-   },
-   {
-    "en": "Rescue: the installed system found by itself",
-    "es": "Rescate: el sistema instalado encontrado por sí solo",
-    "de": "Rettung: das installierte System selbst gefunden",
-    "fr": "Secours : le système installé trouvé tout seul",
-    "it": "Ripristino: il sistema installato trovato da solo",
-    "pt": "Resgate: o sistema instalado encontrado sozinho",
-    "ro": "Salvare: sistemul instalat găsit singur",
-    "ru": "Восстановление: установленная система найдена сама"
-   },
-   {
-    "en": "Rescue: the repair, step by step",
-    "es": "Rescate: la reparación, paso a paso",
-    "de": "Rettung: die Reparatur, Schritt für Schritt",
-    "fr": "Secours : la réparation, étape par étape",
-    "it": "Ripristino: la riparazione, passo dopo passo",
-    "pt": "Resgate: a reparação, passo a passo",
-    "ro": "Salvare: repararea, pas cu pas",
-    "ru": "Восстановление: починка шаг за шагом"
-   },
-   {
-    "en": "Rescue: done, and the computer can start again",
-    "es": "Rescate: listo, y el equipo puede arrancar de nuevo",
-    "de": "Rettung: fertig, und der Rechner kann wieder starten",
-    "fr": "Secours : terminé, et l'ordinateur peut redémarrer",
-    "it": "Ripristino: fatto, e il computer può riavviarsi",
-    "pt": "Resgate: concluído, e o computador pode arrancar de novo",
-    "ro": "Salvare: gata, iar calculatorul poate porni din nou",
-    "ru": "Восстановление: готово, компьютер снова загрузится"
-   },
-   {
-    "en": "Tools: GParted, the hardware, the screen resolution and NumLock",
-    "es": "Herramientas: GParted, el hardware, la resolución de pantalla y NumLock",
-    "de": "Werkzeuge: GParted, die Hardware, die Bildschirmauflösung und NumLock",
-    "fr": "Outils : GParted, le matériel, la résolution de l'écran et NumLock",
-    "it": "Strumenti: GParted, l'hardware, la risoluzione dello schermo e NumLock",
-    "pt": "Ferramentas: GParted, o hardware, a resolução do ecrã e NumLock",
-    "ro": "Instrumente: GParted, hardware-ul, rezoluția ecranului și NumLock",
-    "ru": "Инструменты: GParted, оборудование, разрешение экрана и NumLock"
-   }
-  ],
   "package": "soplos-welcome-live",
   "name": "Welcome Live",
   "group": "live",
@@ -3960,6 +4055,88 @@
      }
     ]
    }
-  }
+  },
+  "shots": [
+   {
+    "en": "Home: the edition, the hardware and the three things you can do",
+    "es": "Inicio: la edición, el hardware y las tres cosas que puedes hacer",
+    "de": "Start: die Edition, die Hardware und die drei Dinge, die du tun kannst",
+    "fr": "Accueil : l'édition, le matériel et les trois choses que vous pouvez faire",
+    "it": "Home: l'edizione, l'hardware e le tre cose che puoi fare",
+    "pt": "Início: a edição, o hardware e as três coisas que pode fazer",
+    "ro": "Acasă: ediția, hardware-ul și cele trei lucruri pe care le poți face",
+    "ru": "Главная: выпуск, оборудование и три действия на выбор"
+   },
+   {
+    "en": "Language and keyboard: the language, the region and the layout of the session",
+    "es": "Idioma y teclado: el idioma, la región y la distribución de la sesión",
+    "de": "Sprache und Tastatur: die Sprache, die Region und das Layout der Sitzung",
+    "fr": "Langue et clavier : la langue, la région et la disposition de la session",
+    "it": "Lingua e tastiera: la lingua, la regione e la disposizione della sessione",
+    "pt": "Idioma e teclado: o idioma, a região e a disposição da sessão",
+    "ro": "Limbă și tastatură: limba, regiunea și aranjarea sesiunii",
+    "ru": "Язык и клавиатура: язык, регион и раскладка сессии"
+   },
+   {
+    "en": "Install: what to check before starting the installer",
+    "es": "Instalar: qué comprobar antes de iniciar el instalador",
+    "de": "Installieren: was vor dem Start des Installationsprogramms zu prüfen ist",
+    "fr": "Installer : ce qu'il faut vérifier avant de lancer l'installateur",
+    "it": "Installa: cosa controllare prima di avviare il programma di installazione",
+    "pt": "Instalar: o que verificar antes de iniciar o instalador",
+    "ro": "Instalare: ce să verifici înainte de a porni programul de instalare",
+    "ru": "Установка: что проверить перед запуском установщика"
+   },
+   {
+    "en": "Rescue: say what happened, in plain words",
+    "es": "Rescate: di qué ha pasado, con palabras normales",
+    "de": "Rettung: sag, was passiert ist, in einfachen Worten",
+    "fr": "Secours : dites ce qui s'est passé, avec des mots simples",
+    "it": "Ripristino: di' cosa è successo, con parole semplici",
+    "pt": "Resgate: diga o que aconteceu, em palavras simples",
+    "ro": "Salvare: spune ce s-a întâmplat, în cuvinte simple",
+    "ru": "Восстановление: опишите, что случилось, простыми словами"
+   },
+   {
+    "en": "Rescue: the installed system found by itself",
+    "es": "Rescate: el sistema instalado encontrado por sí solo",
+    "de": "Rettung: das installierte System selbst gefunden",
+    "fr": "Secours : le système installé trouvé tout seul",
+    "it": "Ripristino: il sistema installato trovato da solo",
+    "pt": "Resgate: o sistema instalado encontrado sozinho",
+    "ro": "Salvare: sistemul instalat găsit singur",
+    "ru": "Восстановление: установленная система найдена сама"
+   },
+   {
+    "en": "Rescue: the repair, step by step",
+    "es": "Rescate: la reparación, paso a paso",
+    "de": "Rettung: die Reparatur, Schritt für Schritt",
+    "fr": "Secours : la réparation, étape par étape",
+    "it": "Ripristino: la riparazione, passo dopo passo",
+    "pt": "Resgate: a reparação, passo a passo",
+    "ro": "Salvare: repararea, pas cu pas",
+    "ru": "Восстановление: починка шаг за шагом"
+   },
+   {
+    "en": "Rescue: done, and the computer can start again",
+    "es": "Rescate: listo, y el equipo puede arrancar de nuevo",
+    "de": "Rettung: fertig, und der Rechner kann wieder starten",
+    "fr": "Secours : terminé, et l'ordinateur peut redémarrer",
+    "it": "Ripristino: fatto, e il computer può riavviarsi",
+    "pt": "Resgate: concluído, e o computador pode arrancar de novo",
+    "ro": "Salvare: gata, iar calculatorul poate porni din nou",
+    "ru": "Восстановление: готово, компьютер снова загрузится"
+   },
+   {
+    "en": "Tools: GParted, the hardware, the screen resolution and NumLock",
+    "es": "Herramientas: GParted, el hardware, la resolución de pantalla y NumLock",
+    "de": "Werkzeuge: GParted, die Hardware, die Bildschirmauflösung und NumLock",
+    "fr": "Outils : GParted, le matériel, la résolution de l'écran et NumLock",
+    "it": "Strumenti: GParted, l'hardware, la risoluzione dello schermo e NumLock",
+    "pt": "Ferramentas: GParted, o hardware, a resolução do ecrã e NumLock",
+    "ro": "Instrumente: GParted, hardware-ul, rezoluția ecranului și NumLock",
+    "ru": "Инструменты: GParted, оборудование, разрешение экрана и NumLock"
+   }
+  ]
  }
 ]
