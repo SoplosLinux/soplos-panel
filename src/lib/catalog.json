@@ -1498,6 +1498,180 @@
   ]
  },
  {
+  "id": "terminal",
+  "package": "soplos-terminal",
+  "name": "Terminal",
+  "group": "system",
+  "desktop": null,
+  "bootloader": null,
+  "text": {
+   "en": {
+    "summary": "Terminal emulator for Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "Soplos Terminal has tabs with an overview, split panes, customizable color schemes and keybindings, persistent configuration and images in the kitty graphics protocol, in the style of the other Soplos 3.0 applications. It draws with the GPU when there is one and with a 2D canvas when there is not."
+     }
+    ]
+   },
+   "es": {
+    "summary": "Emulador de terminal para Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "Terminal de Soplos tiene pestañas con vista general, paneles divididos, esquemas de color y atajos personalizables, configuración persistente e imágenes con el protocolo gráfico de kitty, con el aspecto de las demás aplicaciones 3.0 de Soplos. Dibuja con la GPU si la hay y con un lienzo 2D si no."
+     }
+    ]
+   },
+   "de": {
+    "summary": "Terminalemulator für Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "Soplos Terminal bietet Tabs mit Übersicht, geteilte Bereiche und Bilder über das Grafikprotokoll von kitty, im Stil der übrigen Soplos-3.0-Anwendungen. Es zeichnet mit der GPU, wenn vorhanden, sonst mit einer 2D-Zeichenfläche."
+     }
+    ]
+   },
+   "fr": {
+    "summary": "Émulateur de terminal pour Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "Terminal de Soplos propose des onglets avec vue d'ensemble, des panneaux divisés et des images via le protocole graphique de kitty, dans le style des autres applications 3.0 de Soplos. Il utilise le GPU s'il existe et un canevas 2D sinon."
+     }
+    ]
+   },
+   "it": {
+    "summary": "Emulatore di terminale per Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "Terminale di Soplos offre schede con panoramica, pannelli divisi e immagini con il protocollo grafico di kitty, con lo stile delle altre applicazioni 3.0 di Soplos. Disegna con la GPU, se presente, altrimenti con un canvas 2D."
+     }
+    ]
+   },
+   "pt": {
+    "summary": "Emulador de terminal para o Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "O Terminal do Soplos tem separadores com visão geral, painéis divididos e imagens com o protocolo gráfico do kitty, com o aspeto das restantes aplicações 3.0 do Soplos. Desenha com a GPU, se existir, e com uma tela 2D se não existir."
+     }
+    ]
+   },
+   "ro": {
+    "summary": "Emulator de terminal pentru Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "Terminal Soplos are file cu prezentare generală, panouri împărțite și imagini prin protocolul grafic kitty, în stilul celorlalte aplicații Soplos 3.0. Desenează cu GPU-ul, dacă există, iar altfel cu un canvas 2D."
+     }
+    ]
+   },
+   "ru": {
+    "summary": "Эмулятор терминала для Soplos Linux",
+    "body": [
+     {
+      "item": false,
+      "text": "В Терминале Soplos есть вкладки с обзором, разделённые панели и изображения по графическому протоколу kitty, в стиле остальных приложений Soplos 3.0. Он рисует на GPU, если он есть, и на 2D-холсте, если нет."
+     }
+    ]
+   }
+  },
+  "shots": [
+   {
+    "en": "Clean translucent window with Soplos colors",
+    "es": "Ventana translúcida con los colores de Soplos",
+    "de": "Transparentes Fenster in den Farben von Soplos",
+    "fr": "Fenêtre translucide aux couleurs de Soplos",
+    "it": "Finestra traslucida con i colori di Soplos",
+    "pt": "Janela translúcida com as cores do Soplos",
+    "ro": "Fereastră translucidă în culorile Soplos",
+    "ru": "Полупрозрачное окно в цветах Soplos"
+   },
+   {
+    "en": "Crisp image rendering with the kitty graphics protocol",
+    "es": "Renderizado nítido de imágenes con el protocolo gráfico de kitty",
+    "de": "Gestochen scharfe Bilddarstellung über das Kitty-Grafikprotokoll",
+    "fr": "Rendu d'images net grâce au protocole graphique kitty",
+    "it": "Rendering nitido delle immagini con il protocollo grafico kitty",
+    "pt": "Renderização nítida de imagens com o protocolo gráfico kitty",
+    "ro": "Redare clară a imaginilor prin protocolul grafic kitty",
+    "ru": "Чёткий вывод изображений по графическому протоколу kitty"
+   },
+   {
+    "en": "Horizontal and vertical split panes with draggable dividers",
+    "es": "Paneles divididos en horizontal y vertical con separadores arrastrables",
+    "de": "Horizontal und vertikal geteilte Bereiche mit verschiebbaren Trennern",
+    "fr": "Panneaux divisés horizontalement et verticalement avec séparateurs déplaçables",
+    "it": "Pannelli divisi in orizzontale e verticale con divisori trascinabili",
+    "pt": "Painéis divididos na horizontal e vertical com divisórias arrastáveis",
+    "ro": "Panouri împărțite orizontal și vertical cu separatoare glisabile",
+    "ru": "Горизонтальное и вертикальное разделение панелей с перетаскиваемыми границами"
+   },
+   {
+    "en": "Live tab overview with htop and btop in Soplos colors",
+    "es": "Vista general de pestañas en vivo con htop y btop en colores Soplos",
+    "de": "Live-Tab-Übersicht mit htop und btop in Soplos-Farben",
+    "fr": "Vue d'ensemble des onglets en direct avec htop et btop aux couleurs Soplos",
+    "it": "Panoramica schede dal vivo con htop e btop nei colori Soplos",
+    "pt": "Visão geral de separadores em direto com htop e btop nas cores Soplos",
+    "ro": "Prezentare generală a filelor în timp real cu htop și btop în culorile Soplos",
+    "ru": "Обзор вкладок в реальном времени с htop и btop в цветах Soplos"
+   },
+   {
+    "en": "Appearance settings with theme, language and color scheme preview",
+    "es": "Ajustes de apariencia con tema, idioma y vista previa del esquema de color",
+    "de": "Darstellungseinstellungen mit Thema, Sprache und Farbschema-Vorschau",
+    "fr": "Paramètres d'apparence avec thème, langue et aperçu de la palette",
+    "it": "Impostazioni aspetto con tema, lingua e anteprima dello schema colori",
+    "pt": "Definições de aparência com tema, idioma e pré-visualização do esquema de cores",
+    "ro": "Setări de aspect cu temă, limbă și previzualizarea schemei de culori",
+    "ru": "Настройки внешнего вида с темой, языком и предпросмотром палитры"
+   },
+   {
+    "en": "Font family presets, point size and cursor style",
+    "es": "Preajustes de tipografía, tamaño en puntos y estilo del cursor",
+    "de": "Schriftart-Vorlagen, Punktgröße und Cursor-Stil",
+    "fr": "Préréglages de police, taille en points et style du curseur",
+    "it": "Predefiniti di carattere, dimensione in punti e stile del cursore",
+    "pt": "Predefinições de tipo de letra, tamanho em pontos e estilo do cursor",
+    "ro": "Presetări de font, dimensiune în puncte și stilul cursorului",
+    "ru": "Шаблоны шрифтов, размер в пунктах и стиль курсора"
+   },
+   {
+    "en": "Terminal and window options: shell, scrollback and initial grid size",
+    "es": "Opciones de terminal y ventana: shell, historial y tamaño inicial",
+    "de": "Terminal- und Fensteroptionen: Shell, Verlauf und Startgröße",
+    "fr": "Options de terminal et fenêtre : shell, historique et taille initiale",
+    "it": "Opzioni terminale e finestra: shell, cronologia e dimensioni iniziali",
+    "pt": "Opções de terminal e janela: shell, histórico e tamanho inicial",
+    "ro": "Opțiuni terminal și fereastră: shell, istoric și dimensiune inițială",
+    "ru": "Параметры терминала и окна: оболочка, история и начальный размер"
+   },
+   {
+    "en": "Interactive keyboard shortcuts editor",
+    "es": "Editor interactivo de atajos de teclado",
+    "de": "Interaktiver Tastenkürzel-Editor",
+    "fr": "Éditeur interactif de raccourcis clavier",
+    "it": "Editor interattivo delle scorciatoie da tastiera",
+    "pt": "Editor interativo de atalhos de teclado",
+    "ro": "Editor interactiv pentru scurtături de tastatură",
+    "ru": "Интерактивный редактор горячих клавиш"
+   },
+   {
+    "en": "Automatic WebGL/Canvas renderer and persistent config file",
+    "es": "Renderizado automático WebGL/Canvas y archivo de configuración persistente",
+    "de": "Automatischer WebGL/Canvas-Renderer und persistente Konfigurationsdatei",
+    "fr": "Rendu automatique WebGL/Canvas et fichier de configuration persistant",
+    "it": "Rendering automatico WebGL/Canvas e file di configurazione persistente",
+    "pt": "Renderização automática WebGL/Canvas e ficheiro de configuração persistente",
+    "ro": "Randare automată WebGL/Canvas și fișier de configurare persistent",
+    "ru": "Автоматический рендер WebGL/Canvas и файл конфигурации"
+   }
+  ]
+ },
+ {
   "id": "plymouth-manager",
   "package": "soplos-plymouth-manager",
   "name": "Plymouth Manager",

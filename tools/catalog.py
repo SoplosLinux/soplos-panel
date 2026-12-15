@@ -31,6 +31,7 @@ APPS = [
     ("appimage-manager", "soplos-appimage-manager-3.0", "system", None, None, "soplos-appimage-manager-3.0"),
     ("webapp-manager", "soplos-webapp-manager-3.0", "system", None, None, "soplos-webapp-manager-3.0"),
     ("gaming-panel", "soplos-gaming-panel-3.0", "system", None, None, "soplos-gaming-panel"),
+    ("terminal", "soplos-terminal", "system", None, None, "soplos-terminal"),
     ("plymouth-manager", "soplos-plymouth-manager-3.0", "desktop", None, None, "soplos-plymouth-manager-3.0"),
     ("theme-manager", "soplos-theme-manager-3.0", "desktop", "xfce", None, "soplos-theme-manager-3.0"),
     ("look-manager", "soplos-look-manager-3.0", "desktop", "kde", None, "soplos-look-manager"),

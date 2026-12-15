@@ -1,6 +1,6 @@
 # Soplos Panel 3.0
 
-![Version](https://img.shields.io/badge/version-3.0.0--1-blue)
+![Version](https://img.shields.io/badge/version-3.0.0--2-blue)
 ![License](https://img.shields.io/badge/license-GPL--3.0--or--later-green)
 ![Platform](https://img.shields.io/badge/platform-Linux-lightgrey)
 ![Tauri](https://img.shields.io/badge/Tauri-2-orange)
@@ -22,7 +22,7 @@ The catalog of the applications of Soplos Linux: what each one looks like, what 
 
 | Category | Applications | Where they can be installed |
 |---|---|---|
-| System | Store, Welcome, Kernel Installer, Repo Selector, System Service, Sys Cleaner, AppImage Manager, WebApp Manager, Gaming Panel | Everywhere |
+| System | Store, Welcome, Kernel Installer, Repo Selector, System Service, Sys Cleaner, AppImage Manager, WebApp Manager, Gaming Panel, Terminal | Everywhere |
 | Customize | Plymouth Manager | Everywhere |
 | Customize | Theme Manager / Look Manager / Layout Switcher | Xfce / Plasma / GNOME |
 | Boot | GRUB Editor / Limine Editor / systemd-boot Editor | The boot loader in use |

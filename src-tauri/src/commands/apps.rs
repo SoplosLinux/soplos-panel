@@ -133,9 +133,9 @@ mod tests {
         let mut ids: Vec<&str> = catalog().iter().map(|a| a.id.as_str()).collect();
         ids.sort_unstable();
         ids.dedup();
-        assert_eq!(ids.len(), 20);
+        assert_eq!(ids.len(), 21);
         assert!(catalog().iter().all(|a| a.package.starts_with("soplos-")));
-        assert!(app("store").is_ok() && app("bash").is_err());
+        assert!(app("store").is_ok() && app("terminal").is_ok() && app("bash").is_err());
     }
 
     #[test]

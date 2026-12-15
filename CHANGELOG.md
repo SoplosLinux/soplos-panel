@@ -2,6 +2,13 @@
 
 All notable changes to Soplos Panel are documented in this file.
 
+## [3.0.0-2] - 2026-12-15
+
+### Added
+
+- Soplos Terminal (`soplos-terminal`) in the System category of the catalog,
+  with its screenshots and description in all eight languages.
+
 ## [3.0.0-1] - 2026-12-11
 
 ### Changed
