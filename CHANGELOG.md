@@ -2,6 +2,15 @@
 
 All notable changes to Soplos Panel are documented in this file.
 
+## [3.0.0-3] - 2026-12-19
+
+### Added
+
+- Soplos Sway Ricing (`soplos-sway-ricing`) in the Customize category of the
+  catalog, with its screenshots and description in all eight languages.
+- The panel recognizes the Sway desktop, and Soplos Sway Ricing can only be
+  installed on it.
+
 ## [3.0.0-2] - 2026-12-15
 
 ### Added

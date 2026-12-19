@@ -29,7 +29,7 @@ export interface Status {
 
 export const apps = catalog as App[];
 
-const DESKTOPS: Record<string, string> = { xfce: "Xfce", kde: "Plasma", gnome: "GNOME" };
+const DESKTOPS: Record<string, string> = { xfce: "Xfce", kde: "Plasma", gnome: "GNOME", sway: "Sway" };
 const LOADERS: Record<string, string> = { grub: "GRUB", limine: "Limine", "systemd-boot": "systemd-boot" };
 
 /** The desktop or boot loader an application needs, as people call it. */

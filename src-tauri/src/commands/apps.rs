@@ -45,6 +45,8 @@ pub fn desktop_of(current: &str) -> &'static str {
         "kde"
     } else if current.contains("xfce") {
         "xfce"
+    } else if current.contains("sway") {
+        "sway"
     } else {
         "other"
     }
@@ -133,9 +135,9 @@ mod tests {
         let mut ids: Vec<&str> = catalog().iter().map(|a| a.id.as_str()).collect();
         ids.sort_unstable();
         ids.dedup();
-        assert_eq!(ids.len(), 21);
+        assert_eq!(ids.len(), 22);
         assert!(catalog().iter().all(|a| a.package.starts_with("soplos-")));
-        assert!(app("store").is_ok() && app("terminal").is_ok() && app("bash").is_err());
+        assert!(app("store").is_ok() && app("terminal").is_ok() && app("sway-ricing").is_ok() && app("bash").is_err());
     }
 
     #[test]
@@ -143,6 +145,7 @@ mod tests {
         assert_eq!(desktop_of("XFCE"), "xfce");
         assert_eq!(desktop_of("KDE"), "kde");
         assert_eq!(desktop_of("GNOME"), "gnome");
+        assert_eq!(desktop_of("sway"), "sway");
         assert_eq!(bootloader_of(false, ""), "grub");
         assert_eq!(bootloader_of(true, ""), "limine");
         assert_eq!(bootloader_of(true, "systemd-boot 262"), "systemd-boot");

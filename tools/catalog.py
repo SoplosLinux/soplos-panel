@@ -36,6 +36,7 @@ APPS = [
     ("theme-manager", "soplos-theme-manager-3.0", "desktop", "xfce", None, "soplos-theme-manager-3.0"),
     ("look-manager", "soplos-look-manager-3.0", "desktop", "kde", None, "soplos-look-manager"),
     ("layout-switcher", "soplos-layout-switcher-3.0", "desktop", "gnome", None, "soplos-layout-switcher-3.0"),
+    ("sway-ricing", "soplos-sway-ricing", "desktop", "sway", None, "sway-ricing"),
     ("grub-editor", "soplos-grub-editor-3.0", "boot", None, "grub", "soplos-grub-editor-3.0"),
     ("limine-editor", "soplos-limine-editor", "boot", None, "limine", "soplos-limine-editor-3.0"),
     ("systemd-boot-editor", "soplos-systemd-boot-editor", "boot", None, "systemd-boot", "soplos-systemd-boot-editor-3.0"),
@@ -44,6 +45,14 @@ APPS = [
     ("linux-installer", "soplos-linux-installer-3.0", "live", None, None, "soplos-linux-installer"),
     ("welcome-live", "soplos-welcome-live-3.0", "live", None, None, "soplos-welcome-live-3.0"),
 ]
+
+
+def project_dir(project):
+    """The folder of a project: beside this one, or among the apps of soplos-desktop."""
+    for folder in (f"{ROOT}/{project}", f"{ROOT}/soplos-desktop/apps/{project}"):
+        if os.path.isdir(folder):
+            return folder
+    raise SystemExit(f"{project}: project not found beside {PANEL}")
 
 
 def clean(text):
@@ -59,7 +68,8 @@ def main():
         previous = {app["id"]: app for app in json.load(file)}
     catalog = []
     for app_id, project, group, desktop, bootloader, artwork in APPS:
-        path = glob.glob(f"{ROOT}/{project}/src-tauri/resources/appstream/*.metainfo.xml")[0]
+        folder = project_dir(project)
+        path = glob.glob(f"{folder}/src-tauri/resources/appstream/*.metainfo.xml")[0]
         root = ET.parse(path).getroot()
 
         summary = {s.get(XL, "en"): clean(s.text) for s in root.findall("summary")}
@@ -83,7 +93,7 @@ def main():
                 text[lang] = {"summary": summary["en"], "body": blocks["en"]}
 
         # The screenshots, smaller, in the order and with the captions of the metainfo.
-        folder = f"{ROOT}/{project}/src-tauri/resources/screenshots"
+        folder = f"{folder}/src-tauri/resources/screenshots"
         listed = []
         for shot in root.findall("screenshots/screenshot"):
             image = f"{folder}/{clean(shot.findtext('image')).rsplit('/', 1)[-1]}"
@@ -101,8 +111,12 @@ def main():
             shots.append({lang: captions.get(lang, captions.get("en", "")) for lang in LANGS})
         print(f"{app_id}: {len(shots)} screenshots")
 
-        icon = glob.glob(f"{ARTWORK}/{artwork}/*.png")[0]
-        magick(icon, f"PNG32:{PANEL}/public/assets/apps/{app_id}.png", "-resize", "128x128")
+        # An app without a folder in soplos-artwork keeps the icon it has.
+        icons = glob.glob(f"{ARTWORK}/{artwork}/*.png")
+        if icons:
+            magick(icons[0], f"PNG32:{PANEL}/public/assets/apps/{app_id}.png", "-resize", "128x128")
+        elif not os.path.isfile(f"{PANEL}/public/assets/apps/{app_id}.png"):
+            raise SystemExit(f"{app_id}: no icon in soplos-artwork/{artwork}")
 
         catalog.append({
             "id": app_id,

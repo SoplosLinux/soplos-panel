@@ -2544,6 +2544,468 @@
   ]
  },
  {
+  "id": "sway-ricing",
+  "package": "soplos-sway-ricing",
+  "name": "Sway Ricing",
+  "group": "desktop",
+  "desktop": "sway",
+  "bootloader": null,
+  "text": {
+   "en": {
+    "summary": "Wallpaper, windows, panel, launcher, lock screen and shortcuts of Sway",
+    "body": [
+     {
+      "item": false,
+      "text": "Soplos Sway Ricing changes how Soplos Linux Sway looks, from one window and without editing files: the wallpaper, the windows, the panel, the launcher and the notices, the icons, the cursor, the font, the lock screen, the keyboard shortcuts and the workspaces."
+     },
+     {
+      "item": true,
+      "text": "Shows the pictures of a folder, with small copies kept in the cache, and sets the wallpaper"
+     },
+     {
+      "item": true,
+      "text": "Changes the border of the windows, the space between them and the focus, with a preview"
+     },
+     {
+      "item": true,
+      "text": "Changes the Waybar panel: position, style, height, and the pieces it shows and where"
+     },
+     {
+      "item": true,
+      "text": "Changes the launcher (Fuzzel) and the notices (Mako)"
+     },
+     {
+      "item": true,
+      "text": "Chooses the icons, the window theme, the cursor and the font"
+     },
+     {
+      "item": true,
+      "text": "Changes the picture of the lock screen"
+     },
+     {
+      "item": true,
+      "text": "Changes the keys of the keyboard shortcuts, refusing the ones already in use"
+     },
+     {
+      "item": true,
+      "text": "Adds and removes workspaces, and the panel shows as many"
+     },
+     {
+      "item": true,
+      "text": "Writes only the lines it changes, keeps a copy of the original, and can go back to the look of Soplos"
+     }
+    ]
+   },
+   "es": {
+    "summary": "Fondo, ventanas, panel, lanzador, pantalla de bloqueo y atajos de Sway",
+    "body": [
+     {
+      "item": false,
+      "text": "Soplos Sway Ricing cambia el aspecto de Soplos Linux Sway desde una sola ventana y sin editar ficheros: el fondo, las ventanas, el panel, el lanzador y los avisos, los iconos, el cursor, la fuente, la pantalla de bloqueo, los atajos de teclado y los espacios de trabajo."
+     },
+     {
+      "item": true,
+      "text": "Muestra las imágenes de una carpeta, con copias pequeñas guardadas en la caché, y pone el fondo"
+     },
+     {
+      "item": true,
+      "text": "Cambia el borde de las ventanas, el espacio entre ellas y el foco, con vista previa"
+     },
+     {
+      "item": true,
+      "text": "Cambia el panel de Waybar: posición, estilo, altura, y las piezas que muestra y dónde"
+     },
+     {
+      "item": true,
+      "text": "Cambia el lanzador (Fuzzel) y los avisos (Mako)"
+     },
+     {
+      "item": true,
+      "text": "Elige los iconos, el tema de ventanas, el cursor y la fuente"
+     },
+     {
+      "item": true,
+      "text": "Cambia la imagen de la pantalla de bloqueo"
+     },
+     {
+      "item": true,
+      "text": "Cambia las teclas de los atajos de teclado, rechazando las que ya están en uso"
+     },
+     {
+      "item": true,
+      "text": "Añade y quita espacios de trabajo, y el panel muestra tantos como haya"
+     },
+     {
+      "item": true,
+      "text": "Escribe solo las líneas que cambia, guarda una copia del original y puede volver a lo de Soplos"
+     }
+    ]
+   },
+   "de": {
+    "summary": "Hintergrund, Fenster, Leiste, Starter, Sperrbildschirm und Tastenkombinationen von Sway",
+    "body": [
+     {
+      "item": false,
+      "text": "Soplos Sway Ricing ändert das Aussehen von Soplos Linux Sway in einem einzigen Fenster und ohne Dateien zu bearbeiten: den Hintergrund, die Fenster, die Leiste, den Starter und die Benachrichtigungen, die Symbole, den Zeiger, die Schrift, den Sperrbildschirm, die Tastenkombinationen und die Arbeitsflächen."
+     },
+     {
+      "item": true,
+      "text": "Zeigt die Bilder eines Ordners mit kleinen, im Cache gespeicherten Kopien und setzt den Hintergrund"
+     },
+     {
+      "item": true,
+      "text": "Ändert den Fensterrand, den Abstand zwischen den Fenstern und den Fokus, mit Vorschau"
+     },
+     {
+      "item": true,
+      "text": "Ändert die Waybar-Leiste: Position, Stil, Höhe sowie die angezeigten Teile und ihren Platz"
+     },
+     {
+      "item": true,
+      "text": "Ändert den Starter (Fuzzel) und die Benachrichtigungen (Mako)"
+     },
+     {
+      "item": true,
+      "text": "Wählt die Symbole, das Fenster-Theme, den Zeiger und die Schrift"
+     },
+     {
+      "item": true,
+      "text": "Ändert das Bild des Sperrbildschirms"
+     },
+     {
+      "item": true,
+      "text": "Ändert die Tasten der Tastenkombinationen und lehnt bereits belegte ab"
+     },
+     {
+      "item": true,
+      "text": "Fügt Arbeitsflächen hinzu und entfernt sie, und die Leiste zeigt ebenso viele"
+     },
+     {
+      "item": true,
+      "text": "Schreibt nur die Zeilen, die es ändert, behält eine Kopie des Originals und kann zum Soplos-Aussehen zurückkehren"
+     }
+    ]
+   },
+   "fr": {
+    "summary": "Fond d'écran, fenêtres, panneau, lanceur, écran de verrouillage et raccourcis de Sway",
+    "body": [
+     {
+      "item": false,
+      "text": "Soplos Sway Ricing change l'apparence de Soplos Linux Sway depuis une seule fenêtre et sans modifier de fichiers : le fond d'écran, les fenêtres, le panneau, le lanceur et les notifications, les icônes, le curseur, la police, l'écran de verrouillage, les raccourcis clavier et les espaces de travail."
+     },
+     {
+      "item": true,
+      "text": "Affiche les images d'un dossier, avec de petites copies gardées en cache, et définit le fond d'écran"
+     },
+     {
+      "item": true,
+      "text": "Change la bordure des fenêtres, l'espace entre elles et le focus, avec un aperçu"
+     },
+     {
+      "item": true,
+      "text": "Change le panneau Waybar : position, style, hauteur, et les éléments affichés et leur place"
+     },
+     {
+      "item": true,
+      "text": "Change le lanceur (Fuzzel) et les notifications (Mako)"
+     },
+     {
+      "item": true,
+      "text": "Choisit les icônes, le thème des fenêtres, le curseur et la police"
+     },
+     {
+      "item": true,
+      "text": "Change l'image de l'écran de verrouillage"
+     },
+     {
+      "item": true,
+      "text": "Change les touches des raccourcis clavier, en refusant celles déjà utilisées"
+     },
+     {
+      "item": true,
+      "text": "Ajoute et supprime des espaces de travail, et le panneau en affiche autant"
+     },
+     {
+      "item": true,
+      "text": "N'écrit que les lignes qu'il change, garde une copie de l'original et peut revenir au style Soplos"
+     }
+    ]
+   },
+   "it": {
+    "summary": "Sfondo, finestre, pannello, lanciatore, schermata di blocco e scorciatoie di Sway",
+    "body": [
+     {
+      "item": false,
+      "text": "Soplos Sway Ricing cambia l'aspetto di Soplos Linux Sway da un'unica finestra e senza modificare file: lo sfondo, le finestre, il pannello, il lanciatore e gli avvisi, le icone, il cursore, il carattere, la schermata di blocco, le scorciatoie da tastiera e gli spazi di lavoro."
+     },
+     {
+      "item": true,
+      "text": "Mostra le immagini di una cartella, con copie piccole conservate nella cache, e imposta lo sfondo"
+     },
+     {
+      "item": true,
+      "text": "Cambia il bordo delle finestre, lo spazio tra di esse e il focus, con anteprima"
+     },
+     {
+      "item": true,
+      "text": "Cambia il pannello di Waybar: posizione, stile, altezza, e gli elementi mostrati e dove"
+     },
+     {
+      "item": true,
+      "text": "Cambia il lanciatore (Fuzzel) e gli avvisi (Mako)"
+     },
+     {
+      "item": true,
+      "text": "Sceglie le icone, il tema delle finestre, il cursore e il carattere"
+     },
+     {
+      "item": true,
+      "text": "Cambia l'immagine della schermata di blocco"
+     },
+     {
+      "item": true,
+      "text": "Cambia i tasti delle scorciatoie da tastiera, rifiutando quelli già in uso"
+     },
+     {
+      "item": true,
+      "text": "Aggiunge e rimuove spazi di lavoro, e il pannello ne mostra altrettanti"
+     },
+     {
+      "item": true,
+      "text": "Scrive solo le righe che cambia, conserva una copia dell'originale e può tornare allo stile di Soplos"
+     }
+    ]
+   },
+   "pt": {
+    "summary": "Fundo, janelas, painel, lançador, ecrã de bloqueio e atalhos do Sway",
+    "body": [
+     {
+      "item": false,
+      "text": "O Soplos Sway Ricing altera o aspeto do Soplos Linux Sway numa só janela e sem editar ficheiros: o fundo, as janelas, o painel, o lançador e os avisos, os ícones, o cursor, a fonte, o ecrã de bloqueio, os atalhos de teclado e os espaços de trabalho."
+     },
+     {
+      "item": true,
+      "text": "Mostra as imagens de uma pasta, com cópias pequenas guardadas na cache, e define o fundo"
+     },
+     {
+      "item": true,
+      "text": "Altera a borda das janelas, o espaço entre elas e o foco, com pré-visualização"
+     },
+     {
+      "item": true,
+      "text": "Altera o painel do Waybar: posição, estilo, altura, e as peças que mostra e onde"
+     },
+     {
+      "item": true,
+      "text": "Altera o lançador (Fuzzel) e os avisos (Mako)"
+     },
+     {
+      "item": true,
+      "text": "Escolhe os ícones, o tema das janelas, o cursor e a fonte"
+     },
+     {
+      "item": true,
+      "text": "Altera a imagem do ecrã de bloqueio"
+     },
+     {
+      "item": true,
+      "text": "Altera as teclas dos atalhos de teclado, recusando as que já estão em uso"
+     },
+     {
+      "item": true,
+      "text": "Adiciona e remove espaços de trabalho, e o painel mostra tantos quantos houver"
+     },
+     {
+      "item": true,
+      "text": "Escreve apenas as linhas que altera, guarda uma cópia do original e pode voltar ao visual do Soplos"
+     }
+    ]
+   },
+   "ro": {
+    "summary": "Fundal, ferestre, panou, lansator, ecran de blocare și scurtături Sway",
+    "body": [
+     {
+      "item": false,
+      "text": "Soplos Sway Ricing schimbă aspectul Soplos Linux Sway dintr-o singură fereastră și fără a edita fișiere: fundalul, ferestrele, panoul, lansatorul și notificările, pictogramele, cursorul, fontul, ecranul de blocare, scurtăturile de tastatură și spațiile de lucru."
+     },
+     {
+      "item": true,
+      "text": "Arată imaginile unui dosar, cu copii mici păstrate în cache, și setează fundalul"
+     },
+     {
+      "item": true,
+      "text": "Schimbă marginea ferestrelor, spațiul dintre ele și focalizarea, cu previzualizare"
+     },
+     {
+      "item": true,
+      "text": "Schimbă panoul Waybar: poziția, stilul, înălțimea și piesele afișate și unde"
+     },
+     {
+      "item": true,
+      "text": "Schimbă lansatorul (Fuzzel) și notificările (Mako)"
+     },
+     {
+      "item": true,
+      "text": "Alege pictogramele, tema ferestrelor, cursorul și fontul"
+     },
+     {
+      "item": true,
+      "text": "Schimbă imaginea ecranului de blocare"
+     },
+     {
+      "item": true,
+      "text": "Schimbă tastele scurtăturilor de tastatură, refuzându-le pe cele deja folosite"
+     },
+     {
+      "item": true,
+      "text": "Adaugă și elimină spații de lucru, iar panoul arată tot atâtea"
+     },
+     {
+      "item": true,
+      "text": "Scrie doar liniile pe care le schimbă, păstrează o copie a originalului și poate reveni la stilul Soplos"
+     }
+    ]
+   },
+   "ru": {
+    "summary": "Обои, окна, панель, лаунчер, экран блокировки и сочетания клавиш Sway",
+    "body": [
+     {
+      "item": false,
+      "text": "Soplos Sway Ricing меняет внешний вид Soplos Linux Sway из одного окна и без правки файлов: обои, окна, панель, лаунчер и уведомления, значки, курсор, шрифт, экран блокировки, сочетания клавиш и рабочие пространства."
+     },
+     {
+      "item": true,
+      "text": "Показывает изображения из папки с маленькими копиями в кэше и устанавливает обои"
+     },
+     {
+      "item": true,
+      "text": "Меняет рамку окон, промежутки между ними и фокус с предпросмотром"
+     },
+     {
+      "item": true,
+      "text": "Меняет панель Waybar: положение, стиль, высоту, а также элементы и их места"
+     },
+     {
+      "item": true,
+      "text": "Меняет лаунчер (Fuzzel) и уведомления (Mako)"
+     },
+     {
+      "item": true,
+      "text": "Выбирает значки, тему окон, курсор и шрифт"
+     },
+     {
+      "item": true,
+      "text": "Меняет изображение экрана блокировки"
+     },
+     {
+      "item": true,
+      "text": "Меняет клавиши сочетаний и отклоняет уже занятые"
+     },
+     {
+      "item": true,
+      "text": "Добавляет и убирает рабочие пространства, панель показывает столько же"
+     },
+     {
+      "item": true,
+      "text": "Записывает только изменяемые строки, хранит копию оригинала и может вернуть вид Soplos"
+     }
+    ]
+   }
+  },
+  "shots": [
+   {
+    "en": "Wallpapers: the pictures of a folder",
+    "es": "Fondos: las imágenes de una carpeta",
+    "de": "Hintergründe: die Bilder eines Ordners",
+    "fr": "Fonds d'écran : les images d'un dossier",
+    "it": "Sfondi: le immagini di una cartella",
+    "pt": "Fundos: as imagens de uma pasta",
+    "ro": "Fundaluri: imaginile unui dosar",
+    "ru": "Обои: изображения из папки"
+   },
+   {
+    "en": "Windows: border, spaces and focus, with a preview",
+    "es": "Ventanas: borde, espacios y foco, con vista previa",
+    "de": "Fenster: Rand, Abstände und Fokus, mit Vorschau",
+    "fr": "Fenêtres : bordure, espaces et focus, avec un aperçu",
+    "it": "Finestre: bordo, spazi e focus, con anteprima",
+    "pt": "Janelas: borda, espaços e foco, com pré-visualização",
+    "ro": "Ferestre: margine, spații și focalizare, cu previzualizare",
+    "ru": "Окна: рамка, промежутки и фокус с предпросмотром"
+   },
+   {
+    "en": "Panel: position, style, height and distance from the edge",
+    "es": "Panel: posición, estilo, altura y distancia al borde",
+    "de": "Leiste: Position, Stil, Höhe und Randabstand",
+    "fr": "Panneau : position, style, hauteur et distance au bord",
+    "it": "Pannello: posizione, stile, altezza e distanza dal bordo",
+    "pt": "Painel: posição, estilo, altura e distância à borda",
+    "ro": "Panou: poziție, stil, înălțime și distanța față de margine",
+    "ru": "Панель: положение, стиль, высота и отступ от края"
+   },
+   {
+    "en": "Panel: the pieces it shows and where",
+    "es": "Panel: las piezas que muestra y dónde",
+    "de": "Leiste: die angezeigten Teile und ihr Platz",
+    "fr": "Panneau : les éléments affichés et leur place",
+    "it": "Pannello: gli elementi mostrati e dove",
+    "pt": "Painel: as peças que mostra e onde",
+    "ro": "Panou: piesele afișate și unde",
+    "ru": "Панель: элементы и их места"
+   },
+   {
+    "en": "Launcher and notices",
+    "es": "Lanzador y avisos",
+    "de": "Starter und Benachrichtigungen",
+    "fr": "Lanceur et notifications",
+    "it": "Lanciatore e avvisi",
+    "pt": "Lançador e avisos",
+    "ro": "Lansator și notificări",
+    "ru": "Лаунчер и уведомления"
+   },
+   {
+    "en": "Appearance: icons, window theme, cursor and font",
+    "es": "Aspecto: iconos, tema de ventanas, cursor y fuente",
+    "de": "Erscheinungsbild: Symbole, Fenster-Theme, Zeiger und Schrift",
+    "fr": "Apparence : icônes, thème des fenêtres, curseur et police",
+    "it": "Aspetto: icone, tema delle finestre, cursore e carattere",
+    "pt": "Aspeto: ícones, tema das janelas, cursor e fonte",
+    "ro": "Aspect: pictograme, tema ferestrelor, cursor și font",
+    "ru": "Внешний вид: значки, тема окон, курсор и шрифт"
+   },
+   {
+    "en": "Login and lock: the picture of the lock screen",
+    "es": "Inicio y bloqueo: la imagen de la pantalla de bloqueo",
+    "de": "Anmeldung und Sperre: das Bild des Sperrbildschirms",
+    "fr": "Connexion et verrouillage : l'image de l'écran de verrouillage",
+    "it": "Accesso e blocco: l'immagine della schermata di blocco",
+    "pt": "Início e bloqueio: a imagem do ecrã de bloqueio",
+    "ro": "Autentificare și blocare: imaginea ecranului de blocare",
+    "ru": "Вход и блокировка: изображение экрана блокировки"
+   },
+   {
+    "en": "Shortcuts: change the keys of a shortcut",
+    "es": "Atajos: cambia las teclas de un atajo",
+    "de": "Tastenkombinationen: die Tasten einer Kombination ändern",
+    "fr": "Raccourcis : change les touches d'un raccourci",
+    "it": "Scorciatoie: cambia i tasti di una scorciatoia",
+    "pt": "Atalhos: altere as teclas de um atalho",
+    "ro": "Scurtături: schimbă tastele unei scurtături",
+    "ru": "Сочетания клавиш: изменить клавиши сочетания"
+   },
+   {
+    "en": "Workspaces: how many there are and their keys",
+    "es": "Espacios de trabajo: cuántos hay y sus teclas",
+    "de": "Arbeitsflächen: wie viele es gibt und ihre Tasten",
+    "fr": "Espaces de travail : combien il y en a et leurs touches",
+    "it": "Spazi di lavoro: quanti sono e i loro tasti",
+    "pt": "Espaços de trabalho: quantos há e as suas teclas",
+    "ro": "Spații de lucru: câte sunt și tastele lor",
+    "ru": "Рабочие пространства: сколько их и их клавиши"
+   }
+  ]
+ },
+ {
   "id": "grub-editor",
   "package": "soplos-grub-editor",
   "name": "GRUB Editor",
