@@ -37,6 +37,7 @@ APPS = [
     ("look-manager", "soplos-look-manager-3.0", "desktop", "kde", None, "soplos-look-manager"),
     ("layout-switcher", "soplos-layout-switcher-3.0", "desktop", "gnome", None, "soplos-layout-switcher-3.0"),
     ("sway-ricing", "soplos-sway-ricing", "desktop", "sway", None, "sway-ricing"),
+    ("sway-settings", "soplos-sway-settings", "desktop", "sway", None, "sway-settings"),
     ("grub-editor", "soplos-grub-editor-3.0", "boot", None, "grub", "soplos-grub-editor-3.0"),
     ("limine-editor", "soplos-limine-editor", "boot", None, "limine", "soplos-limine-editor-3.0"),
     ("systemd-boot-editor", "soplos-systemd-boot-editor", "boot", None, "systemd-boot", "soplos-systemd-boot-editor-3.0"),

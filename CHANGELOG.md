@@ -2,6 +2,14 @@
 
 All notable changes to Soplos Panel are documented in this file.
 
+## [3.0.0-4] - 2026-12-27
+
+### Added
+
+- Soplos Sway Settings (`soplos-sway-settings`) in the Customize category of
+  the catalog, with its screenshots and description in all eight languages. It
+  can only be installed on the Sway desktop.
+
 ## [3.0.0-3] - 2026-12-19
 
 ### Added
